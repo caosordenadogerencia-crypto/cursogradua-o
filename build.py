@@ -90,6 +90,10 @@ def jsonld(obj: dict) -> str:
 
 
 def email_form(site: dict) -> str:
+    action = (site.get("email_form_action") or "").strip()
+    # Sem provedor de e-mail configurado, não exibe o formulário (evita captar e-mails sem destino)
+    if not action or "SEU-USUARIO" in action:
+        return ""
     lm = site["lead_magnet"]
     return f"""<form class="optin" action="{html.escape(site['email_form_action'])}" method="post" target="_blank">
   <h3>{html.escape(lm['title'])}</h3>
