@@ -60,4 +60,5 @@ jobs:
 
       - name: Aviso (secrets da Vercel ausentes)
         if: ${{ env.VERCEL_TOKEN == '' }}
-        run: echo "::warning::Site gerado, mas não publicado: defina os secrets VERCEL_TOKEN, VERCEL_ORG_ID e VERCEL_PROJECT_ID (veja o README)."
+        run: |
+          echo "::warning::Site gerado, mas nao publicado. Defina os secrets VERCEL_TOKEN, VERCEL_ORG_ID e VERCEL_PROJECT_ID (veja o README)."
