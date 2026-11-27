@@ -1,4 +1,8 @@
-name: Publicar site (Vercel)
+name: Gerar site e publicar na branch vercel-deploy
+
+# A Vercel (projeto "inglesnapos") está ligada a este repositório e publica a branch
+# vercel-deploy. Este workflow gera o site e envia o resultado para essa branch.
+# Não precisa de nenhum segredo da Vercel.
 
 on:
   schedule:
@@ -16,22 +20,14 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-deploy:
+  build:
     runs-on: ubuntu-latest
-    env:
-      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
 
       - name: Instalar dependências
         run: pip install markdown pyyaml anthropic
@@ -54,11 +50,15 @@ jobs:
       - name: Gerar site
         run: python build.py
 
-      - name: Publicar na Vercel (produção)
-        if: ${{ env.VERCEL_TOKEN != '' }}
-        run: npx --yes vercel@latest deploy public --prod --yes --token "$VERCEL_TOKEN"
-
-      - name: Aviso (secrets da Vercel ausentes)
-        if: ${{ env.VERCEL_TOKEN == '' }}
+      - name: Enviar o site gerado para a branch vercel-deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          echo "::warning::Site gerado, mas nao publicado. Defina os secrets VERCEL_TOKEN, VERCEL_ORG_ID e VERCEL_PROJECT_ID (veja o README)."
+          cd public
+          git init -q -b vercel-deploy
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Site gerado em $(date -u +%Y-%m-%d)"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          git push -f origin vercel-deploy
