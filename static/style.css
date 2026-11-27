@@ -29,3 +29,8 @@ blockquote{margin:1rem 0;padding:.2rem 1rem;border-left:4px solid var(--line);co
 details{border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:8px 0}
 summary{cursor:pointer;font-weight:600}
 .site-footer{color:var(--muted);font-size:.85rem;padding-top:24px;padding-bottom:40px;border-top:1px solid var(--line);margin-top:3rem}
+.cookie-banner{position:fixed;left:12px;right:12px;bottom:12px;max-width:640px;margin:0 auto;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.18);z-index:50;font-size:.92rem}
+.cookie-banner p{margin:0 0 10px}
+.cookie-actions{display:flex;gap:8px;justify-content:flex-end}
+.cookie-actions button{padding:8px 14px;border-radius:6px;font-size:.92rem;cursor:pointer;border:1px solid var(--line);background:var(--soft);color:var(--fg)}
+.cookie-actions .cookie-yes{background:var(--accent);border-color:var(--accent);color:#fff}

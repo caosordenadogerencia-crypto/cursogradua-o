@@ -33,6 +33,27 @@ O site tem domínio próprio, separado do Portrait Hunter. Não é preciso rewri
 ### Anúncios e pixel (LGPD)
 Para formar audiências de remarketing, instale o pixel (Meta/Google) **com aviso de cookies e consentimento** e atualize a política de privacidade. O site já tem uma política-modelo para você revisar.
 
+## Google Analytics 4 e Search Console
+O código já está pronto e fica **desligado** até você preencher dois campos em `site.json`:
+
+| Campo | O que colocar |
+|---|---|
+| `ga4_measurement_id` | O ID de medição do GA4 (formato `G-XXXXXXXXXX`) |
+| `gsc_verification` | O conteúdo da meta tag de verificação do Search Console (só o valor de `content`) |
+
+- **GA4 com consentimento (LGPD):** o Analytics só é carregado depois que o visitante clica em "Aceitar" no aviso de cookies. Recusar não carrega nada. O rodapé tem "Preferências de cookies" para mudar a escolha.
+- **Eventos extras** (só com consentimento): `affiliate_click` (clique em links da Hotmart) e `generate_lead` (envio do formulário de e-mail). Marque `generate_lead` como evento-chave no GA4.
+- **Política de privacidade:** o texto passa a mencionar o GA4 automaticamente quando o ID está preenchido.
+
+### Passo a passo
+1. **GA4:** analytics.google.com > Admin > criar propriedade > fluxo de dados da Web com a URL `https://extremedoctors.com.br`. Copie o ID de medição.
+2. **Search Console:** search.google.com/search-console > adicionar propriedade.
+   - **Prefixo do URL** (`https://extremedoctors.com.br/`) com a **meta tag HTML**: copie só o valor de `content` para `gsc_verification`, publique e clique em Verificar; ou
+   - **Domínio** com um registro **TXT** no Registro.br ("Configurar endereçamento"), que cobre `www` e todas as variações.
+3. Envie `https://extremedoctors.com.br/sitemap.xml` no Search Console.
+4. No GA4, vincule o Search Console (Admin > Vínculos de produtos > Search Console).
+5. Depois de publicar, teste: abra o site, aceite os cookies e veja o evento em tempo real no GA4 (Relatórios > Tempo real).
+
 ## Rodar localmente
 ```bash
 pip install markdown pyyaml

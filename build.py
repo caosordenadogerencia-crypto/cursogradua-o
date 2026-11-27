@@ -129,6 +129,13 @@ def build(preview: bool):
     # todas as URLs absolutas (canonical, sitemap, schema, rss) já incluem a subpasta
     domain = site["domain"].rstrip("/") + base_path
 
+    # Search Console (meta de verificação) e GA4 (carregado só após consentimento)
+    gsc = (site.get("gsc_verification") or "").strip()
+    ga_id = (site.get("ga4_measurement_id") or "").strip()
+    head_extra = f'<meta name="google-site-verification" content="{html.escape(gsc)}">' if gsc else ""
+    body_end = (f'<script>window.GA_ID="{html.escape(ga_id)}";</script>'
+                '<script src="/analytics.js" defer></script>') if ga_id else ""
+
     def prefix_links(h: str) -> str:
         """Prefixa links internos (href/src começando com '/') com a subpasta, se houver."""
         if not base_path:
@@ -150,6 +157,8 @@ def build(preview: bool):
             "content": content,
             "year": today.year,
             "footer_note": html.escape(site["disclaimer"]),
+            "head_extra": head_extra,
+            "body_end": body_end,
         })
         html_out = prefix_links(html_out)
         target = OUT / path.strip("/") / "index.html" if path != "/" else OUT / "index.html"
@@ -239,9 +248,12 @@ def build(preview: bool):
     page("/divulgacao/", "Divulgação de links de afiliado", "Como ganhamos dinheiro com este site.", """<h1>Divulgação de links de afiliado</h1>
 <p>Este site pode conter links de afiliado. Se você comprar um produto por um desses links, podemos receber uma comissão, sem custo adicional para você.</p>
 <p>Só indicamos produtos que avaliamos, e a comissão não altera o que escrevemos sobre eles. Links patrocinados levam o atributo <code>rel="sponsored"</code>.</p>""")
+    analytics_note = ("<p>Usamos o Google Analytics 4 para medir a audiência do site (páginas visitadas, origem do acesso e cliques em links). "
+                      "Ele só é carregado se você aceitar os cookies no aviso exibido no site. Você pode recusar ou mudar de ideia em "
+                      "\"Preferências de cookies\", no rodapé.</p>\n") if ga_id else ""
     page("/privacidade/", "Política de privacidade", "Como tratamos seus dados (LGPD).", f"""<h1>Política de privacidade</h1>
 <p>Coletamos apenas o e-mail que você informa voluntariamente para receber nossos conteúdos. Usamos esse dado somente para enviar e-mails do {html.escape(site['name'])} e você pode cancelar a qualquer momento pelo link no rodapé de cada mensagem.</p>
-<p>Não vendemos seus dados. Para solicitar acesso, correção ou exclusão (LGPD), escreva para {html.escape(site['contact_email'])}.</p>
+{analytics_note}<p>Não vendemos seus dados. Para solicitar acesso, correção ou exclusão (LGPD), escreva para {html.escape(site['contact_email'])}.</p>
 <p><em>Modelo inicial: revise com um profissional antes de publicar.</em></p>""")
     page("/404.html".replace(".html", "/"), "Página não encontrada", "Página não encontrada.",
          "<h1>Página não encontrada</h1><p><a href='/'>Voltar ao início</a></p>", noindex=True)
