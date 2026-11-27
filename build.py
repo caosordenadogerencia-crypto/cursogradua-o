@@ -95,7 +95,7 @@ def email_form(site: dict) -> str:
   <h3>{html.escape(lm['title'])}</h3>
   <p>{html.escape(lm['description'])}</p>
   <label for="email-optin">Seu melhor e-mail</label>
-  <input type="email" name="email" id="email-optin" required autocomplete="email" placeholder="voce@escritorio.com.br">
+  <input type="email" name="email" id="email-optin" required autocomplete="email" placeholder="voce@email.com">
   <button type="submit">Quero receber</button>
   <p class="fine">Sem spam. Você pode cancelar quando quiser. Veja a <a href="/privacidade/">política de privacidade</a>.</p>
 </form>"""
