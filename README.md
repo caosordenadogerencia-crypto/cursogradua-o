@@ -1,0 +1,58 @@
+# Proficiência na Pós — site de afiliados (SEO + GEO + e-mail)
+
+Site estático em Python (sem servidor, custo ~zero) sobre provas de proficiência em línguas para mestrado e doutorado.
+Os artigos entram no ar sozinhos na data programada.
+
+## Como funciona o automático
+1. `content/article_map.csv`: mapa dos 30 artigos (palavra-chave, intenção, data).
+2. `content/articles/*.md`: artigos. Só vão ao ar os com `status: published` e `date` <= hoje.
+3. `.github/workflows/publish.yml`: toda segunda e quinta o GitHub reconstrói o site e publica na Vercel.
+4. Opcional: `scripts/draft_article.py` rascunha os artigos que faltam com a API da Anthropic (`status: review`).
+
+Já escritos: 6 artigos (1 a 6 do mapa). Faltam 24.
+
+## Hospedagem: Vercel, no domínio extremedoctors.com.br
+O site tem domínio próprio, separado do Portrait Hunter. Não é preciso rewrite nem subpasta (o gerador ainda aceita `base_path` em `site.json`, caso um dia você queira servir em subpasta).
+
+### Passo a passo
+1. **Repositório**: crie um repositório no GitHub com esta pasta e envie o código.
+2. **Projeto na Vercel**: crie um projeto (ex.: `extremedoctors`) sem framework. Anote o `VERCEL_PROJECT_ID` e o `VERCEL_ORG_ID` (Project Settings > General; ou rode `npx vercel link` localmente e veja `.vercel/project.json`).
+3. **Token**: crie um token em vercel.com/account/tokens.
+4. **Secrets no GitHub** (Settings > Secrets and variables > Actions): `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`.
+5. **Primeiro deploy**: rode o workflow "Publicar site (Vercel)" manualmente (Actions > Run workflow).
+6. **Domínio**: na Vercel, Project > Settings > Domains, adicione `extremedoctors.com.br` e `www.extremedoctors.com.br`. A Vercel mostra os registros DNS exatos a criar no seu provedor de domínio (por exemplo, no Registro.br). Use os valores que ela indicar. Defina um dos dois como principal e redirecione o outro.
+7. **Teste**: abra `https://extremedoctors.com.br/`. A propagação do DNS pode levar de minutos a algumas horas.
+8. **Search Console**: adicione a propriedade do domínio e envie `https://extremedoctors.com.br/sitemap.xml`.
+
+### Outros itens
+- E-mail de contato: o `site.json` usa `contato@extremedoctors.com.br`. Crie essa caixa (ou troque por outro e-mail) antes de publicar.
+- Crie a conta do provedor de e-mail, copie a URL do formulário para `email_form_action` e monte a automação com `emails/sequencia-boas-vindas.md`.
+- Na Hotmart, solicite a afiliação do **Curso de Proficiência em Inglês** (por aprovação) e cole o **Hotlink original** em `site.json > products.curso_ingles.url`.
+- Material de isca: checklist do edital + plano de 30 dias (conteúdo-base nos artigos 4 e 5).
+
+### Anúncios e pixel (LGPD)
+Para formar audiências de remarketing, instale o pixel (Meta/Google) **com aviso de cookies e consentimento** e atualize a política de privacidade. O site já tem uma política-modelo para você revisar.
+
+## Rodar localmente
+```bash
+pip install markdown pyyaml
+python build.py --preview   # inclui rascunhos e artigos futuros (noindex)
+python build.py             # só o que está publicável hoje
+```
+
+## Regras do programa de afiliados (produto Curso de Proficiência em Inglês)
+- Comissão de 20% sobre o valor líquido (cerca de R$ 100 no preço de R$ 597), paga depois do prazo de garantia. Venda reembolsada não gera comissão. Sem cupom.
+- **Não compre pelo próprio link** (mesmo CPF, telefone, e-mail ou endereço): anula a comissão.
+- Palavras proibidas na divulgação: "vai aceitar", "aprovação garantida", "fique fluente". Pode-se dizer que o certificado "pode ser aceito; quem decide é a coordenação".
+- **Sem anúncio pago com a marca ou o nome da professora.**
+- **Nenhuma promessa** de aprovação, de aceitação automática ou de fluência.
+- Dados do produtor (alunos, programas) só com "segundo o produtor".
+
+O conteúdo e o script de rascunhos já seguem essas regras. Releia a página do produto na Hotmart de tempos em tempos: as regras podem mudar.
+
+## Antes de publicar, confira
+- Preço e comissão: o produtor informa R$ 597 e cerca de R$ 100 por venda (20% do valor líquido). O "receba até" da Hotmart usa preços antigos e não vale.
+- Divulgação de afiliado visível; links com `rel="sponsored"` (já automático).
+- As páginas de privacidade e divulgação são modelos: revise.
+- Nada de promessa de resultado.
+- Rascunhos automáticos: revisar antes de mudar para `published` (nunca citar regra de instituição específica sem conferir).

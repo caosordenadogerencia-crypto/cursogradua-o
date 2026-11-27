@@ -1,0 +1,63 @@
+name: Publicar site (Vercel)
+
+on:
+  schedule:
+    # Segundas e quintas, 11:00 UTC (08:00 em Brasília). Libera os artigos cuja data chegou.
+    - cron: "0 11 * * 1,4"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Instalar dependências
+        run: pip install markdown pyyaml anthropic
+
+      # Opcional: gera rascunhos novos. Só roda se existir o secret ANTHROPIC_API_KEY
+      # e a variável de repositório DRAFT_ENABLED=true. Por padrão os rascunhos ficam
+      # com status 'review' e NÃO vão ao ar até você revisar e mudar para 'published'.
+      - name: Gerar rascunhos (opcional)
+        if: ${{ vars.DRAFT_ENABLED == 'true' && github.event_name != 'push' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}
+        run: |
+          python scripts/draft_article.py --max 2
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/articles
+          git diff --cached --quiet || (git commit -m "Novos rascunhos de artigos" && git push)
+
+      - name: Gerar site
+        run: python build.py
+
+      - name: Publicar na Vercel (produção)
+        if: ${{ env.VERCEL_TOKEN != '' }}
+        run: npx --yes vercel@latest deploy public --prod --yes --token "$VERCEL_TOKEN"
+
+      - name: Aviso (secrets da Vercel ausentes)
+        if: ${{ env.VERCEL_TOKEN == '' }}
+        run: echo "::warning::Site gerado, mas não publicado: defina os secrets VERCEL_TOKEN, VERCEL_ORG_ID e VERCEL_PROJECT_ID (veja o README)."

@@ -1,0 +1,31 @@
+:root{--bg:#fff;--fg:#1c1f26;--muted:#5b6270;--accent:#1f4e79;--soft:#f3f6fa;--line:#dde3ec}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#e8ebf0;--muted:#a3abb8;--accent:#7fb2e5;--soft:#1d222a;--line:#2d343f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,.site-header,.site-footer{max-width:760px;margin:0 auto;padding:0 16px}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;color:var(--fg);text-decoration:none}
+a{color:var(--accent)}
+h1{line-height:1.2;font-size:2rem;margin:1.2rem 0 .4rem}
+h2{margin-top:2rem;line-height:1.25}
+.meta,.fine,.crumbs{color:var(--muted);font-size:.9rem}
+.tldr{background:var(--soft);border-left:4px solid var(--accent);padding:12px 16px;margin:1rem 0;border-radius:4px}
+.disclosure{font-size:.85rem;color:var(--muted)}
+.draft{background:#fff3cd;color:#664d03;padding:8px 12px;border-radius:4px;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:.95rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+pre,code{font-family:ui-monospace,Menlo,monospace}
+pre{background:var(--soft);padding:12px;border-radius:6px;overflow-x:auto;white-space:pre-wrap}
+blockquote{margin:1rem 0;padding:.2rem 1rem;border-left:4px solid var(--line);color:var(--muted)}
+.optin{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:16px;margin:2rem 0}
+.optin h3{margin:0 0 .3rem}
+.optin input{width:100%;padding:10px;font-size:1rem;margin:6px 0;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg)}
+.optin button{background:var(--accent);color:#fff;border:0;padding:10px 18px;font-size:1rem;border-radius:6px;cursor:pointer}
+.cards{list-style:none;padding:0}
+.cards li{padding:12px 0;border-bottom:1px solid var(--line)}
+.cards a{font-weight:600;display:block}
+.cards span{color:var(--muted);font-size:.92rem}
+details{border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+.site-footer{color:var(--muted);font-size:.85rem;padding-top:24px;padding-bottom:40px;border-top:1px solid var(--line);margin-top:3rem}

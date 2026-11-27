@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+<link rel="canonical" href="{{canonical}}">
+<link rel="alternate" type="application/rss+xml" title="{{site_name}}" href="/rss.xml">
+<link rel="stylesheet" href="/style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+{{schema}}
+</head>
+<body>
+<header class="site-header"><a class="brand" href="/">{{site_name}}</a>
+<nav><a href="/sobre/">Sobre</a></nav></header>
+<main>
+{{content}}
+</main>
+<footer class="site-footer">
+<p>© {{year}} {{site_name}}. {{footer_note}}</p>
+<p><a href="/divulgacao/">Divulgação de afiliados</a> · <a href="/privacidade/">Privacidade</a> · <a href="/rss.xml">RSS</a></p>
+</footer>
+</body>
+</html>

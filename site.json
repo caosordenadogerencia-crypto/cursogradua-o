@@ -1,0 +1,36 @@
+{
+  "name": "Proficiência na Pós",
+  "tagline": "Guias práticos para passar na prova de proficiência em línguas do mestrado e do doutorado",
+  "home_title_suffix": "prova de proficiência em inglês para mestrado e doutorado",
+  "about": "O Proficiência na Pós reúne guias práticos para quem precisa comprovar proficiência em leitura de língua estrangeira no mestrado ou no doutorado: como funcionam as provas, como estudar com pouco tempo e como verificar as regras do seu programa. Nosso conteúdo é informativo e independente. Cada programa de pós-graduação define as suas próprias exigências, por isso confirme sempre o edital e o regulamento do seu curso.",
+  "disclaimer": "Conteúdo informativo, sem garantia de aprovação ou de aceitação de certificados. Cada programa de pós-graduação define as suas regras: confirme no edital e com a coordenação do seu curso.",
+  "llms_description": "Site editorial em português sobre provas de proficiência em línguas estrangeiras para mestrado e doutorado: formato das provas, estratégias de leitura, planos de estudo e como verificar as regras do programa.",
+  "domain": "https://extremedoctors.com.br",
+  "lang": "pt-BR",
+  "author": "Equipe Proficiência na Pós",
+  "contact_email": "contato@extremedoctors.com.br",
+  "email_form_action": "https://buttondown.com/api/emails/embed-subscribe/SEU-USUARIO",
+  "lead_magnet": {
+    "title": "Checklist do edital + plano de estudo de 30 dias",
+    "description": "O que conferir no edital sobre proficiência e um plano semana a semana para estudar a prova de leitura em inglês."
+  },
+  "products": {
+    "curso_ingles": {
+      "name": "Curso de Proficiência em Inglês (Marta Garcia)",
+      "url": "https://go.hotmart.com/V108696210E?dp=1",
+      "note": "Hotlink de afiliado da Hotmart informado pelo dono do site. Confirme que a afiliação está aprovada e que o link redireciona para a página do curso (teste em janela anônima)."
+    }
+  },
+  "clusters": {
+    "guia": "Guia da prova",
+    "estrategia": "Estratégias de leitura",
+    "plano": "Plano de estudo",
+    "edital": "Edital e regras",
+    "certificado": "Certificados e alternativas",
+    "linguas": "Outras línguas",
+    "cursos": "Cursos e materiais",
+    "area": "Por área do conhecimento",
+    "tecnicas": "Técnicas e vocabulário",
+    "pos_prova": "Depois da prova"
+  }
+}
