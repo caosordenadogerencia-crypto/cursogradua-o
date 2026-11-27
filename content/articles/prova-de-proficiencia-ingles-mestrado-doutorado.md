@@ -22,6 +22,9 @@ Quem entra no mestrado ou no doutorado costuma descobrir, logo no começo, que p
 
 Este guia explica o que a prova costuma cobrar e como organizar a preparação. Para os detalhes que valem no seu caso, o documento que manda é o **regulamento ou edital do seu programa**.
 
+!!! dica "A regra de ouro"
+    O documento que manda é o **regulamento ou edital do seu programa**. Tudo aqui é orientação geral: confirme o que vale para você antes de se planejar.
+
 ## O que é a prova de proficiência
 
 É um exame, aplicado pelo programa ou por uma instituição externa, que verifica se você consegue ler e compreender textos da sua área em outra língua. O objetivo é garantir que você acesse a literatura científica internacional durante a pesquisa.

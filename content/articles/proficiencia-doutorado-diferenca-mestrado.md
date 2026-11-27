@@ -1,7 +1,7 @@
 ---
 title: "Proficiência no doutorado: o que muda em relação ao mestrado"
 description: "Como costuma ser a exigência de proficiência no doutorado em comparação com o mestrado: número de línguas, nível e formato. Confira sempre o seu regulamento."
-date: 2027-01-14
+date: 2027-01-28
 status: published
 cluster: guia
 cta:

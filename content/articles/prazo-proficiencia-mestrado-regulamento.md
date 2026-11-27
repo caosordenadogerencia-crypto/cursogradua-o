@@ -2,7 +2,7 @@
 title: "Prazo para comprovar a proficiência no mestrado: o que verificar no regulamento"
 seo_title: "Prazo da proficiência no mestrado: o que conferir"
 description: "Quando comprovar a proficiência no mestrado ou doutorado? Veja o que conferir no regulamento do programa e como se organizar para não perder o prazo."
-date: 2026-12-24
+date: 2026-12-21
 status: published
 cluster: edital
 cta:
@@ -49,6 +49,9 @@ Esses são exemplos de como os regulamentos costumam se organizar. O seu pode co
 - **Deixe margem para uma segunda tentativa**, se o regulamento permitir.
 - **Se pretende usar certificado externo**, considere o tempo de agendamento, de aplicação e de emissão. Veja [como confirmar que o seu programa aceita](/certificado-proficiencia-aceito-programa-pos/).
 - Monte o [plano de 30 dias](/plano-estudo-proficiencia-ingles-30-dias/) a partir da data real.
+
+!!! importante "Marque as datas hoje"
+    Coloque no calendário a data da prova **e** a data-limite do regulamento, com um alerta duas semanas antes. Parece bobo, mas evita o susto.
 
 ## Se o prazo já está apertado
 

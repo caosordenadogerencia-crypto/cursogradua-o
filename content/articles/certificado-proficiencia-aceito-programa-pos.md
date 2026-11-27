@@ -38,6 +38,9 @@ Pagar por um certificado e descobrir depois que o programa **não o aceita** é 
 3. **Secretaria ou coordenação do curso**: confirme por e-mail.
 4. **Colegas já matriculados**: ajudam, mas não substituem a resposta oficial.
 
+!!! atencao "A regra de ouro"
+    Quem decide é o **seu programa**. Nenhum curso ou empresa pode garantir aceitação em todos os programas. Peça a confirmação **por escrito**.
+
 ## Modelo de e-mail para a coordenação
 
 > Assunto: Dúvida sobre comprovação de proficiência em língua inglesa

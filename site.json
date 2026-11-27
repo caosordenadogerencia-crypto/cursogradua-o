@@ -1,6 +1,6 @@
 {
   "name": "Proficiência na Pós",
-  "tagline": "Guias práticos para passar na prova de proficiência em línguas do mestrado e do doutorado",
+  "tagline": "Guias diretos para entender a prova de proficiência, estudar com método e confirmar o que o seu programa aceita",
   "home_title_suffix": "prova de proficiência em inglês para mestrado e doutorado",
   "about": "O Proficiência na Pós reúne guias práticos para quem precisa comprovar proficiência em leitura de língua estrangeira no mestrado ou no doutorado: como funcionam as provas, como estudar com pouco tempo e como verificar as regras do seu programa. Nosso conteúdo é informativo e independente. Cada programa de pós-graduação define as suas próprias exigências, por isso confirme sempre o edital e o regulamento do seu curso.",
   "disclaimer": "Conteúdo informativo, sem garantia de aprovação ou de aceitação de certificados. Cada programa de pós-graduação define as suas regras: confirme no edital e com a coordenação do seu curso.",
@@ -45,5 +45,48 @@
     "pos_prova": "Depois da prova"
   },
   "ga4_measurement_id": "",
-  "gsc_verification": ""
+  "gsc_verification": "",
+  "home_start": [
+    "prova-de-proficiencia-ingles-mestrado-doutorado",
+    "como-passar-prova-proficiencia-ingles",
+    "plano-estudo-proficiencia-ingles-30-dias"
+  ],
+  "home_paths": [
+    {
+      "slug": "prazo-proficiencia-mestrado-regulamento",
+      "emoji": "⏰",
+      "title": "O prazo está apertado",
+      "text": "O que conferir no regulamento e como se organizar."
+    },
+    {
+      "slug": "certificado-proficiencia-aceito-programa-pos",
+      "emoji": "🤔",
+      "title": "Meu programa aceita certificado?",
+      "text": "Como confirmar com a coordenação, com modelo de e-mail."
+    },
+    {
+      "slug": "plano-estudo-proficiencia-ingles-30-dias",
+      "emoji": "📚",
+      "title": "Quero estudar por conta própria",
+      "text": "Um plano de 30 dias, semana a semana."
+    },
+    {
+      "slug": "curso-proficiencia-ingles-mestrado-vale-a-pena",
+      "emoji": "💡",
+      "title": "Vale a pena fazer um curso?",
+      "text": "Critérios para decidir, sem cair em promessa vazia."
+    },
+    {
+      "slug": "proficiencia-espanhol-mestrado",
+      "emoji": "🌎",
+      "title": "Vou fazer a prova de espanhol",
+      "text": "Como funciona e quais falsos amigos evitar."
+    },
+    {
+      "slug": "reprovei-proficiencia-ingles-o-que-fazer",
+      "emoji": "🔁",
+      "title": "Reprovei. E agora?",
+      "text": "Um passo a passo para ajustar a rota."
+    }
+  ]
 }

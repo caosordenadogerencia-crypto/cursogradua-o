@@ -1,7 +1,7 @@
 ---
 title: "Plano de estudo para a prova de proficiência em inglês em 30 dias"
 description: "Plano semana a semana para estudar a prova de proficiência em leitura: o que fazer, quanto tempo por dia e como treinar com provas anteriores."
-date: 2026-12-14
+date: 2026-12-24
 status: published
 cluster: plano
 cta:
@@ -20,7 +20,8 @@ faq:
 
 Este plano assume que a prova é de **leitura e interpretação de textos acadêmicos**. Se a sua tem outro formato, adapte. O princípio é treinar o que a prova cobra, todos os dias, com tempo marcado.
 
-> Antes de começar, leia o regulamento e consiga provas anteriores do seu programa. Veja o [guia completo](/prova-de-proficiencia-ingles-mestrado-doutorado/).
+!!! passo "Antes de começar"
+    Leia o regulamento e consiga provas anteriores do seu programa. Veja o [guia completo](/prova-de-proficiencia-ingles-mestrado-doutorado/).
 
 ## Rotina diária (45 a 90 minutos)
 

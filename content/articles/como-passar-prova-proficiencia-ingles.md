@@ -20,7 +20,8 @@ faq:
 
 Muita gente trava na prova de proficiência por achar que precisa entender cada palavra do texto. Na maioria dos formatos de leitura, o que conta é outra coisa: **encontrar a informação certa e interpretá-la corretamente**. Isso é técnica, e dá para treinar.
 
-> As regras variam por programa. Confira o formato, o tempo e o uso de dicionário no seu regulamento.
+!!! nota "As regras variam por programa"
+    Confira o formato, o tempo e o uso de dicionário no seu regulamento.
 
 ## 1. Leia as questões antes do texto
 
@@ -54,6 +55,9 @@ Palavras como *however, although, whereas, therefore, despite* mudam a direção
 ## 7. Não traduza palavra por palavra
 
 Traduzir tudo é lento e gera frases sem sentido. Procure o **sentido do bloco**. Se uma palavra desconhecida não bloqueia a compreensão, siga em frente.
+
+!!! dica "Palavra desconhecida? Calma"
+    Se ela não bloqueia a resposta da questão, siga em frente. Volte depois, se sobrar tempo.
 
 ## 8. Gerencie o tempo
 

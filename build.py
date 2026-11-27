@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gerador de site estático para o projeto IA na Advocacia.
+"""Gerador de site estático (afiliados, SEO e GEO) — Proficiência na Pós.
 
 Uso:
   python build.py            # publica só artigos com status=published e data <= hoje
@@ -27,6 +27,63 @@ STATIC = ROOT / "static"
 OUT = ROOT / "public"
 
 SHORTCODE = re.compile(r"\[\[produto:([a-z0-9_]+)\|([^\]]+)\]\]")
+
+
+CLUSTER_EMOJI = {
+    "guia": "📘", "estrategia": "🎯", "plano": "🗓️", "edital": "📋", "certificado": "🎓",
+    "linguas": "🌎", "cursos": "💡", "area": "🧭", "tecnicas": "🔤", "pos_prova": "🔁",
+}
+CLUSTER_HUE = {
+    "guia": 225, "estrategia": 160, "plano": 270, "edital": 28, "certificado": 335,
+    "linguas": 190, "cursos": 42, "area": 100, "tecnicas": 295, "pos_prova": 12,
+}
+
+HERO_SVG = """<svg viewBox="0 0 320 260" role="img" aria-label="Ilustração de uma prova com um visto" class="hero-svg">
+<rect x="34" y="22" width="196" height="216" rx="18" class="svg-paper"/>
+<rect x="58" y="52" width="104" height="12" rx="6" class="svg-title"/>
+<rect x="58" y="82" width="148" height="8" rx="4" class="svg-line"/>
+<rect x="58" y="102" width="132" height="8" rx="4" class="svg-line"/>
+<rect x="58" y="122" width="148" height="8" rx="4" class="svg-line"/>
+<rect x="58" y="142" width="96" height="8" rx="4" class="svg-line"/>
+<rect x="58" y="172" width="70" height="24" rx="12" class="svg-pill"/>
+<circle cx="236" cy="176" r="46" class="svg-badge"/>
+<path d="M213 176l16 17 30-36" class="svg-check" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="268" cy="52" r="10" class="svg-dot1"/><circle cx="288" cy="86" r="6" class="svg-dot2"/><circle cx="22" cy="196" r="7" class="svg-dot2"/>
+</svg>"""
+
+
+def chip(site: dict, cluster: str) -> str:
+    name = site["clusters"].get(cluster, "")
+    if not name:
+        return ""
+    return f'<span class="chip chip-{cluster}">{CLUSTER_EMOJI.get(cluster, "📄")} {html.escape(name)}</span>'
+
+
+def post_card(a: dict, site: dict) -> str:
+    return (f'<a class="post-card" href="/{a["slug"]}/">{chip(site, a.get("cluster", ""))}'
+            f'<span class="post-card-title">{html.escape(a["title"])}</span>'
+            f'<span class="post-card-desc">{html.escape(a["description"])}</span>'
+            f'<span class="post-card-meta">{reading_minutes(a["body"])} min de leitura →</span></a>')
+
+
+def build_toc(md, has_faq: bool) -> str:
+    entries = [(t["id"], html.unescape(t["name"])) for t in getattr(md, "toc_tokens", []) if t["level"] == 2]
+    if has_faq:
+        entries.append(("faq", "Perguntas frequentes"))
+    if len(entries) < 3:
+        return ""
+    li = "".join(f'<li><a href="#{i}">{html.escape(n)}</a></li>' for i, n in entries)
+    return f'<nav class="toc" aria-label="Neste artigo"><p class="toc-title">Neste artigo</p><ol>{li}</ol></nav>'
+
+
+def related_posts(a: dict, live: list, n: int = 3) -> list:
+    def score(x):
+        same_cluster = 2 if x.get("cluster") == a.get("cluster") else 0
+        same_product = 1 if (a.get("cta") and (x.get("cta") or {}).get("produto") == a["cta"].get("produto")) else 0
+        return same_cluster + same_product
+    pool = [x for x in live if x["slug"] != a["slug"]]
+    pool.sort(key=lambda x: (-score(x), x["date"]))
+    return pool[:n]
 
 
 def load_site():
@@ -177,10 +234,13 @@ def build(preview: bool):
         if not base_path:
             return h
         return re.sub(r"""(href|src)=(["'])/(?!/)""", lambda m: f"{m.group(1)}={m.group(2)}{base_path}/", h)
-    md = markdown.Markdown(extensions=["extra", "toc", "sane_lists"])
+    md = markdown.Markdown(extensions=["extra", "toc", "sane_lists", "admonition"],
+                           extension_configs={"toc": {"toc_depth": "2-2", "permalink": False}})
 
-    def page(path: str, title: str, desc: str, content: str, schema: str = "", noindex=False):
+    def page(path: str, title: str, desc: str, content: str, schema: str = "", noindex=False, plain=False):
         url = f"{domain}{path}"
+        if plain:
+            content = f'<div class="post plain">{content}</div>'
         html_out = render(base, {
             "lang": site["lang"],
             "title": html.escape(title),
@@ -202,19 +262,24 @@ def build(preview: bool):
         target.write_text(html_out, encoding="utf-8")
 
     # --- artigos ---
+    live_articles = sorted([a for a in articles if a["is_live"]], key=lambda a: a["date"], reverse=True)
+    live_by_slug = {a["slug"]: a for a in live_articles}
+
     for a in articles:
         md.reset()
         body = apply_shortcodes(a["body"], site, warnings, a["slug"])
         body_html = md.convert(body)
+        body_html = body_html.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
         url = f"{domain}/{a['slug']}/"
-        cluster_name = site["clusters"].get(a.get("cluster", ""), "")
+        cluster = a.get("cluster", "")
+        cluster_name = site["clusters"].get(cluster, "")
 
         faq_html, faq_ld = "", None
         if a.get("faq"):
             items = "".join(
                 f"<details><summary>{html.escape(q['q'])}</summary><p>{html.escape(q['a'])}</p></details>"
                 for q in a["faq"])
-            faq_html = f"<section class='faq'><h2>Perguntas frequentes</h2>{items}</section>"
+            faq_html = f"<section class='faq' id='faq'><h2>Perguntas frequentes</h2>{items}</section>"
             faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
                       "mainEntity": [{"@type": "Question", "name": q["q"],
                                       "acceptedAnswer": {"@type": "Answer", "text": q["a"]}}
@@ -233,7 +298,8 @@ def build(preview: bool):
             "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Início", "item": domain + "/"},
-                {"@type": "ListItem", "position": 2, "name": a["title"], "item": url}]}
+                {"@type": "ListItem", "position": 2, "name": "Guias", "item": domain + "/guias/"},
+                {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}
         schema = jsonld(article_ld) + jsonld(crumbs_ld) + (jsonld(faq_ld) if faq_ld else "")
 
         upd = a.get("updated", a["date"])
@@ -241,66 +307,160 @@ def build(preview: bool):
             upd = dt.date.fromisoformat(str(upd))
         resumo = ""
         if a.get("resumo"):
-            resumo = ("<aside class='tldr'><strong>Resposta rápida:</strong> "
-                      + html.escape(a["resumo"]) + "</aside>")
+            resumo = ("<aside class='tldr'><span class='tldr-icon' aria-hidden='true'>⚡</span><div>"
+                      "<p class='tldr-title'>Resposta rápida</p><p>" + html.escape(a["resumo"]) + "</p></div></aside>")
         draft_banner = "" if a["is_live"] else "<p class='draft'>RASCUNHO — não publicado</p>"
         disclosure = ("<p class='disclosure'>Transparência: esta página pode conter links de afiliado. "
                       "Se você comprar por eles, podemos receber comissão, sem custo extra para você. "
                       "<a href='/divulgacao/'>Saiba mais</a>.</p>")
-        legal = f"<p class='fine'>{html.escape(site['disclaimer'])}</p>"
+        legal = f"<p class='fine legal'>{html.escape(site['disclaimer'])}</p>"
         cta_top = build_cta(a, site, "topo", warnings)
         cta_end = build_cta(a, site, "fim", warnings)
-        content = f"""{draft_banner}<article>
-<nav class="crumbs"><a href="/">Início</a> › {html.escape(cluster_name)}</nav>
+        toc = build_toc(md, bool(a.get("faq")))
+
+        rel = related_posts(a, live_articles)
+        related_html = ""
+        if rel:
+            related_html = ("<section class='related'><h2>Leia também</h2><div class='card-grid'>"
+                            + "".join(post_card(r, site) for r in rel) + "</div></section>")
+
+        content = f"""{draft_banner}<article class="post">
+<nav class="crumbs"><a href="/">Início</a> <span>›</span> <a href="/guias/">Guias</a> <span>›</span> {html.escape(cluster_name)}</nav>
+<header class="post-head">
+{chip(site, cluster)}
 <h1>{html.escape(a['title'])}</h1>
 <p class="meta">Atualizado em {upd.strftime('%d/%m/%Y')} · {reading_minutes(a['body'])} min de leitura</p>
-{resumo}{disclosure}
+</header>
+{resumo}
+{toc}
 {cta_top}
+<div class="prose">
 {body_html}
+</div>
 {cta_end}
 {faq_html}
+{disclosure}
 {email_form(site)}
 {legal}
-</article>"""
+</article>
+{related_html}"""
         page(f"/{a['slug']}/", a.get("seo_title") or a["title"], a["description"], content, schema,
              noindex=not a["is_live"])
 
-    live_articles = [a for a in articles if a["is_live"]]
-
     # --- home ---
-    cards = "".join(
-        f"<li><a href='/{a['slug']}/'>{html.escape(a['title'])}</a>"
-        f"<span>{html.escape(a['description'])}</span></li>" for a in live_articles)
     home_ld = jsonld({"@context": "https://schema.org", "@type": "WebSite",
                       "name": site["name"], "url": domain + "/",
                       "inLanguage": site["lang"]})
-    home = f"""<section class="hero"><h1>{html.escape(site['name'])}</h1>
-<p>{html.escape(site['tagline'])}</p></section>
-{email_form(site)}
-<h2>Guias mais recentes</h2>
-<ul class="cards">{cards or '<li>Em breve.</li>'}</ul>"""
+
+    def live_links(entries):
+        return [(e, live_by_slug[e["slug"]]) for e in entries if e["slug"] in live_by_slug]
+
+    first_slug = next((s_ for s_ in site.get("home_start", []) if s_ in live_by_slug), None)
+    first_href = f"/{first_slug}/" if first_slug else "/guias/"
+
+    paths = live_links(site.get("home_paths", []))[:6]
+    paths_html = ""
+    if paths:
+        paths_html = ("<section class='home-sec'><h2>Qual é a sua situação?</h2><div class='card-grid'>"
+                      + "".join(f"<a class='path-card' href='/{e['slug']}/'><span class='path-emoji' aria-hidden='true'>"
+                                f"{e['emoji']}</span><span class='path-title'>{html.escape(e['title'])}</span>"
+                                f"<span class='path-text'>{html.escape(e['text'])}</span></a>" for e, _ in paths)
+                      + "</div></section>")
+
+    start = [live_by_slug[x] for x in site.get("home_start", []) if x in live_by_slug]
+    start_html = ""
+    if start:
+        start_html = ("<section class='home-sec'><h2>Comece por aqui</h2><div class='card-grid'>"
+                      + "".join(post_card(a, site) for a in start) + "</div></section>")
+
+    recent = [a for a in live_articles if a["slug"] not in {s_["slug"] for s_ in start}][:6]
+    recent_html = ""
+    if recent:
+        recent_html = ("<section class='home-sec'><h2>Guias mais recentes</h2><div class='card-grid'>"
+                       + "".join(post_card(a, site) for a in recent)
+                       + "</div><p class='more'><a href='/guias/'>Ver todos os guias →</a></p></section>")
+    empty_html = ""
+    if not live_articles:
+        empty_html = ("<section class='home-sec soon'><h2>Os primeiros guias estão chegando</h2>"
+                      "<p>Estamos publicando dois guias por semana, às segundas e quintas. "
+                      "Volte em breve ou assine o <a href='/rss.xml'>feed RSS</a>.</p></section>")
+
+    home = f"""<section class="hero">
+<div class="hero-text">
+<p class="eyebrow">Mestrado e doutorado</p>
+<h1>Prova de proficiência, sem drama</h1>
+<p class="lead">Guias diretos para entender como a prova funciona, estudar com método e confirmar o que o <strong>seu</strong> programa aceita.</p>
+<p class="hero-actions"><a class="btn" href="{first_href}">Começar pelo guia da prova</a> <a class="btn btn-ghost" href="/guias/">Ver todos os guias</a></p>
+</div>
+<div class="hero-art" aria-hidden="true">{HERO_SVG}</div>
+</section>
+{paths_html}{start_html}{recent_html}{empty_html}
+<section class="home-sec trust">
+<h2>Como a gente trabalha</h2>
+<ul class="trust-list">
+<li><span aria-hidden="true">🔎</span><div><strong>Regra do seu programa vem primeiro.</strong> Formato, prazo e certificados mudam de curso para curso. Aqui você aprende a conferir.</div></li>
+<li><span aria-hidden="true">🤝</span><div><strong>Sem promessa de aprovação.</strong> Nada de "aprovado garantido". Ensinamos método, não milagre.</div></li>
+<li><span aria-hidden="true">🏷️</span><div><strong>Transparência com afiliados.</strong> Alguns links podem render comissão, sem custo extra para você, e isso não muda o que escrevemos. <a href="/divulgacao/">Saiba mais</a>.</div></li>
+</ul>
+</section>
+{email_form(site)}"""
     page("/", f"{site['name']} — {site['home_title_suffix']}", site["tagline"], home, home_ld)
 
+    # --- índice de guias ---
+    groups = {}
+    for a in live_articles:
+        groups.setdefault(a.get("cluster", ""), []).append(a)
+    guide_sections = ""
+    for key, name in site["clusters"].items():
+        if key not in groups:
+            continue
+        guide_sections += (f"<section class='home-sec'><h2>{CLUSTER_EMOJI.get(key, '📄')} {html.escape(name)}</h2>"
+                           "<div class='card-grid'>" + "".join(post_card(a, site) for a in sorted(groups[key], key=lambda x: x['date']))
+                           + "</div></section>")
+    if not guide_sections:
+        guide_sections = "<p>Os primeiros guias chegam em breve.</p>"
+    page("/guias/", f"Todos os guias — {site['name']}", "Todos os guias sobre prova de proficiência para mestrado e doutorado, por tema.",
+         f"<header class='page-head'><h1>Todos os guias</h1><p class='lead'>Organizados por tema. Comece pelo que está mais perto da sua dúvida.</p></header>{guide_sections}")
+
     # --- páginas institucionais ---
-    page("/sobre/", f"Sobre — {site['name']}", "Quem somos e como produzimos o conteúdo.", f"""<h1>Sobre</h1>
+    page("/sobre/", f"Sobre — {site['name']}", "Quem somos e como produzimos o conteúdo.", f"""<h1>Sobre o {html.escape(site['name'])}</h1>
+<p class="lead">Um site para quem precisa passar na prova de proficiência e está cansado de explicação confusa.</p>
+<h2>Por que ele existe</h2>
 <p>{html.escape(site['about'])}</p>
-<p>Dúvidas ou correções: {html.escape(site['contact_email'])}.</p>""")
+<h2>O que a gente faz</h2>
+<ul>
+<li>Explica como as provas costumam funcionar, em português claro.</li>
+<li>Ensina técnicas de leitura que dá para treinar.</li>
+<li>Mostra como conferir, no regulamento e com a coordenação, o que o <strong>seu</strong> programa aceita.</li>
+</ul>
+<h2>O que a gente não faz</h2>
+<ul>
+<li>Não promete aprovação, nem aceitação garantida de certificados.</li>
+<li>Não substitui o edital, o regulamento ou a orientação da sua coordenação.</li>
+<li>Não aplica provas nem emite certificados.</li>
+</ul>
+<h2>Fale com a gente</h2>
+<p>Encontrou algo desatualizado ou tem uma dúvida? Escreva para {html.escape(site['contact_email'])}.</p>""", plain=True)
     page("/divulgacao/", "Divulgação de links de afiliado", "Como ganhamos dinheiro com este site.", """<h1>Divulgação de links de afiliado</h1>
-<p>Este site pode conter links de afiliado. Se você comprar um produto por um desses links, podemos receber uma comissão, sem custo adicional para você.</p>
-<p>Só indicamos produtos que avaliamos, e a comissão não altera o que escrevemos sobre eles. Links patrocinados levam o atributo <code>rel="sponsored"</code>.</p>""")
+<p class="lead">Transparência: este site pode ganhar uma comissão quando você compra por alguns dos nossos links.</p>
+<p>Se você comprar um produto por um desses links, podemos receber uma comissão, <strong>sem custo adicional para você</strong>.</p>
+<h2>O que isso muda no conteúdo?</h2>
+<p>Nada. Só indicamos produtos que avaliamos, dizemos o que são dados do produtor ("segundo o produtor") e deixamos claro que cada programa de pós-graduação decide o que aceita.</p>
+<p>Links de afiliado levam o atributo <code>rel="sponsored"</code>, e as caixas com botão trazem o aviso de comissão.</p>""", plain=True)
     analytics_note = ("<p>Usamos o Google Analytics 4 para medir a audiência do site (páginas visitadas, origem do acesso e cliques em links). "
                       "Ele só é carregado se você aceitar os cookies no aviso exibido no site. Você pode recusar ou mudar de ideia em "
                       "\"Preferências de cookies\", no rodapé.</p>\n") if ga_id else ""
     page("/privacidade/", "Política de privacidade", "Como tratamos seus dados (LGPD).", f"""<h1>Política de privacidade</h1>
 <p>Coletamos apenas o e-mail que você informa voluntariamente para receber nossos conteúdos. Usamos esse dado somente para enviar e-mails do {html.escape(site['name'])} e você pode cancelar a qualquer momento pelo link no rodapé de cada mensagem.</p>
 {analytics_note}<p>Não vendemos seus dados. Para solicitar acesso, correção ou exclusão (LGPD), escreva para {html.escape(site['contact_email'])}.</p>
-<p><em>Modelo inicial: revise com um profissional antes de publicar.</em></p>""")
+<p><em>Modelo inicial: revise com um profissional antes de publicar.</em></p>""", plain=True)
     page("/404.html".replace(".html", "/"), "Página não encontrada", "Página não encontrada.",
-         "<h1>Página não encontrada</h1><p><a href='/'>Voltar ao início</a></p>", noindex=True)
+         "<h1>Opa, essa página não existe (ainda)</h1><p class='lead'>O link pode estar errado ou o guia ainda não foi publicado.</p>"
+         "<p><a class='btn' href='/guias/'>Ver todos os guias</a> <a class='btn btn-ghost' href='/'>Voltar ao início</a></p>", noindex=True, plain=True)
     shutil.copy(OUT / "404" / "index.html", OUT / "404.html")
 
     # --- sitemap, robots, rss, llms.txt ---
-    urls = [domain + "/", domain + "/sobre/", domain + "/divulgacao/", domain + "/privacidade/"]
+    urls = [domain + "/", domain + "/guias/", domain + "/sobre/", domain + "/divulgacao/", domain + "/privacidade/"]
     sm = ["<?xml version='1.0' encoding='UTF-8'?>",
           "<urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>"]
     for u in urls:

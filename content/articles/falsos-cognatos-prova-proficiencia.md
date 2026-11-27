@@ -1,7 +1,7 @@
 ---
 title: "Falsos cognatos que derrubam candidatos na prova de proficiência"
 description: "Lista de falsos cognatos em inglês mais comuns em textos acadêmicos e provas de proficiência, com significado correto e exemplos."
-date: 2026-12-17
+date: 2027-01-04
 status: published
 cluster: tecnicas
 cta:
@@ -50,6 +50,9 @@ Em contexto acadêmico, preste atenção especial a *actually, eventually, assum
 - *"This study proposes a **novel** approach."* → "Este estudo propõe uma abordagem **inovadora**."
 - *"The model **assumes** a normal distribution."* → "O modelo **pressupõe** uma distribuição normal."
 - *"A **comprehensive** review of the literature."* → "Uma revisão **abrangente** da literatura."
+
+!!! dica "Monte o seu caderno de armadilhas"
+    Cada vez que errar por causa de um falso cognato, anote a palavra, o sentido certo e a frase onde apareceu. Em duas semanas você terá uma lista **sua**, que vale mais do que qualquer tabela pronta.
 
 ## Como treinar
 

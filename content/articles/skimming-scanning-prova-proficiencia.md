@@ -2,7 +2,7 @@
 title: "Skimming e scanning na prova de proficiência: como localizar respostas rápido"
 seo_title: "Skimming e scanning na prova de proficiência"
 description: "Entenda skimming e scanning, as duas técnicas de leitura mais úteis na prova de proficiência, e aprenda a usá-las para encontrar respostas com rapidez."
-date: 2027-01-04
+date: 2027-01-18
 status: published
 cluster: estrategia
 cta:

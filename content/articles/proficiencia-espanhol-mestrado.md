@@ -2,7 +2,7 @@
 title: "Proficiência em espanhol para mestrado: como funciona a prova e como se preparar"
 seo_title: "Proficiência em espanhol para mestrado: como funciona"
 description: "Como costuma ser a prova de proficiência em espanhol no mestrado e no doutorado, falsos amigos, plano de estudo e o que confirmar no regulamento do programa."
-date: 2027-01-18
+date: 2026-12-14
 status: published
 cluster: linguas
 cta:
@@ -21,7 +21,8 @@ faq:
 
 Se o seu programa exige proficiência em espanhol, a primeira impressão costuma ser de alívio: a língua parece "quase português". Essa proximidade ajuda na leitura, mas também cria uma armadilha: você acha que entendeu, e erra a questão. A boa notícia é que dá para treinar de forma organizada.
 
-> Cada programa define o formato, o nível, o prazo e o que aceita como comprovação. Leia o regulamento antes de tudo. Veja o [guia geral da prova de proficiência](/prova-de-proficiencia-ingles-mestrado-doutorado/), que também vale para o espanhol.
+!!! nota "Regra do seu programa em primeiro lugar"
+    Cada programa define o formato, o nível, o prazo e o que aceita como comprovação. Leia o regulamento antes de tudo. Veja o [guia geral da prova de proficiência](/prova-de-proficiencia-ingles-mestrado-doutorado/), que também vale para o espanhol.
 
 ## Como costuma ser a prova
 

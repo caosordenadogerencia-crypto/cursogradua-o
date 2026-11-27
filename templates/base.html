@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
 <meta name="robots" content="{{robots}}">
@@ -17,15 +18,22 @@
 {{head_extra}}
 </head>
 <body>
-<header class="site-header"><a class="brand" href="/">{{site_name}}</a>
-<nav><a href="/sobre/">Sobre</a></nav></header>
-<main>
+<div id="progress" aria-hidden="true"></div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+<a class="brand" href="/"><span class="brand-mark" aria-hidden="true">P</span><span>{{site_name}}</span></a>
+<nav class="nav" aria-label="Principal"><a href="/guias/">Guias</a><a href="/sobre/">Sobre</a></nav>
+</header>
+<main id="conteudo">
 {{content}}
 </main>
 <footer class="site-footer">
-<p>© {{year}} {{site_name}}. {{footer_note}}</p>
-<p><a href="/divulgacao/">Divulgação de afiliados</a> · <a href="/privacidade/">Privacidade</a> · <a href="/rss.xml">RSS</a></p>
+<p class="foot-brand"><strong>{{site_name}}</strong> · {{tagline}}</p>
+<p>{{footer_note}}</p>
+<p class="foot-links"><a href="/guias/">Guias</a> · <a href="/sobre/">Sobre</a> · <a href="/divulgacao/">Divulgação de afiliados</a> · <a href="/privacidade/">Privacidade</a> · <a href="/rss.xml">RSS</a></p>
+<p class="fine">© {{year}} {{site_name}}</p>
 </footer>
 {{body_end}}
+<script>(function(){var b=document.getElementById('progress');if(!b)return;function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')'}document.addEventListener('scroll',u,{passive:true});u()})();</script>
 </body>
 </html>

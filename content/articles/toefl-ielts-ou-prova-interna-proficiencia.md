@@ -1,7 +1,7 @@
 ---
 title: "TOEFL, IELTS ou prova interna: qual escolher para o mestrado"
 description: "Compare TOEFL, IELTS e prova interna de proficiência na pós-graduação: formato, custo, habilidades avaliadas e como decidir com base no seu programa."
-date: 2026-12-28
+date: 2027-01-11
 status: published
 cluster: certificado
 cta:
@@ -44,6 +44,9 @@ Essas são tendências gerais. Confirme os dados atuais (formato, preço, valida
 - O programa **exige ou aceita** TOEFL ou IELTS e você já pensa em outros objetivos (intercâmbio, bolsa no exterior, publicações).
 - Você tem tempo para preparar **escrita e fala**, que costumam ser avaliadas.
 - Você já tem um bom nível geral de inglês.
+
+!!! nota "Dados sempre mudam"
+    Formato, preço e validade dos exames mudam com o tempo. Confirme tudo nos sites oficiais antes de decidir.
 
 ## Como decidir em 5 passos
 

@@ -47,3 +47,19 @@ O evento `affiliate_click` registra, para cada clique em link de afiliado: `prod
 
 ## Cadência
 Duas publicações por semana (segunda e quinta), conforme o mapa. A ordem prioriza os artigos que mais se conectam aos produtos (guia, estratégia, "vale a pena", certificado, espanhol).
+
+## Guia de estilo (para o site não virar "textão")
+**Voz:** segunda pessoa, direta e acolhedora, com leve bom humor. Reconhece a dúvida do leitor logo no começo ("Se essa dúvida passou pela sua cabeça...") e responde sem rodeio.
+
+**Cada artigo tem:** resposta rápida (resumo), índice "Neste artigo", tabelas para comparar, callouts e perguntas frequentes. No fim, "Leia também" escolhe artigos do mesmo tema.
+
+**Callouts** (texto indentado em 4 espaços):
+```
+!!! dica "Título curto"
+    Texto da dica.
+```
+Tipos: `dica` (💡), `atencao` (⚠️), `exemplo` (🧪), `importante` (📌), `nota` (📝), `passo` (👣).
+
+**Regras de escrita:** parágrafos curtos; títulos de seção que dizem o que o leitor vai resolver; no mínimo dois componentes por artigo; nunca prometer aprovação, fluência ou aceitação de certificado; dados do produtor sempre com "segundo o produtor".
+
+**Home:** hero, "Qual é a sua situação?" (atalhos para os guias já publicados), "Comece por aqui", guias recentes e "Como a gente trabalha". Os atalhos ficam em `site.json` (`home_paths`, `home_start`) e só aparecem para artigos já publicados.

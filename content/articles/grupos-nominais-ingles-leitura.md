@@ -1,7 +1,7 @@
 ---
 title: "Grupos nominais em inglês: como entender frases longas em textos acadêmicos"
 description: "Aprenda a identificar o núcleo e os modificadores de grupos nominais em inglês e a ler frases longas de artigos científicos com mais segurança."
-date: 2026-12-31
+date: 2027-01-14
 status: published
 cluster: tecnicas
 cta:
@@ -24,8 +24,10 @@ Quem lê artigos científicos em inglês logo encontra frases longas, com muitas
 
 Em inglês, os modificadores (adjetivos, outros substantivos) vêm **antes** do núcleo. Em português, muitos vêm depois. Por isso, a ordem parece "invertida":
 
-> a **randomized controlled clinical trial**
-> → um **ensaio** clínico controlado randomizado
+!!! exemplo "Veja na prática"
+    *a **randomized controlled clinical trial***
+
+    → um **ensaio** clínico controlado randomizado
 
 O núcleo (*trial*, ensaio) está no **fim**; o que vem antes o descreve.
 

@@ -32,6 +32,13 @@ Regras obrigatórias:
 - Dados de produtos de terceiros (número de alunos, programas que aceitam) só com "segundo o produtor".
 - Não use cupons nem sugira anúncio pago com a marca de terceiros.
 - Use H2/H3, listas e, quando útil, uma tabela. 900 a 1400 palavras.
+- Voz: segunda pessoa ("você"), direta, acolhedora e com leve bom humor. Parágrafos curtos, títulos que respondem a perguntas
+  ou indicam passos, sem jargão desnecessário. Nada de "textão": quebre o texto com componentes.
+- Componentes (use pelo menos 2 por artigo), sintaxe de callout com texto indentado em 4 espaços:
+    !!! dica "Título curto"
+        Texto da dica.
+  Tipos: dica, atencao, exemplo, importante, nota, passo. Use também tabelas e listas numeradas.
+- Comece o artigo com 2 a 4 linhas que reconheçam a dúvida do leitor, antes do primeiro H2.
 - Links internos: use /slug-do-artigo/ apenas para slugs listados no mapa fornecido.
 - Responda SOMENTE com o arquivo Markdown, começando por front matter YAML com os campos:
   title, description (até 155 caracteres), date, status, cluster, resumo (1-2 frases), faq (3 itens com q e a).

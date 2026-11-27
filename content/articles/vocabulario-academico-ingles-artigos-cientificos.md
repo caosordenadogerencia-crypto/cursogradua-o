@@ -1,7 +1,7 @@
 ---
 title: "Vocabulário acadêmico mais comum em artigos científicos em inglês"
 description: "Lista de palavras e expressões frequentes em artigos científicos em inglês, com tradução e exemplos, para estudar para a prova de proficiência."
-date: 2027-01-07
+date: 2027-01-21
 status: published
 cluster: tecnicas
 cta:
@@ -20,7 +20,8 @@ faq:
 
 Todo artigo científico, de qualquer área, usa um conjunto parecido de palavras para **apresentar objetivos, descrever métodos, expor resultados e discutir limites**. Conhecê-las acelera muito a leitura.
 
-> Atenção: muitas palavras têm mais de um sentido. Confirme sempre pelo contexto.
+!!! atencao "Mais de um sentido"
+    Muitas palavras têm mais de um sentido. Confirme sempre pelo contexto.
 
 ## Objetivo e contexto
 
