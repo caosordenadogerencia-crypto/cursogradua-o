@@ -5,6 +5,10 @@ description: "Guia dos conectivos mais comuns em textos acadêmicos em inglês, 
 date: 2027-01-11
 status: published
 cluster: tecnicas
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "Conectivos como however, whereas e although indicam a relação entre ideias. Reconhecê-los evita erros de interpretação, porque uma questão pode depender de perceber um contraste, uma causa ou uma concessão."
 faq:
   - q: "Por que os conectivos são importantes na prova?"

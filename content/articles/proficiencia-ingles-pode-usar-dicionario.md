@@ -4,6 +4,10 @@ description: "Dicionário na prova de proficiência: como saber se o seu program
 date: 2026-12-21
 status: published
 cluster: edital
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "O uso de dicionário na prova de proficiência depende do regulamento de cada programa. Descubra a regra no edital, treine nas duas situações e aprenda a deduzir palavras pelo contexto."
 faq:
   - q: "Posso levar dicionário para a prova de proficiência?"

@@ -4,6 +4,10 @@ description: "Plano semana a semana para estudar a prova de proficiência em lei
 date: 2026-12-14
 status: published
 cluster: plano
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "Em 30 dias dá para organizar uma preparação focada em leitura: conhecer a prova, treinar estratégia, vocabulário e simulados com tempo. O resultado depende do seu ponto de partida e do formato do seu programa."
 faq:
   - q: "30 dias são suficientes?"

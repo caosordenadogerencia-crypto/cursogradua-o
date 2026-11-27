@@ -4,6 +4,10 @@ description: "Compare TOEFL, IELTS e prova interna de proficiência na pós-grad
 date: 2026-12-28
 status: published
 cluster: certificado
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "A escolha entre TOEFL, IELTS e prova interna depende do que o seu programa aceita. Testes externos avaliam várias habilidades e costumam custar mais; a prova interna geralmente foca em leitura. Confirme as regras antes de decidir."
 faq:
   - q: "TOEFL ou IELTS: qual é melhor para o mestrado?"

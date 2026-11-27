@@ -4,6 +4,10 @@ description: "Antes de pagar por um certificado de proficiência, veja como conf
 date: 2026-12-10
 status: published
 cluster: certificado
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "Quem decide se um certificado de proficiência vale é o seu programa de pós-graduação. Confirme no regulamento e por escrito com a coordenação, antes de fazer qualquer prova ou pagamento."
 faq:
   - q: "Quem decide se o certificado é aceito?"

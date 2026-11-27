@@ -77,7 +77,7 @@ def apply_shortcodes(body: str, site: dict, warnings: list, slug: str) -> str:
             warnings.append(f"{slug}: produto '{key}' sem link de afiliado (link omitido)")
             return label
         return (f'<a href="{html.escape(url)}" rel="sponsored nofollow noopener" '
-                f'target="_blank">{label}</a>')
+                f'target="_blank" data-product="{key}" data-dest="produto">{label}</a>')
     return SHORTCODE.sub(sub, body)
 
 
@@ -87,6 +87,38 @@ def reading_minutes(text: str) -> int:
 
 def jsonld(obj: dict) -> str:
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>"
+
+
+def build_cta(a: dict, site: dict, where: str, warnings: list) -> str:
+    """Caixa com botão para a página do produto ou de vendas, definida em `cta:` no front matter.
+    where: 'topo' ou 'fim'. Só aparece se o produto tiver o link configurado."""
+    cta = a.get("cta")
+    if not cta:
+        return ""
+    pos = cta.get("posicao", "fim")
+    if (where == "topo" and pos not in ("topo", "ambos")) or (where == "fim" and pos not in ("fim", "ambos")):
+        return ""
+    key = cta.get("produto", "")
+    prod = site["products"].get(key)
+    if not prod:
+        warnings.append(f"{a['slug']}: CTA com produto '{key}' inexistente")
+        return ""
+    dest = cta.get("destino", "produto")
+    url = (prod.get("sales_url") if dest == "vendas" else prod.get("url")) or prod.get("url", "")
+    url = (url or "").strip()
+    if not url:
+        warnings.append(f"{a['slug']}: CTA omitido (produto '{key}' sem link de afiliado)")
+        return ""
+    label = cta.get("texto") or ("Ver conteúdo, preço e garantia" if dest == "vendas" else "Ver a página do curso")
+    title = html.escape(prod.get("cta_title", prod.get("name", "")))
+    text = html.escape(prod.get("cta_text", ""))
+    cls = "cta-box cta-" + where
+    return (f'<aside class="{cls}"><p class="cta-title">{title}</p>'
+            + (f'<p>{text}</p>' if text else "")
+            + f'<p><a class="btn" href="{html.escape(url)}" rel="sponsored nofollow noopener" target="_blank" '
+              f'data-product="{html.escape(key)}" data-dest="{html.escape(dest)}">{html.escape(label)}</a></p>'
+            + "<p class='fine'>Link de afiliado: podemos receber comissão, sem custo extra para você. "
+              "Cada programa de pós-graduação decide o que aceita: confirme com a sua coordenação.</p></aside>")
 
 
 def email_form(site: dict) -> str:
@@ -216,12 +248,16 @@ def build(preview: bool):
                       "Se você comprar por eles, podemos receber comissão, sem custo extra para você. "
                       "<a href='/divulgacao/'>Saiba mais</a>.</p>")
         legal = f"<p class='fine'>{html.escape(site['disclaimer'])}</p>"
+        cta_top = build_cta(a, site, "topo", warnings)
+        cta_end = build_cta(a, site, "fim", warnings)
         content = f"""{draft_banner}<article>
 <nav class="crumbs"><a href="/">Início</a> › {html.escape(cluster_name)}</nav>
 <h1>{html.escape(a['title'])}</h1>
 <p class="meta">Atualizado em {upd.strftime('%d/%m/%Y')} · {reading_minutes(a['body'])} min de leitura</p>
 {resumo}{disclosure}
+{cta_top}
 {body_html}
+{cta_end}
 {faq_html}
 {email_form(site)}
 {legal}

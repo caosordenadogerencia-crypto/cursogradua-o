@@ -4,6 +4,10 @@ description: "Aprenda a identificar o núcleo e os modificadores de grupos nomin
 date: 2026-12-31
 status: published
 cluster: tecnicas
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "Em inglês acadêmico, o substantivo principal costuma ficar no fim do grupo nominal e as palavras anteriores o modificam. Ler 'de trás para frente' ajuda a entender frases longas sem traduzir palavra por palavra."
 faq:
   - q: "O que é um grupo nominal?"

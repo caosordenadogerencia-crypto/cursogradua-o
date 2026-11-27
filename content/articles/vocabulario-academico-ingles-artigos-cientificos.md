@@ -4,6 +4,10 @@ description: "Lista de palavras e expressões frequentes em artigos científicos
 date: 2027-01-07
 status: published
 cluster: tecnicas
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "Um núcleo de palavras acadêmicas se repete em artigos de qualquer área. Estudar esse vocabulário em contexto acelera a leitura e ajuda na prova de proficiência."
 faq:
   - q: "Preciso decorar uma lista de palavras?"

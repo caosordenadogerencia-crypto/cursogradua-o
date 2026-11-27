@@ -4,6 +4,10 @@ description: "Como funciona a prova de proficiência em inglês na pós-graduaç
 date: 2026-11-30
 status: published
 cluster: guia
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "A prova de proficiência em inglês da pós normalmente avalia leitura de textos acadêmicos, não fluência. As regras mudam de programa para programa, então confirme formato, prazo e critérios no regulamento do seu curso."
 faq:
   - q: "A prova de proficiência exige falar inglês?"

@@ -35,6 +35,12 @@ Regras obrigatórias:
 - Links internos: use /slug-do-artigo/ apenas para slugs listados no mapa fornecido.
 - Responda SOMENTE com o arquivo Markdown, começando por front matter YAML com os campos:
   title, description (até 155 caracteres), date, status, cluster, resumo (1-2 frases), faq (3 itens com q e a).
+- Se o mapa indicar produto e destino, inclua no front matter, depois de cluster:
+  cta:
+    produto: <produto do mapa>
+    destino: <produto|vendas do mapa>
+    posicao: <fim, ou ambos quando destino for vendas>
+  Não escreva botões nem links de afiliado no corpo do texto: o site insere o CTA sozinho.
 """
 
 
@@ -67,7 +73,8 @@ def main():
             break
         prompt = (f"Escreva o artigo.\nTítulo: {r['titulo']}\nPalavra-chave principal: {r['palavra_chave_principal']}\n"
                   f"Intenção de busca: {r['intencao']}\nCluster: {r['cluster']}\n"
-                  f"Data de publicação: {r['publicar_em']}\nStatus no front matter: {status}\n\n"
+                  f"Data de publicação: {r['publicar_em']}\nStatus no front matter: {status}\n"
+                  f"Produto do CTA: {r.get('produto','nenhum')} | Destino: {r.get('destino','')}\n\n"
                   f"Slugs disponíveis para links internos:\n{slugs}")
         msg = client.messages.create(model=MODEL, max_tokens=6000, system=SYSTEM,
                                      messages=[{"role": "user", "content": prompt}])

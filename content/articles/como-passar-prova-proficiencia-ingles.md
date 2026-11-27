@@ -4,6 +4,10 @@ description: "Estratégias práticas para a prova de proficiência em leitura: l
 date: 2026-12-03
 status: published
 cluster: estrategia
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "Para a prova de proficiência em leitura, o foco é estratégia: ler as questões antes, localizar o trecho, entender a estrutura das frases e evitar traduzir palavra por palavra. Confirme o formato do seu programa."
 faq:
   - q: "Preciso saber todas as palavras do texto?"

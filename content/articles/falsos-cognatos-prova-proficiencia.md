@@ -4,6 +4,10 @@ description: "Lista de falsos cognatos em inglês mais comuns em textos acadêmi
 date: 2026-12-17
 status: published
 cluster: tecnicas
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "Falsos cognatos são palavras que parecem com o português, mas têm outro sentido. Conhecer os mais comuns evita erros de interpretação na prova. Sempre confirme pelo contexto da frase."
 faq:
   - q: "O que são falsos cognatos?"

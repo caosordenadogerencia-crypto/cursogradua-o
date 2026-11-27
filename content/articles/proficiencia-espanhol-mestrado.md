@@ -5,6 +5,10 @@ description: "Como costuma ser a prova de proficiência em espanhol no mestrado 
 date: 2027-01-18
 status: published
 cluster: linguas
+cta:
+  produto: curso_espanhol
+  destino: vendas
+  posicao: ambos
 resumo: "A prova de proficiência em espanhol costuma avaliar leitura e interpretação de textos acadêmicos. A proximidade com o português ajuda, mas os falsos amigos enganam. Confirme formato, uso de dicionário e certificados aceitos no regulamento do seu programa."
 faq:
   - q: "A prova de espanhol é mais fácil que a de inglês?"
@@ -94,11 +98,6 @@ Estes dados vêm da página do produto na Hotmart e são informações do produt
 
 **Para quem pode não valer:** quem tem prova interna gratuita e acesso a provas anteriores, quem já lê espanhol com tranquilidade, ou quem descobriu que o programa não aceita o certificado.
 
-[[se-produto:curso_espanhol]]
-## Onde conferir a oferta
-
-Para ver o conteúdo, a oferta atual e as condições de garantia, acesse [[produto:curso_espanhol|a página oficial do curso]]. Antes de comprar, confirme com o seu programa o que ele aceita. Veja também nossos [critérios para avaliar um curso de proficiência](/curso-proficiencia-ingles-mestrado-vale-a-pena/).
-[[/se-produto]]
 
 ## Conclusão
 

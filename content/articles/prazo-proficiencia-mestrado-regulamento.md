@@ -5,6 +5,10 @@ description: "Quando comprovar a proficiência no mestrado ou doutorado? Veja o 
 date: 2026-12-24
 status: published
 cluster: edital
+cta:
+  produto: curso_ingles
+  destino: vendas
+  posicao: ambos
 resumo: "O prazo para comprovar proficiência é definido por cada programa e pode estar ligado à seleção, à matrícula, à qualificação ou à defesa. Leia o regulamento, anote as datas e organize-se com antecedência."
 faq:
   - q: "Qual é o prazo para comprovar proficiência no mestrado?"

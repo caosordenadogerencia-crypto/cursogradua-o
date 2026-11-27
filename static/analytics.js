@@ -9,12 +9,14 @@
 
   function track() {
     document.addEventListener("click", function (e) {
-      var a = e.target.closest && e.target.closest("a[href]");
+      var a = e.target.closest && e.target.closest("a[rel~='sponsored']");
       if (!a) return;
-      var href = a.getAttribute("href") || "";
-      if (/hotmart\.com/.test(href)) {
-        window.gtag("event", "affiliate_click", { link_url: href, page_path: location.pathname });
-      }
+      window.gtag("event", "affiliate_click", {
+        product: a.getAttribute("data-product") || "",
+        destination: a.getAttribute("data-dest") || "",
+        link_url: a.getAttribute("href") || "",
+        page_path: location.pathname
+      });
     });
     document.addEventListener("submit", function (e) {
       if (e.target.classList && e.target.classList.contains("optin")) {

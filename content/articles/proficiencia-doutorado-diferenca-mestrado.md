@@ -4,6 +4,10 @@ description: "Como costuma ser a exigência de proficiência no doutorado em com
 date: 2027-01-14
 status: published
 cluster: guia
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "Em muitos programas o doutorado exige mais do que o mestrado, como mais de uma língua ou um nível maior, mas isso varia. O que vale é o regulamento do seu programa."
 faq:
   - q: "O doutorado exige mais línguas que o mestrado?"

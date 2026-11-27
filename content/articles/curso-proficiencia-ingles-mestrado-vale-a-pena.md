@@ -4,6 +4,10 @@ description: "Como avaliar um curso de preparação para a prova de proficiênci
 date: 2026-12-07
 status: published
 cluster: cursos
+cta:
+  produto: curso_ingles
+  destino: vendas
+  posicao: ambos
 resumo: "Um curso de proficiência vale a pena se ensinar estratégia de leitura para o formato que seu programa exige, tiver garantia clara e não prometer aprovação. Antes de comprar, confirme o que o seu programa aceita."
 faq:
   - q: "Preciso de curso para passar na prova de proficiência?"
@@ -53,11 +57,6 @@ Estes dados vêm da página do produto na Hotmart e são informações do produt
 
 **Para quem pode não valer:** quem tem prova interna gratuita e fácil acesso a provas anteriores, quem já lê inglês com tranquilidade, ou quem descobriu que o programa não aceita o tipo de certificado.
 
-[[se-produto:curso_ingles]]
-## Onde conferir a oferta
-
-Para ver a oferta atual, o conteúdo e as condições de garantia, acesse [[produto:curso_ingles|a página oficial do curso]]. Antes de comprar, confirme com o seu programa o que ele aceita.
-[[/se-produto]]
 
 ## Alternativas
 

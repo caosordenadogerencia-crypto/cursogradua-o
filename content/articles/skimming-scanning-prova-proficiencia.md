@@ -5,6 +5,10 @@ description: "Entenda skimming e scanning, as duas técnicas de leitura mais út
 date: 2027-01-04
 status: published
 cluster: estrategia
+cta:
+  produto: curso_ingles
+  destino: produto
+  posicao: fim
 resumo: "Skimming é a leitura rápida para captar a ideia geral; scanning é a busca de informações específicas no texto. Combinadas, economizam tempo e ajudam a localizar as respostas na prova de leitura."
 faq:
   - q: "Qual a diferença entre skimming e scanning?"

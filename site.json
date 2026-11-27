@@ -18,12 +18,18 @@
     "curso_ingles": {
       "name": "Curso de Proficiência em Inglês (Marta Garcia)",
       "url": "https://go.hotmart.com/V108696210E?dp=1",
-      "note": "Hotlink de afiliado da Hotmart informado pelo dono do site. Confirme que a afiliação está aprovada e que o link redireciona para a página do curso (teste em janela anônima)."
+      "note": "Hotlink de afiliado da Hotmart informado pelo dono do site. Confirme que a afiliação está aprovada e que o link redireciona para a página do curso (teste em janela anônima).",
+      "sales_url": "https://lp.inglesinstrumentalonline.com.br/?ref=V108696210E",
+      "cta_title": "Curso de Proficiência em Inglês (Marta Garcia)",
+      "cta_text": "Preparação para a prova de leitura em inglês, em 10 aulas. Veja o conteúdo, o preço e a garantia na página oficial (informações do produtor)."
     },
     "curso_espanhol": {
       "name": "Curso de Proficiência em Espanhol (Marta Garcia)",
       "url": "https://go.hotmart.com/S108696963K?dp=1",
-      "note": "Hotlink de afiliado informado pelo dono do site. Regras: 20% do valor líquido (~R$100 em R$597), cookie de 180 dias, pagamento após a garantia, sem cupom, sem anúncio com a marca, sem promessa de aprovação/aceitação."
+      "note": "Hotlink de afiliado informado pelo dono do site. Regras: 20% do valor líquido (~R$100 em R$597), cookie de 180 dias, pagamento após a garantia, sem cupom, sem anúncio com a marca, sem promessa de aprovação/aceitação.",
+      "sales_url": "https://go.hotmart.com/S108696963K",
+      "cta_title": "Curso de Proficiência em Espanhol (Marta Garcia)",
+      "cta_text": "Preparação para a prova de leitura e interpretação em espanhol, com aulas gravadas. Veja o conteúdo, o preço e a garantia na página oficial (informações do produtor)."
     }
   },
   "clusters": {
