@@ -54,14 +54,6 @@
       "accept_weak": false
     },
     {
-      "name": "Agência FAPESP",
-      "feed": "https://agencia.fapesp.br/rss/",
-      "filter": true,
-      "accept_weak": true,
-      "title_only": true,
-      "license": "CC BY-NC-ND: só título e link, sem trecho"
-    },
-    {
       "name": "Revista Pesquisa FAPESP",
       "page": "https://revistapesquisa.fapesp.br/",
       "filter": true,

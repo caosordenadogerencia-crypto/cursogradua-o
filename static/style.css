@@ -206,3 +206,12 @@ summary::-webkit-details-marker{display:none}summary::after{content:"+";font-wei
 .cookie-banner p{margin:0 0 10px}.cookie-actions{display:flex;gap:8px;justify-content:flex-end}
 .cookie-actions button{padding:9px 16px;border-radius:6px;font-size:.92rem;font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--soft);color:var(--fg)}
 .cookie-actions .cookie-yes{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+
+/* ===== Transição nas notícias ===== */
+.bridge{margin:2.2rem 0 0;padding-top:1.2rem;border-top:3px solid var(--fg)}
+.bridge-kicker{font:700 .72rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0}
+.bridge h2{margin:.5rem 0 .4rem;font-size:1.55rem}
+.bridge p{font-size:1.06rem}
+.bridge-link{font-weight:700}
+.source-line{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}
+.source-line a{color:var(--muted)}

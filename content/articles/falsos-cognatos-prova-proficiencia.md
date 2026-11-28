@@ -7,7 +7,7 @@ cluster: tecnicas
 cta:
   produto: curso_ingles
   destino: produto
-  posicao: fim
+  posicao: meio+fim
 resumo: "Falsos cognatos são palavras que parecem com o português, mas têm outro sentido. Conhecer os mais comuns evita erros de interpretação na prova. Sempre confirme pelo contexto da frase."
 faq:
   - q: "O que são falsos cognatos?"

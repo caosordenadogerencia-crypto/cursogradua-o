@@ -8,7 +8,7 @@ cluster: cursos
 cta:
   produto: curso_ingles
   destino: produto
-  posicao: fim
+  posicao: meio+fim
 resumo: "Inglês instrumental foca em ler e entender textos para um objetivo específico, como a prova de proficiência. Inglês geral desenvolve fala, escuta, escrita e leitura. Para uma prova só de leitura, o instrumental costuma ser o caminho mais direto."
 faq:
   - q: "O que é inglês instrumental?"

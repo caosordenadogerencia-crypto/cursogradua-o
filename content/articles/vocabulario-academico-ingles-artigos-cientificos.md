@@ -7,7 +7,7 @@ cluster: tecnicas
 cta:
   produto: curso_ingles
   destino: produto
-  posicao: fim
+  posicao: meio+fim
 resumo: "Um núcleo de palavras acadêmicas se repete em artigos de qualquer área. Estudar esse vocabulário em contexto acelera a leitura e ajuda na prova de proficiência."
 faq:
   - q: "Preciso decorar uma lista de palavras?"

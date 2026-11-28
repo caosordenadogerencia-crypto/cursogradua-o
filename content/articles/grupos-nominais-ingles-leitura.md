@@ -7,7 +7,7 @@ cluster: tecnicas
 cta:
   produto: curso_ingles
   destino: produto
-  posicao: fim
+  posicao: meio+fim
 resumo: "Em inglês acadêmico, o substantivo principal costuma ficar no fim do grupo nominal e as palavras anteriores o modificam. Ler 'de trás para frente' ajuda a entender frases longas sem traduzir palavra por palavra."
 faq:
   - q: "O que é um grupo nominal?"

@@ -115,8 +115,20 @@ def ago(d: dt.datetime, now: dt.datetime) -> str:
     return d.astimezone(BRT).strftime("%d/%m/%Y")
 
 
+def _norm(t: str) -> str:
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t or "")
+    return "".join(c for c in t if not unicodedata.combining(c)).lower()
+
+
 def load_news(now: dt.datetime) -> list:
     items = []
+    try:  # ignora notícias de fontes removidas da lista e itens com termos de descarte
+        cfg = json.loads((ROOT / "news_sources.json").read_text(encoding="utf-8"))
+        allowed = {x["name"] for x in cfg.get("sources", [])}
+        drop = [_norm(x) for x in cfg.get("drop_keywords", [])]
+    except Exception:
+        allowed, drop = set(), []
     if NEWS_DIR.exists():
         for f in NEWS_DIR.glob("*.json"):
             try:
@@ -127,6 +139,10 @@ def load_news(now: dt.datetime) -> list:
             except Exception:
                 continue
             if n["dt"] > now + dt.timedelta(days=1):
+                continue
+            if allowed and n.get("source") not in allowed:
+                continue
+            if any(d in _norm(n.get("title", "") + " " + n.get("summary", "")) for d in drop):
                 continue
             items.append(n)
     items.sort(key=lambda n: n["dt"], reverse=True)
@@ -238,8 +254,9 @@ def build_cta(a: dict, site: dict, where: str, warnings: list) -> str:
     cta = a.get("cta")
     if not cta:
         return ""
-    pos = cta.get("posicao", "fim")
-    if (where == "topo" and pos not in ("topo", "ambos")) or (where == "fim" and pos not in ("fim", "ambos")):
+    pos_raw = str(cta.get("posicao", "fim"))
+    pos = set(pos_raw.replace("ambos", "topo+fim").split("+"))
+    if where not in pos:
         return ""
     key = cta.get("produto", "")
     prod = site["products"].get(key)
@@ -472,6 +489,13 @@ def build(preview: bool):
         draft_banner = "" if a["is_live"] else "<p class='draft'>RASCUNHO — não publicado</p>"
         disclosure = ""
         legal = f"<p class='fine legal'>{html.escape(site['disclaimer'])}</p>"
+        cta_mid = build_cta(a, site, "meio", warnings)
+        if cta_mid:
+            parts = re.split(r"(?=<h2)", body_html)
+            if len(parts) >= 4:
+                body_html = "".join(parts[:3]) + cta_mid + "".join(parts[3:])
+            else:
+                body_html = body_html + cta_mid  # texto curto: o CTA do meio fica no fim do corpo
         cta_top = build_cta(a, site, "topo", warnings)
         cta_end = build_cta(a, site, "fim", warnings)
         toc = build_toc(md, bool(a.get("faq")))
@@ -613,8 +637,32 @@ def build(preview: bool):
             {"@type": "ListItem", "position": 1, "name": "Início", "item": domain + "/"},
             {"@type": "ListItem", "position": 2, "name": c["name"], "item": f"{domain}/noticias/{c['slug']}/"},
             {"@type": "ListItem", "position": 3, "name": n["title"], "item": url}]})
-        summary = (f"<p class='news-summary'>{html.escape(n['summary'])}</p>" if n.get("summary") else "")
-        lic = f"<p class='fine'>Licença da fonte: {html.escape(n['license'])}.</p>" if n.get("license") else ""
+        if n.get("body"):
+            summary = (f"<p class='news-summary'>{html.escape(n['body'][0])}</p>"
+                       + "".join(f"<p>{html.escape(x)}</p>" for x in n["body"][1:]))
+        elif n.get("summary"):
+            summary = f"<p class='news-summary'>{html.escape(n['summary'])}</p>"
+        else:
+            summary = (f"<p class='news-summary'>{html.escape(n['source'])} divulgou a informação acima, que interessa a quem faz ou "
+                       "pretende fazer pós-graduação.</p>")
+        # transição para o assunto vendido: texto por editoria + guia interno + caixa de produto (identificada como publicidade)
+        br = site.get("news_bridge", {}).get(n.get("category"))
+        bridge_html = ""
+        if br:
+            variants = br.get("paragraphs", [])
+            para = variants[int(hashlib.sha1(n["slug"].encode()).hexdigest(), 16) % len(variants)] if variants else ""
+            g = br.get("guide")
+            glink = (f"<p><a class='bridge-link' href='/{g}/'>{html.escape(br.get('guide_text', 'Saiba mais'))} →</a></p>"
+                     if g and g in live_by_slug else "")
+            cta_html = ""
+            if br.get("cta"):
+                cta_html = build_cta({"slug": n["slug"], "cta": {**br["cta"], "posicao": "fim"}}, site, "fim", warnings)
+            if n.get("bridge_lead"):
+                para = n["bridge_lead"]
+            bridge_html = (f"<section class='bridge'><p class='bridge-kicker'>Para quem faz pós</p><h2>{html.escape(br['heading'])}</h2>"
+                           f"<p>{html.escape(para)}</p>{glink}</section>{cta_html}")
+        lic = (f"<p class='fine'>Conteúdo originalmente publicado sob licença {html.escape(n['license'])}.</p>"
+               if str(n.get("license", "")).startswith("CC BY 3.0") else "")
         rel_news = [x for x in news if x["slug"] != n["slug"] and x.get("category") == n.get("category")][:4] \
             or [x for x in news if x["slug"] != n["slug"]][:4]
         guides_n = [live_by_slug[x] for x in site.get("news_guides_default", []) if x in live_by_slug][:2]
@@ -630,8 +678,8 @@ def build(preview: bool):
 {cover(n, caption=True)}
 <div class="prose">
 {summary}
-<p>Este é um resumo informativo. A reportagem completa foi publicada por <strong>{html.escape(n['source'])}</strong>.</p>
-<p><a class="btn" href="{html.escape(n['url'])}" target="_blank" rel="noopener nofollow" data-source="{html.escape(n['source'])}">Ler a matéria completa em {html.escape(n['source'])} ↗</a></p>
+{bridge_html}
+<p class="source-line">Fonte: <strong>{html.escape(n['source'])}</strong>. Resumo informativo; <a href="{html.escape(n['url'])}" target="_blank" rel="noopener nofollow" data-source="{html.escape(n['source'])}">ver a publicação original</a>.</p>
 {lic}
 </div>
 </article>

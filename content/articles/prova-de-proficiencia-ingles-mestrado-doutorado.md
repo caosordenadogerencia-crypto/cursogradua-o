@@ -7,7 +7,7 @@ cluster: guia
 cta:
   produto: curso_ingles
   destino: produto
-  posicao: fim
+  posicao: meio+fim
 resumo: "A prova de proficiência em inglês da pós normalmente avalia leitura de textos acadêmicos, não fluência. As regras mudam de programa para programa, então confirme formato, prazo e critérios no regulamento do seu curso."
 faq:
   - q: "A prova de proficiência exige falar inglês?"

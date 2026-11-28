@@ -243,7 +243,11 @@ def main():
         kept_n = removed_n = changed_n = 0
         for f in NEWS_DIR.glob("*.json"):
             n = json.loads(f.read_text(encoding="utf-8"))
-            src = by_name.get(n["source"], {})
+            src = by_name.get(n["source"])
+            if src is None:  # fonte removida da lista: descarta as notícias dela
+                f.unlink()
+                removed_n += 1
+                continue
             if not relevant(f"{n['title']} {n.get('summary', '')}", keywords, weak, src.get("accept_weak", False), negative, drop):
                 f.unlink()
                 removed_n += 1

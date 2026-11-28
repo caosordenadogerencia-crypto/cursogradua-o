@@ -41,6 +41,13 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python scripts/fetch_news.py
 
+      # Opcional: escreve um texto original curto e a transição de cada notícia. Só funciona com o secret ANTHROPIC_API_KEY.
+      - name: Enriquecer notícias (opcional)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/enrich_news.py --max 20
+
       - name: Salvar notícias no repositório
         run: |
           git config user.name "github-actions"

@@ -156,5 +156,99 @@
     "politica-avaliacao": "government education building",
     "pesquisa-ciencia": "scientist laboratory research",
     "carreira": "professor classroom university"
+  },
+  "news_bridge": {
+    "editais-selecoes": {
+      "heading": "Vai se candidatar? Confira o que o edital pede de idioma",
+      "paragraphs": [
+        "Entre os requisitos que mais surpreendem quem se inscreve em um programa de pós-graduação está a comprovação de proficiência em língua estrangeira. Cada programa define o formato, o prazo e o que aceita, por isso vale checar o edital antes de deixar tudo para a última hora.",
+        "Em muitos processos seletivos de mestrado e doutorado, a proficiência entra como etapa da seleção ou como exigência para a matrícula. Se o edital do seu programa pede isso, entender como a prova funciona agora dá tempo de se preparar sem correria."
+      ],
+      "guide": "prova-de-proficiencia-ingles-mestrado-doutorado",
+      "guide_text": "Veja como funciona a prova de proficiência",
+      "cta": {
+        "produto": "curso_ingles",
+        "destino": "vendas",
+        "texto": "Conhecer o curso de preparação"
+      }
+    },
+    "mestrado": {
+      "heading": "Pensando em fazer mestrado? Não esqueça da proficiência",
+      "paragraphs": [
+        "Além do projeto de pesquisa e da seleção, muitos mestrados pedem comprovação de proficiência em uma língua estrangeira, geralmente o inglês. O formato muda de programa para programa, e conhecer a prova com antecedência faz diferença no planejamento.",
+        "Quem vai disputar uma vaga de mestrado costuma se concentrar no projeto e deixar o idioma para depois. Só que a proficiência pode ter prazo próprio. Vale entender cedo como ela funciona no seu programa."
+      ],
+      "guide": "prova-de-proficiencia-ingles-mestrado-doutorado",
+      "guide_text": "Entenda a prova de proficiência no mestrado",
+      "cta": {
+        "produto": "curso_ingles",
+        "destino": "produto",
+        "texto": "Ver a página do curso"
+      }
+    },
+    "doutorado": {
+      "heading": "Doutorado também pede proficiência: entenda como funciona",
+      "paragraphs": [
+        "No doutorado, a exigência de idioma pode ser tão importante quanto o projeto. Em alguns programas, o doutorado pede um nível maior ou mais de uma língua, e as regras variam bastante, por isso o regulamento do seu curso é o ponto de partida.",
+        "Quem pensa em doutorado costuma já ter passado por uma prova de proficiência no mestrado, mas o comprovante pode ter validade e as exigências podem mudar. Vale conferir com antecedência o que o seu programa pede."
+      ],
+      "guide": "prova-de-proficiencia-ingles-mestrado-doutorado",
+      "guide_text": "Veja o guia da prova de proficiência",
+      "cta": {
+        "produto": "curso_ingles",
+        "destino": "produto",
+        "texto": "Ver a página do curso"
+      }
+    },
+    "bolsas-fomento": {
+      "heading": "Bolsa e idioma: um detalhe que não pode ficar para depois",
+      "paragraphs": [
+        "Quem busca bolsas e financiamento costuma esbarrar em exigências de idioma, principalmente em chamadas ligadas a estudos no exterior. Ter a proficiência em dia ajuda a não perder prazos e oportunidades.",
+        "Chamadas de bolsas têm datas rígidas. Se a sua inscrição depende de comprovar proficiência em língua estrangeira, o melhor momento para entender como isso funciona é antes de o edital abrir."
+      ],
+      "guide": "prova-de-proficiencia-ingles-mestrado-doutorado",
+      "guide_text": "Entenda como funciona a prova de proficiência",
+      "cta": {
+        "produto": "curso_ingles",
+        "destino": "produto",
+        "texto": "Ver a página do curso"
+      }
+    },
+    "politica-avaliacao": {
+      "heading": "Regras mudam, mas a proficiência segue como exigência comum",
+      "paragraphs": [
+        "As regras e a avaliação da pós-graduação mudam com frequência, mas uma exigência continua comum em muitos programas: a comprovação de proficiência em língua estrangeira. Se você está planejando entrar ou concluir um curso, vale entender como ela funciona.",
+        "Independentemente das mudanças de política, quem faz pós-graduação costuma precisar comprovar proficiência. Cada programa define o formato e o prazo, então conhecer a prova cedo evita imprevistos."
+      ],
+      "guide": "prova-de-proficiencia-ingles-mestrado-doutorado",
+      "guide_text": "Veja o guia da prova de proficiência",
+      "cta": {
+        "produto": "curso_ingles",
+        "destino": "produto",
+        "texto": "Ver a página do curso"
+      }
+    },
+    "carreira": {
+      "heading": "Carreira acadêmica começa por uma etapa que pouca gente planeja",
+      "paragraphs": [
+        "Quem pensa em carreira acadêmica costuma passar por mestrado e doutorado, e ambos podem exigir proficiência em língua estrangeira. Entender a prova cedo evita atrasos na trajetória.",
+        "Na trajetória de quem quer ser pesquisador ou docente, a proficiência em língua estrangeira aparece como requisito em vários momentos. Planejar essa etapa faz o caminho andar mais tranquilo."
+      ],
+      "guide": "prova-de-proficiencia-ingles-mestrado-doutorado",
+      "guide_text": "Entenda como funciona a prova de proficiência",
+      "cta": {
+        "produto": "curso_ingles",
+        "destino": "produto",
+        "texto": "Ver a página do curso"
+      }
+    },
+    "pesquisa-ciencia": {
+      "heading": "Quer fazer pesquisa assim? O caminho passa pela pós",
+      "paragraphs": [
+        "Muita pesquisa nasce na pós-graduação. Se você pretende entrar em um mestrado ou doutorado, uma das etapas que costumam aparecer é a comprovação de proficiência em língua estrangeira. Vale saber como ela funciona."
+      ],
+      "guide": "prova-de-proficiencia-ingles-mestrado-doutorado",
+      "guide_text": "Veja o guia da prova de proficiência"
+    }
   }
 }
