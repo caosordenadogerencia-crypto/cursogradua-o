@@ -4,17 +4,16 @@ Aprovadas: 0 · Rejeitadas: 0
 
 ## Avaliação do dia (28/11/2026)
 
-**Decisões:** não havia propostas de SEO para avaliar, então nada foi aprovado nem rejeitado.
+### Especialista em SEO: nota 2/10
+Nenhuma proposta válida foi registrada e a resposta bruta veio vazia, sem observações nem explicação da falha. Não há o que aprovar ou rejeitar. O problema pode ser técnico (falha de geração ou de parsing), mas o agente deveria ter sinalizado isso. **Melhorar:** registrar o motivo quando não houver propostas e, se possível, entregar ao menos um rascunho ou diagnóstico. Os limites de 60 caracteres no título e 155 na descrição continuam valendo para a próxima rodada.
 
-### Especialista em SEO — nota 3/10
-- **Bom:** não inventou propostas só para preencher a cota.
-- **Melhorar:** o relatório veio vazio, com "0 propostas válidas" e a seção de observações em branco. Faltou explicar o motivo (falha de ferramenta, nenhuma página elegível ou propostas descartadas). Com 39 páginas e ritmo forte de publicação, sempre há o que otimizar, e os guias de proficiência são candidatos óbvios. Se houve falha técnica, ela deveria ter sido reportada.
+### Analista de Dados: nota 7/10
+**Pontos fortes:** avisou logo no início que o GA4 não está conectado e separou o que é fato (inventário) do que é hipótese. Isso evitou inventar métricas. As ações são práticas, como linkar editais aos guias de proficiência e priorizar os guias comparativos. Também percebeu a concentração de fontes (UFSC) e a lacuna de cobertura sobre bolsas.
 
-### Analista de Dados — nota 8/10
-- **Bom:** avisou logo no início que o GA4 não está conectado e separou fatos de hipóteses. Não inventou métricas. O inventário está claro (editorias, fontes, ritmo, cluster de guias). A orientação editorial é prática: priorizar editais, ligá-los aos guias de proficiência, cortar homenagens e diversificar fontes.
-- **Melhorar:** a lista foi cortada e a contagem de guias ficou incerta, então vale pedir o inventário completo. Sem GA4, as prioridades de monetização ainda são suposição. Conectar o GA4 é a ação mais urgente. Também seria útil indicar quais URLs específicas receberiam o interlinking.
+**Melhorar:**
+- Analisou só cerca de 30 das 39 páginas porque o texto foi cortado. Deveria pedir o inventário completo ou deixar claro o que ficou de fora.
+- Sugerir reduzir matérias de homenagem se apoia em hipótese, sem dados. Deve ser tratado como teste, não como regra.
+- Ligar as recomendações ao trabalho do SEO, por exemplo indicando páginas prioritárias para otimizar título e descrição.
 
-### Próximos passos
-1. O SEO deve justificar relatórios vazios e propor títulos e descrições para os guias de proficiência e os editais.
-2. A redação deve conectar o GA4.
-3. Revisar a divulgação de afiliado nos guias de curso.
+### Encaminhamento
+Nada vai ao ar hoje por SEO. Prioridade: reexecutar o SEO e conectar o GA4.

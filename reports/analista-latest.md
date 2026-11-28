@@ -2,37 +2,32 @@
 
 # Radar Pós: análise de 28/11/2026
 
-**Aviso: o GA4 não está conectado.** Não tenho cliques, sessões, afiliados, banners nem quedas. Abaixo, só o que o inventário mostra.
+**⚠️ Sem métricas reais.** O GA4 não está conectado, então não tenho dados de cliques em afiliados, banners, tráfego ou queda. Abaixo, só o que o inventário mostra. Nada aqui indica desempenho.
 
 ## FATO (inventário)
 
-- **Volume:** 39 páginas. Das que aparecem na listagem, 20 são notícias (09 a 28/11) e 10 são guias. A lista foi cortada no último guia (sobre prazo de proficiência), então a contagem exata de guias é incerta.
-- **Editorias das notícias:**
-  - pesquisa-ciencia: 11 (a maioria)
-  - editais-selecoes: 3
-  - doutorado: 3
-  - carreira: 2
-  - politica-avaliacao: 1
-- **Fontes:** UFSC lidera (8), seguida de Agência Bori (5), UFRJ (3), UFF, UFG, UFPR, UFSM, UnB e Agência FAPESP (1 cada).
-- **Ritmo:** publicação concentrada entre 24 e 28/11 (cerca de 12 notícias).
-- **Guias:** o cluster é quase todo de proficiência em inglês (certificado, prova, conectivos, falsos cognatos, grupos nominais, cursos, plano de 30 dias, prazo). Os guias de curso ("vale a pena", "melhores cursos") são os mais prováveis de ter link de afiliado.
+- **39 páginas**; o texto enviado foi cortado, então vi cerca de 30 (21 notícias e 9 guias, o último incompleto).
+- **Notícias (9 a 28/11):**
+  - **Pesquisa e ciência** é a editoria dominante, com 11 de 21 notícias.
+  - **Editais e seleções** tem 3 (UFSC ×2, USP).
+  - **Doutorado** tem 3, sendo 1 edital (UFPR) e 2 de divulgação.
+  - **Carreira** tem 2.
+  - **Política e avaliação** tem 1.
+- **Fontes:** UFSC lidera (8), seguida por Agência Bori (5) e UFRJ (3). Há concentração em poucas fontes.
+- **Temas recorrentes:** títulos de professor emérito (UFRJ ×2, UnB), IA (3 matérias), cotas e permanência estudantil (2) e seleções de mestrado/doutorado (4).
+- **Guias:** todos giram em torno de **proficiência em inglês para a pós** (certificado, prova, conectivos, falsos cognatos, plano de 30 dias, cursos). Dois guias comparam cursos ("vale a pena?" e "melhores cursos"), que são os de maior potencial comercial.
 
-## HIPÓTESES (não validadas)
+## HIPÓTESES (a validar no GA4)
 
-- Os editais (UFSC, USP, UFPR) tendem a ter mais intenção de busca e podem alimentar os guias de proficiência, porque quem se inscreve precisa comprovar o idioma.
-- Há repetição de pauta: três notícias sobre título de professor emérito (UFRJ ×2, UnB) e várias premiações. É pouco útil para quem quer ingressar na pós.
-- A dependência da UFSC e da Bori pode limitar a diversidade de fontes.
-
-## Orientação editorial
-
-- **Cobrir mais:** editais de mestrado e doutorado, com prazo, ingresso e exigência de proficiência, e notícias de bolsas, CAPES e avaliação.
-- **Cortar ou reduzir:** homenagens e títulos honoríficos, eventos institucionais sem utilidade prática.
-- **Guias primeiro:** os de maior apelo prático e monetizável são "Certificado de proficiência: como saber se o seu programa aceita", "Prazo para comprovar a proficiência" e o plano de 30 dias. Cada um deve linkar para os editais abertos.
+- Editais de seleção tendem a ter intenção de busca mais alta e urgência (prazos), e podem ser a porta de entrada para os guias de proficiência.
+- Os guias comparativos de cursos devem concentrar os cliques de afiliado. Confirmar com dados.
+- Matérias de homenagem (professor emérito) têm provavelmente audiência restrita e baixo valor para o funil.
+- Há pouca cobertura de bolsas (CAPES/CNPq), prazos de inscrição e cronogramas, o que pode ser uma lacuna.
 
 ## Ações para a redação
 
-1. Conectar o GA4 e incluir eventos de clique em afiliado e banner para a próxima análise ter dados reais.
-2. Priorizar editais, com link interno para os guias de proficiência em cada nota.
-3. Reduzir notícias de homenagens e títulos honoríficos.
-4. Diversificar fontes além de UFSC e Bori (outras federais, estaduais e agências de fomento).
-5. Revisar o interlinking dos guias de curso ("vale a pena" e "melhores cursos") e checar a divulgação de afiliado.
+1. **Conectar o GA4** e configurar eventos de clique em afiliado e banner. Sem isso, não há decisão baseada em dados.
+2. **Aumentar a cobertura de editais e seleções** com prazo, requisito de proficiência e link para o guia correspondente.
+3. **Linkar cada edital aos guias de proficiência**, principalmente "Prazo para comprovar a proficiência" e "Certificado: como saber se o programa aceita".
+4. **Reduzir matérias de homenagem e premiação institucional**, mantendo só as de impacto amplo, até os dados confirmarem a audiência.
+5. **Priorizar os guias de decisão e conversão** (comparativo de formatos, curso "vale a pena?") e só depois os de conteúdo técnico (conectivos, grupos nominais). Diversificar também as fontes além de UFSC.

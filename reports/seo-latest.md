@@ -4,3 +4,8 @@
 
 ## Observações
 
+
+## Resposta bruta (início)
+```
+
+```
