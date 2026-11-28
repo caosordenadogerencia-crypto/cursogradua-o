@@ -1,7 +1,7 @@
 ---
 title: "Grupos nominais em inglês: como entender frases longas em textos acadêmicos"
 description: "Aprenda a identificar o núcleo e os modificadores de grupos nominais em inglês e a ler frases longas de artigos científicos com mais segurança."
-date: 2027-01-14
+date: 2026-11-27
 status: published
 cluster: tecnicas
 cta:

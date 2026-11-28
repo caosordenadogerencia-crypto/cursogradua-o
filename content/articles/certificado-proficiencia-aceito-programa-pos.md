@@ -1,7 +1,7 @@
 ---
 title: "Certificado de proficiência: como saber se o seu programa aceita"
 description: "Antes de pagar por um certificado de proficiência, veja como confirmar com a coordenação o que o seu programa de pós aceita, com modelo de e-mail."
-date: 2026-12-10
+date: 2026-11-27
 status: published
 cluster: certificado
 cta:

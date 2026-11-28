@@ -1,7 +1,7 @@
 ---
 title: "TOEFL, IELTS ou prova interna: qual escolher para o mestrado"
 description: "Compare TOEFL, IELTS e prova interna de proficiência na pós-graduação: formato, custo, habilidades avaliadas e como decidir com base no seu programa."
-date: 2027-01-11
+date: 2026-11-27
 status: published
 cluster: certificado
 cta:

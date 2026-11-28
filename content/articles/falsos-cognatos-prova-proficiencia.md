@@ -1,7 +1,7 @@
 ---
 title: "Falsos cognatos que derrubam candidatos na prova de proficiência"
 description: "Lista de falsos cognatos em inglês mais comuns em textos acadêmicos e provas de proficiência, com significado correto e exemplos."
-date: 2027-01-04
+date: 2026-11-27
 status: published
 cluster: tecnicas
 cta:

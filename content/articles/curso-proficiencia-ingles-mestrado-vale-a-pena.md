@@ -1,7 +1,7 @@
 ---
 title: "Curso de proficiência em inglês para mestrado: vale a pena? Como escolher"
 description: "Como avaliar um curso de preparação para a prova de proficiência em leitura: critérios, perguntas, garantia, alternativas gratuitas e para quem faz sentido."
-date: 2026-12-07
+date: 2026-11-27
 status: published
 cluster: cursos
 cta:

@@ -2,7 +2,7 @@
 title: "Reprovei na prova de proficiência em inglês: o que fazer agora"
 seo_title: "Reprovei na proficiência em inglês: o que fazer"
 description: "Reprovou na prova de proficiência? Veja um passo a passo para entender o regulamento, descobrir onde errou, montar um novo plano e decidir se vale pedir ajuda."
-date: 2026-12-17
+date: 2026-11-27
 status: published
 cluster: pos_prova
 cta:

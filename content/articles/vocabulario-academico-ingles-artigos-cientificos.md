@@ -1,7 +1,7 @@
 ---
 title: "Vocabulário acadêmico mais comum em artigos científicos em inglês"
 description: "Lista de palavras e expressões frequentes em artigos científicos em inglês, com tradução e exemplos, para estudar para a prova de proficiência."
-date: 2027-01-21
+date: 2026-11-27
 status: published
 cluster: tecnicas
 cta:

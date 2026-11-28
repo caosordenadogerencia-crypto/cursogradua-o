@@ -1,7 +1,7 @@
 ---
 title: "Como passar na prova de proficiência em inglês: estratégia de leitura"
 description: "Estratégias práticas para a prova de proficiência em leitura: ler as questões primeiro, localizar respostas, entender frases longas e evitar armadilhas."
-date: 2026-12-03
+date: 2026-11-27
 status: published
 cluster: estrategia
 cta:

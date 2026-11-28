@@ -2,7 +2,7 @@
 title: "Inglês instrumental ou inglês geral: qual estudar para a pós?"
 seo_title: "Inglês instrumental ou inglês geral para a pós"
 description: "O que é inglês instrumental, em que ele difere do inglês geral e qual faz mais sentido para passar na prova de proficiência em leitura do mestrado ou doutorado."
-date: 2026-12-28
+date: 2026-11-27
 status: published
 cluster: cursos
 cta:

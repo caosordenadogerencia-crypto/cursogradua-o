@@ -1,7 +1,7 @@
 ---
 title: "Plano de estudo para a prova de proficiência em inglês em 30 dias"
 description: "Plano semana a semana para estudar a prova de proficiência em leitura: o que fazer, quanto tempo por dia e como treinar com provas anteriores."
-date: 2026-12-24
+date: 2026-11-27
 status: published
 cluster: plano
 cta:

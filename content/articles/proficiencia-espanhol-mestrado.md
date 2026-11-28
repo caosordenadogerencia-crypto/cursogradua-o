@@ -2,7 +2,7 @@
 title: "Proficiência em espanhol para mestrado: como funciona a prova e como se preparar"
 seo_title: "Proficiência em espanhol para mestrado: como funciona"
 description: "Como costuma ser a prova de proficiência em espanhol no mestrado e no doutorado, falsos amigos, plano de estudo e o que confirmar no regulamento do programa."
-date: 2026-12-14
+date: 2026-11-27
 status: published
 cluster: linguas
 cta:

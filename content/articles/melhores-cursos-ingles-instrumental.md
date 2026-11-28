@@ -2,7 +2,7 @@
 title: "Melhores cursos de inglês instrumental para a pós: comparativo de formatos"
 seo_title: "Cursos de inglês instrumental para a pós: comparativo"
 description: "Compare os formatos de preparação para a proficiência (curso da universidade, curso online, aulas particulares, autoestudo) e veja qual combina com o seu prazo e orçamento."
-date: 2026-12-31
+date: 2026-11-27
 status: published
 cluster: cursos
 cta:

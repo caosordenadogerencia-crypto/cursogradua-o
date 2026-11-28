@@ -1,7 +1,7 @@
 ---
 title: "Pode usar dicionário na prova de proficiência em inglês?"
 description: "Dicionário na prova de proficiência: como saber se o seu programa permite, como usar sem perder tempo e como treinar caso não seja permitido."
-date: 2027-01-07
+date: 2026-11-27
 status: published
 cluster: edital
 cta:

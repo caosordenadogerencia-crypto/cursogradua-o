@@ -2,7 +2,7 @@
 title: "Prazo para comprovar a proficiência no mestrado: o que verificar no regulamento"
 seo_title: "Prazo da proficiência no mestrado: o que conferir"
 description: "Quando comprovar a proficiência no mestrado ou doutorado? Veja o que conferir no regulamento do programa e como se organizar para não perder o prazo."
-date: 2026-12-21
+date: 2026-11-27
 status: published
 cluster: edital
 cta:

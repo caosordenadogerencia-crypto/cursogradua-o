@@ -2,7 +2,7 @@
 title: "Conectivos em inglês (however, whereas, although) que mudam o sentido do texto"
 seo_title: "Conectivos em inglês: however, whereas e although"
 description: "Guia dos conectivos mais comuns em textos acadêmicos em inglês, organizados por função (contraste, causa, concessão, adição), com exemplos."
-date: 2027-01-25
+date: 2026-11-27
 status: published
 cluster: tecnicas
 cta:
