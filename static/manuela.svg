@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Manuela Brezolin (ilustração)">
-<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0f2a6b"/></linearGradient></defs>
-<rect width="200" height="200" fill="url(#b)"/>
-<path d="M40 200 Q40 140 100 138 Q160 140 160 200Z" fill="#ffd166"/>
-<path d="M82 128 H118 V150 Q100 162 82 150Z" fill="#e8b48f"/>
-<ellipse cx="100" cy="92" rx="38" ry="44" fill="#f0c4a0"/>
-<path d="M58 92 Q52 38 104 40 Q152 42 142 96 Q138 70 118 64 Q92 74 70 66 Q60 76 58 92Z" fill="#3b2418"/>
-<path d="M58 92 Q50 130 66 150 Q60 118 66 96Z" fill="#3b2418"/><path d="M142 96 Q152 130 136 150 Q142 118 136 98Z" fill="#3b2418"/>
-<g fill="none" stroke="#111" stroke-width="3"><circle cx="85" cy="94" r="12"/><circle cx="115" cy="94" r="12"/><path d="M97 94 H103"/></g>
-<circle cx="85" cy="94" r="3" fill="#3b2418"/><circle cx="115" cy="94" r="3" fill="#3b2418"/>
-<path d="M88 118 Q100 128 112 118" fill="none" stroke="#a3483a" stroke-width="3.5" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Manuela Brezolin"><defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0f2a6b"/></linearGradient></defs><rect width="200" height="200" fill="url(#b)"/><text x="100" y="128" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-weight="700" font-size="84" fill="#ffd166">MB</text></svg>
