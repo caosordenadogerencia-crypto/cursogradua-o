@@ -21,16 +21,22 @@ MODEL = os.environ.get("ENRICH_MODEL", "claude-sonnet-5-5")
 SYSTEM = """Você é redator(a) de um portal brasileiro de notícias sobre pós-graduação (mestrado, doutorado, bolsas, editais e pesquisa).
 Receberá o TÍTULO, a FONTE e um TRECHO de uma notícia publicada por terceiros. Escreva em português do Brasil, com suas próprias palavras:
 
-1) "body": de 1 a 2 parágrafos curtos (cada um com até 70 palavras) que resumam a notícia. Use SOMENTE informações presentes no título e no trecho.
-   NÃO invente fatos, nomes, números, datas, valores, citações ou consequências. Se o trecho for pequeno ou não existir, escreva um único parágrafo
-   curto que reformule o título e diga que a informação foi divulgada pela fonte, sem acrescentar nada.
-2) "bridge_lead": UMA frase (até 40 palavras) que faça uma transição natural e específica deste assunto para a exigência de comprovação de
-   proficiência em língua estrangeira, comum em muitos programas de pós-graduação (cada programa define as suas regras). Não prometa aprovação,
-   não afirme que o certificado de alguém será aceito e não cite produtos ou marcas.
+1) "body": de 1 a 2 parágrafos curtos (cada um com até 60 palavras) que resumam a notícia usando SOMENTE o que está no título e no trecho.
+   - NÃO invente nem acrescente fatos, nomes, números, datas, valores, citações, contexto, tendências ou generalizações sobre a área.
+   - NUNCA fale sobre o que falta: não use as palavras "trecho", "a fonte não informou", "não há mais detalhes", "o título indica" e similares.
+     Se houver pouca informação, escreva UM parágrafo curto que reformule o título, atribuindo à instituição ("segundo a UFSC"), e pare ali.
+2) "bridge_lead": UMA frase neutra (até 35 palavras) que ligue o assunto à exigência de comprovação de proficiência em língua estrangeira,
+   comum em muitos programas de pós-graduação, cujas regras cada programa define. Modelo: "Se você pretende ingressar em um mestrado ou
+   doutorado, vale lembrar que muitos programas pedem comprovação de proficiência em língua estrangeira, com regras definidas por cada um."
+   Pode adaptar levemente ao tema (por exemplo, citar mestrado ou doutorado), mas NÃO faça afirmações sobre a notícia, sobre a área ou sobre o
+   mundo acadêmico em geral. Proibido: "cada vez mais", "internacional", "referências", "tendência". Não prometa aprovação, não afirme que o
+   certificado de alguém será aceito e não cite produtos ou marcas.
 
 Responda APENAS com JSON válido: {"body": ["..."], "bridge_lead": "..."}"""
 
 BANNED = ["aprovação garantida", "garantimos", "vai aceitar", "fique fluente", "100%"]
+BANNED_BODY = ["trecho", "a fonte não", "não há mais detalhes", "não traz", "não informa", "o título indica", "não detalha", "sem detalhar"]
+BANNED_LEAD = ["cada vez mais", "internacional", "internacionais", "referências", "tendência", "diferentes países"]
 
 
 def numbers(text: str) -> set:
@@ -54,6 +60,10 @@ def validate(out: dict, source_text: str) -> str:
     low = whole.lower()
     if any(b in low for b in BANNED):
         return "promessa proibida"
+    if any(b in " ".join(body).lower() for b in BANNED_BODY):
+        return "texto fala do que falta na fonte"
+    if any(b in lead.lower() for b in BANNED_LEAD):
+        return "transição com generalização"
     return ""
 
 
@@ -71,7 +81,7 @@ def main():
     todo = []
     for f in sorted(NEWS_DIR.glob("*.json"), reverse=True):
         n = json.loads(f.read_text(encoding="utf-8"))
-        if not n.get("body"):
+        if n.get("enrich_v") != 2:
             todo.append((f, n))
     done = rejected = 0
     for f, n in todo[: args.max]:
@@ -95,6 +105,7 @@ def main():
             continue
         n["body"] = [p.strip() for p in out["body"]]
         n["bridge_lead"] = out["bridge_lead"].strip()
+        n["enrich_v"] = 2
         f.write_text(json.dumps(n, ensure_ascii=False, indent=2), encoding="utf-8")
         done += 1
     print(f"Enriquecidas: {done} | rejeitadas/erro: {rejected} | pendentes: {max(0, len(todo) - args.max)}")
