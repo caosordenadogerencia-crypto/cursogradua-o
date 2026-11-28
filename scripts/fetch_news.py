@@ -171,9 +171,11 @@ def classify(text: str, hint: str = "") -> str:
     return hint or DEFAULT_CATEGORY
 
 
-def relevant(text: str, keywords) -> bool:
+def relevant(text: str, keywords, weak=(), accept_weak=False) -> bool:
     t = norm(text)
-    return any(k in t for k in keywords)
+    if any(k in t for k in keywords):
+        return True
+    return bool(accept_weak and any(k in t for k in weak))
 
 
 def pexels_photo(category: str, seed: str, queries: dict, cache: dict, key: str):
@@ -214,6 +216,7 @@ def main():
 
     cfg = json.loads(Path(args.sources).read_text(encoding="utf-8"))
     keywords = [norm(k) for k in cfg.get("keywords", [])]
+    weak = [norm(k) for k in cfg.get("weak_keywords", [])]
     now = dt.datetime.now(dt.timezone.utc)
     max_age = dt.timedelta(days=cfg.get("max_age_days", 30))
     NEWS_DIR.mkdir(parents=True, exist_ok=True)
@@ -230,7 +233,10 @@ def main():
     new_items, report = [], []
     for src in cfg["sources"]:
         name = src["name"]
-        feeds = [src["feed"]] if src.get("feed") else discover_feeds(src["page"])
+        if src.get("feed"):
+            feeds = src["feed"] if isinstance(src["feed"], list) else [src["feed"]]
+        else:
+            feeds = discover_feeds(src["page"])
         items, used = [], None
         for fu in feeds:
             try:
@@ -255,8 +261,10 @@ def main():
                 continue
             summary = "" if src.get("title_only") else truncate(clean_text(it["desc"]))
             blob = f"{it['title']} {summary}"
-            if src.get("filter", True) and not relevant(blob, keywords):
+            if src.get("filter", True) and not relevant(blob, keywords, weak, src.get("accept_weak", False)):
                 continue
+            if kept >= src.get("max_per_run", 25):
+                break
             category = classify(blob, src.get("category_hint", ""))
             new_items.append({
                 "id": nid, "slug": f"{slugify(it['title'])}-{nid[:6]}", "title": it["title"], "url": url,
@@ -266,7 +274,7 @@ def main():
             seen_titles.add(norm(it["title"]))
             kept += 1
         report.append(f"{name}: {len(items)} itens no feed ({used}) -> {kept} novos relevantes")
-        time.sleep(1)
+        time.sleep(0.5)
 
     new_items.sort(key=lambda n: n["published"], reverse=True)
     new_items = new_items[: cfg.get("max_new_per_run", 60)]

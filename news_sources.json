@@ -3,46 +3,145 @@
   "max_new_per_run": 60,
   "keep_days": 150,
   "keywords": [
-    "pos-graduacao", "pos graduacao", "posgraduacao", "mestrado", "doutorado", "pos-doutorado", "stricto sensu",
-    "lato sensu", "capes", "cnpq", "bolsa de estudo", "bolsas de estudo", "bolsa de pesquisa", "iniciacao cientifica",
-    "programa de pos", "pesquisadores", "pesquisador", "cientistas", "fomento a pesquisa", "avaliacao quadrienal",
-    "selecao de mestrado", "selecao de doutorado", "doutorando", "mestrando", "pos-graduandos", "tese", "dissertacao"
+    "pos-graduacao",
+    "pos graduacao",
+    "posgraduacao",
+    "mestrado",
+    "doutorado",
+    "pos-doutorado",
+    "stricto sensu",
+    "lato sensu",
+    "capes",
+    "cnpq",
+    "bolsa de estudo",
+    "bolsas de estudo",
+    "bolsa de pesquisa",
+    "iniciacao cientifica",
+    "programa de pos",
+    "pesquisadores",
+    "pesquisador",
+    "cientistas",
+    "fomento a pesquisa",
+    "avaliacao quadrienal",
+    "selecao de mestrado",
+    "selecao de doutorado",
+    "doutorando",
+    "mestrando",
+    "pos-graduandos",
+    "tese",
+    "dissertacao"
   ],
   "sources": [
     {
       "name": "Agência Brasil",
-      "feed": "https://agenciabrasil.ebc.com.br/feed/ultimasnoticias/feed.xml",
+      "feed": [
+        "https://agenciabrasil.ebc.com.br/feed/ultimasnoticias/feed.xml",
+        "https://agenciabrasil.ebc.com.br/rss/educacao/feed.xml",
+        "https://agenciabrasil.ebc.com.br/feed/educacao/feed.xml"
+      ],
       "filter": true,
+      "accept_weak": true,
       "license": "CC BY 3.0 BR (atribuição)"
     },
     {
-      "name": "Agência Gov",
-      "page": "https://agenciagov.ebc.com.br/noticias/educacao",
-      "filter": true
-    },
-    {
-      "name": "CAPES",
-      "page": "https://www.gov.br/capes/pt-br/assuntos/noticias",
-      "filter": false,
-      "category_hint": "politica-avaliacao"
-    },
-    {
-      "name": "CNPq",
-      "page": "https://www.gov.br/cnpq/pt-br/assuntos/noticias",
-      "filter": false,
-      "category_hint": "bolsas-fomento"
-    },
-    {
       "name": "Jornal da USP",
-      "page": "https://jornal.usp.br/",
-      "filter": true
+      "feed": [
+        "https://jornal.usp.br/feed",
+        "https://jornal.usp.br/editorias/ciencias/feed/",
+        "https://jornal.usp.br/editorias/universidade/feed/"
+      ],
+      "filter": true,
+      "accept_weak": true
     },
     {
       "name": "Agência FAPESP",
       "feed": "https://agencia.fapesp.br/rss/",
       "filter": true,
+      "accept_weak": true,
       "title_only": true,
       "license": "CC BY-NC-ND: só título e link, sem trecho"
+    },
+    {
+      "name": "Revista Pesquisa FAPESP",
+      "page": "https://revistapesquisa.fapesp.br/",
+      "filter": true,
+      "accept_weak": true,
+      "title_only": true
+    },
+    {
+      "name": "Agência Bori",
+      "page": "https://abori.com.br/",
+      "filter": true,
+      "accept_weak": true,
+      "title_only": true
+    },
+    {
+      "name": "UFRJ",
+      "page": "https://ufrj.br/",
+      "filter": true,
+      "accept_weak": true
+    },
+    {
+      "name": "UFSC",
+      "page": "https://noticias.ufsc.br/",
+      "filter": true,
+      "accept_weak": true
+    },
+    {
+      "name": "UFRGS",
+      "page": "https://www.ufrgs.br/jornal/",
+      "filter": true,
+      "accept_weak": true
+    },
+    {
+      "name": "UFPR",
+      "page": "https://www.ufpr.br/portalufpr/",
+      "filter": true,
+      "accept_weak": true
+    },
+    {
+      "name": "UFMG",
+      "page": "https://ufmg.br/comunicacao/noticias",
+      "filter": true,
+      "accept_weak": true
+    },
+    {
+      "name": "Unicamp",
+      "page": "https://www.unicamp.br/unicamp/noticias/",
+      "filter": true,
+      "accept_weak": true
+    },
+    {
+      "name": "UNESP",
+      "page": "https://www.unesp.br/",
+      "filter": true,
+      "accept_weak": true
+    },
+    {
+      "name": "Ciência Hoje",
+      "page": "https://cienciahoje.org.br/",
+      "filter": true,
+      "accept_weak": true,
+      "title_only": true
     }
+  ],
+  "weak_keywords": [
+    "universidade",
+    "universidades",
+    "ensino superior",
+    "educacao superior",
+    "pesquisa cientifica",
+    "pesquisa academica",
+    "ciencia",
+    "cientifico",
+    "cientifica",
+    "estudo mostra",
+    "estudo revela",
+    "instituto federal",
+    "reitor",
+    "reitoria",
+    "docentes",
+    "academico",
+    "academica"
   ]
 }
