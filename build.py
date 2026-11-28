@@ -708,7 +708,8 @@ def build(preview: bool):
         content = f"""<article class="post news-post">
 <nav class="crumbs"><a href="/">Início</a> <span>›</span> <a href="/noticias/">Notícias</a> <span>›</span> <a href="/noticias/{c['slug']}/">{html.escape(c['name'])}</a></nav>
 <header class="post-head">{cat_chip(c)}<h1>{html.escape(n['title'])}</h1>
-<p class="meta">{pub_d.strftime('%d/%m/%Y')} às {pub_d.strftime('%H:%M')} · Fonte: <strong>{html.escape(n['source'])}</strong></p></header>
+<p class="meta">{pub_d.strftime('%d/%m/%Y')} às {pub_d.strftime('%H:%M')} · Fonte: <strong>{html.escape(n['source'])}</strong></p>
+<p class="byline"><img src="/manuela.svg" alt="" width="36" height="36"> <span>Por <a href="/manuela-brezolin/">Manuela Brezolin</a>, redatora virtual (IA) do {html.escape(site['name'])}</span></p></header>
 {cover(n, caption=True)}
 <div class="prose">
 {summary}
@@ -779,6 +780,14 @@ def build(preview: bool):
 </ul>
 <h2>Fale com a gente</h2>
 <p>Encontrou algo desatualizado ou tem uma dúvida? Escreva para {html.escape(site['contact_email'])}.</p>""", plain=True)
+    page("/manuela-brezolin/", f"Manuela Brezolin, redatora virtual — {site['name']}", "Quem é Manuela Brezolin, a redatora virtual do Radar Pós: uma persona editorial criada com inteligência artificial.", f"""<div class="author-card"><img src="/manuela.svg" alt="Ilustração de Manuela Brezolin" width="120" height="120"><div><h1>Manuela Brezolin</h1><p class="muted">Redatora virtual (IA) · {html.escape(site['name'])}</p></div></div>
+<p>Manuela Brezolin é a <strong>persona editorial</strong> do {html.escape(site['name'])}: o nome e a ilustração que assinam as notícias e os guias do portal. <strong>Ela não é uma pessoa real</strong>: os textos são produzidos com inteligência artificial (Claude, da Anthropic), a partir do título e do resumo divulgados pelas próprias fontes, e sempre com link para a publicação original.</p>
+<h2>Como ela trabalha</h2>
+<ul><li>Resume e contextualiza notícias de pós-graduação, mestrado, doutorado, bolsas e editais, citando a fonte.</li>
+<li>Não copia o texto das matérias e não inventa números, prazos ou regras.</li>
+<li>Não faz promessas sobre aprovação, aceitação de certificado ou resultado em provas.</li></ul>
+<p>Cada programa de pós-graduação define as suas regras: confirme sempre no edital e com a coordenação do curso. Veja também a <a href="/politica-editorial/">política editorial</a> e a página de <a href="/divulgacao/">parcerias e transparência</a>. Encontrou um erro? Escreva para <a href="mailto:{html.escape(site.get('contact_email',''))}">{html.escape(site.get('contact_email',''))}</a>.</p>""", plain=True)
+
     page("/politica-editorial/", "Política editorial", "Como selecionamos notícias, citamos fontes e tratamos correções.", f"""<h1>Política editorial</h1>
 <p class="lead">Como o {html.escape(site['name'])} escolhe, resume e identifica as notícias que publica.</p>
 <h2>De onde vêm as notícias</h2>
@@ -814,7 +823,7 @@ def build(preview: bool):
     shutil.copy(OUT / "404" / "index.html", OUT / "404.html")
 
     # --- sitemap, robots, rss, llms.txt ---
-    urls = [domain + "/", domain + "/guias/", domain + "/sobre/", domain + "/divulgacao/", domain + "/privacidade/"]
+    urls = [domain + "/", domain + "/guias/", domain + "/sobre/", domain + "/manuela-brezolin/", domain + "/divulgacao/", domain + "/privacidade/"]
     sm = ["<?xml version='1.0' encoding='UTF-8'?>",
           "<urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>"]
     for u in urls:
