@@ -280,8 +280,8 @@ def build_cta(a: dict, site: dict, where: str, warnings: list) -> str:
             + (f'<p>{text}</p>' if text else "")
             + f'<p><a class="btn" href="{html.escape(url)}" rel="sponsored nofollow noopener" target="_blank" '
               f'data-product="{html.escape(key)}" data-dest="{html.escape(dest)}">{html.escape(label)}</a></p>'
-            + "<p class='fine'><strong>Publicidade</strong> · link de afiliado. "
-              "Cada programa de pós-graduação decide o que aceita: confirme com a sua coordenação.</p></aside>")
+            + "<p class='fine'>Cada programa de pós-graduação decide o que aceita: confirme com a sua coordenação. "
+              "Este é um link de parceria: podemos receber uma comissão se você contratar, sem custo extra para você.</p></aside>")
 
 
 def email_form(site: dict) -> str:
