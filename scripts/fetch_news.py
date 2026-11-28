@@ -35,6 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 NEWS_DIR = ROOT / "content" / "news"
 SOURCES = ROOT / "news_sources.json"
 IMG_CACHE = ROOT / "content" / "news_images_cache.json"
+PHOTOS_DIR = ROOT / "static" / "photos"
 SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 UA = f"PortalPosBot/1.0 (+{SITE.get('domain', '')}; leitor de feeds RSS)"
 
@@ -222,6 +223,59 @@ def pexels_photo(category: str, seed: str, queries: dict, cache: dict, key: str)
             "page": pick["page"], "provider": "Pexels", "alt": pick.get("alt", "")}
 
 
+def pixabay_photo(category: str, seed: str, queries: dict, cache: dict, key: str, download: bool = True):
+    """Foto do Pixabay (licença gratuita, uso comercial, sem atribuição obrigatória). A imagem é baixada para o site
+    (static/photos), porque o Pixabay não permite hotlink permanente."""
+    q = queries.get(category) or queries.get("default")
+    if not q:
+        return None
+    ck = f"pixabay:{category}"
+    entry = cache.get(ck) or {}
+    fresh = entry.get("at") and (time.time() - entry["at"]) < 14 * 86400
+    if not (entry.get("photos") and fresh):
+        try:
+            url = "https://pixabay.com/api/?" + urllib.parse.urlencode({
+                "key": key, "q": q, "image_type": "photo", "orientation": "horizontal", "safesearch": "true",
+                "per_page": 12, "min_width": 1000, "order": "popular", "lang": "en"})
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=25) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            entry = {"at": time.time(), "photos": [{
+                "id": h["id"], "image": h["largeImageURL"], "credit": h.get("user", ""),
+                "credit_url": f"https://pixabay.com/users/{h.get('user', '')}-{h.get('user_id', '')}/",
+                "page": h.get("pageURL", "")} for h in data.get("hits", [])[:12]]}
+            cache[ck] = entry
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! Pixabay falhou ({category}): {e}")
+            return None
+    photos = entry.get("photos") or []
+    if not photos:
+        return None
+    pick = photos[int(hashlib.sha1(seed.encode()).hexdigest(), 16) % len(photos)]
+    local = PHOTOS_DIR / f"pixabay-{pick['id']}.jpg"
+    if not local.exists():
+        if not download:
+            return None
+        try:
+            PHOTOS_DIR.mkdir(parents=True, exist_ok=True)
+            req = urllib.request.Request(pick["image"], headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                blob = r.read(4_000_000)
+            local.write_bytes(blob)
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! download da foto falhou: {e}")
+            return None
+    return {"url": f"/photos/{local.name}", "credit": pick["credit"], "credit_url": pick["credit_url"],
+            "page": pick["page"], "provider": "Pixabay", "alt": ""}
+
+
+def photo_for(category: str, seed: str, queries: dict, cache: dict, keys: dict):
+    if keys.get("pexels"):
+        return pexels_photo(category, seed, queries, cache, keys["pexels"])
+    if keys.get("pixabay"):
+        return pixabay_photo(category, seed, queries, cache, keys["pixabay"])
+    return None
+
+
 def main():
     socket.setdefaulttimeout(20)  # robots.txt e feeds nunca devem travar a coleta
     started = time.time()
@@ -324,13 +378,13 @@ def main():
     new_items.sort(key=lambda n: n["published"], reverse=True)
     new_items = new_items[: cfg.get("max_new_per_run", 60)]
 
-    key = os.environ.get("PEXELS_API_KEY", "").strip()
+    keys = {"pexels": os.environ.get("PEXELS_API_KEY", "").strip(), "pixabay": os.environ.get("PIXABAY_API_KEY", "").strip()}
     backfilled = 0
-    if key:
+    if keys["pexels"] or keys["pixabay"]:
         queries = SITE.get("news_image_queries", {})
         cache = json.loads(IMG_CACHE.read_text(encoding="utf-8")) if IMG_CACHE.exists() else {}
         for n in new_items:
-            n["image"] = pexels_photo(n["category"], n["id"], queries, cache, key)
+            n["image"] = photo_for(n["category"], n["id"], queries, cache, keys)
         # notícias já gravadas que ainda não têm foto (por exemplo, coletadas antes de a chave existir)
         for f in sorted(NEWS_DIR.glob("*.json"), reverse=True):
             if backfilled >= 80:
@@ -341,16 +395,16 @@ def main():
                 continue
             if n.get("image"):
                 continue
-            photo = pexels_photo(n.get("category", ""), n["id"], queries, cache, key)
+            photo = photo_for(n.get("category", ""), n["id"], queries, cache, keys)
             if photo and not args.dry_run:
                 n["image"] = photo
                 f.write_text(json.dumps(n, ensure_ascii=False, indent=2), encoding="utf-8")
                 backfilled += 1
         if not args.dry_run:
             IMG_CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
-        print(f"Fotos do Pexels: {backfilled} notícias antigas receberam foto")
+        print(f"Fotos: {backfilled} notícias antigas receberam foto")
     else:
-        print("Sem PEXELS_API_KEY: as notícias usam as capas geradas pelo site.")
+        print("Sem chave de fotos (PEXELS_API_KEY ou PIXABAY_API_KEY): as notícias usam as capas geradas pelo site.")
 
     print("\n".join(report))
     print(f"Total de notícias novas: {len(new_items)}")

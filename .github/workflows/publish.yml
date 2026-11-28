@@ -39,6 +39,7 @@ jobs:
         continue-on-error: true
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python scripts/fetch_news.py
 
       # Opcional: escreve um texto original curto e a transição de cada notícia. Só funciona com o secret ANTHROPIC_API_KEY.
@@ -53,6 +54,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
           git add content/news || true
+          if [ -d static/photos ]; then git add static/photos; fi
           if [ -f content/news_images_cache.json ]; then git add content/news_images_cache.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Notícias atualizadas"

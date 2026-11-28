@@ -350,8 +350,11 @@ def build(preview: bool):
     for n in news:
         n["cat"] = cat_by.get(n.get("category"), default_cat)
     cats_live = [c for c in cats if any(n.get("category") == c["slug"] for n in news)] or cats
-    photo_credit = ('<p class="fine">Fotos das notícias por <a href="https://www.pexels.com" target="_blank" rel="noopener nofollow">Pexels</a>, '
-                    'com crédito aos fotógrafos nas páginas.</p>') if any((n.get("image") or {}).get("provider") == "Pexels" for n in news) else ""
+    providers = sorted({(n.get("image") or {}).get("provider") for n in news if (n.get("image") or {}).get("provider")})
+    links = {"Pexels": "https://www.pexels.com", "Pixabay": "https://pixabay.com"}
+    photo_credit = ('<p class="fine">Fotos das notícias por ' + " e ".join(
+        f'<a href="{links.get(x, "#")}" target="_blank" rel="noopener nofollow">{html.escape(x)}</a>' for x in providers)
+        + ', com crédito aos fotógrafos nas páginas.</p>') if providers else ""
     nav_html = "".join(f'<a href="/noticias/{c["slug"]}/">{html.escape(c["name"])}</a>' for c in cats_live[:6]) \
         + '<a href="/guias/" class="nav-strong">Guias</a><a href="/sobre/">Sobre</a>'
     indexable_mode = site.get("news_indexable", "auto")
