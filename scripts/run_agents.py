@@ -57,7 +57,7 @@ def ga4():
 
 def llm(system, user, tokens=2500):
     import anthropic
-    r = anthropic.Anthropic().messages.create(model=MODEL, max_tokens=tokens, system=system, messages=[{"role": "user", "content": user}])
+    r = anthropic.Anthropic().messages.create(model=MODEL, max_tokens=tokens * 4, system=system, messages=[{"role": "user", "content": user}])
     t = "".join(b.text for b in r.content if b.type == "text").strip()
     return t or f"[resposta vazia: stop_reason={r.stop_reason}, blocos={[b.type for b in r.content]}, uso={getattr(r.usage, 'output_tokens', '?')}]"
 
