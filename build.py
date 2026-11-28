@@ -386,6 +386,9 @@ def build(preview: bool):
             f_.write_text(cover_svg(n["slug"], c["hue"]), encoding="utf-8")
         return (f'<figure class="cover"><img src="/covers/{n["slug"]}.svg" alt="" loading="lazy" decoding="async" width="640" height="360"></figure>')
 
+    def abs_url(u: str) -> str:
+        return (site["domain"].rstrip("/") + base_path + u) if u.startswith("/") else u
+
     def story_card(n) -> str:
         return (f'<a class="story-card" href="/noticias/{n["slug"]}/">{cover(n)}<div class="story-body">{cat_chip(n["cat"])}'
                 f'<h3>{html.escape(n["title"])}</h3><p class="story-meta">{html.escape(n["source"])} · {ago(n["dt"], now_utc)}</p></div></a>')
@@ -641,7 +644,7 @@ def build(preview: bool):
                      "datePublished": n["dt"].isoformat(), "inLanguage": site["lang"], "mainEntityOfPage": url,
                      "isBasedOn": n["url"], "publisher": {"@type": "Organization", "name": site["name"]},
                      "author": {"@type": "Organization", "name": site["name"]},
-                     **({"image": [n["image"]["url"]]} if n.get("image") and n["image"].get("url") else {})})
+                     **({"image": [abs_url(n["image"]["url"])]} if n.get("image") and n["image"].get("url") else {})})
         crumbs = jsonld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Início", "item": domain + "/"},
             {"@type": "ListItem", "position": 2, "name": c["name"], "item": f"{domain}/noticias/{c['slug']}/"},
@@ -697,7 +700,11 @@ def build(preview: bool):
         desc_src = (n["body"][0] if n.get("body") else n.get("summary")) or n["title"]
         if len(desc_src) > 155:
             desc_src = desc_src[:152].rsplit(" ", 1)[0].rstrip(" ,;:-(") + "…"
-        page(f"/noticias/{n['slug']}/", n["title"], desc_src, content, ld + crumbs,
+        share = ""
+        if n.get("image") and n["image"].get("url"):
+            share = (f'<meta property="og:image" content="{html.escape(abs_url(n["image"]["url"]))}">'
+                     '<meta name="twitter:card" content="summary_large_image">')
+        page(f"/noticias/{n['slug']}/", n["title"], desc_src, content, ld + crumbs + share,
              noindex=not news_indexable(n))
 
     def listing(title_html, items, empty="Ainda não há notícias nesta seção."):
