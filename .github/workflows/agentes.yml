@@ -1,0 +1,52 @@
+name: Equipe de agentes (SEO, dados, gerente, diretor)
+
+on:
+  schedule:
+    - cron: "40 9 * * *"   # todo dia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  agentes:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+      GA4_CREDENTIALS_JSON: ${{ secrets.GA4_CREDENTIALS_JSON }}
+      TZ: America/Sao_Paulo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install anthropic google-analytics-data
+      - name: Analista de Dados
+        continue-on-error: true
+        run: python scripts/run_agents.py analista
+      - name: Especialista em SEO
+        continue-on-error: true
+        run: python scripts/run_agents.py seo
+      - name: Gerente
+        continue-on-error: true
+        run: python scripts/run_agents.py gerente
+      - name: Diretor (segundas-feiras)
+        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule != '' }}
+        continue-on-error: true
+        run: |
+          if [ "$(date +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then python scripts/run_agents.py diretor; fi
+      - name: Salvar relatórios e decisões
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add reports data content/seo_overrides.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Relatórios e decisões da equipe de agentes"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

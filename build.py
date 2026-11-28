@@ -121,6 +121,17 @@ def _norm(t: str) -> str:
     return "".join(c for c in t if not unicodedata.combining(c)).lower()
 
 
+def seo_ov(slug: str, title: str, desc: str):
+    """Aplica título e descrição aprovados pelo gerente (content/seo_overrides.json). Só afeta <title> e meta description."""
+    try:
+        ov = json.loads((ROOT / "content" / "seo_overrides.json").read_text(encoding="utf-8")).get(slug, {})
+    except Exception:  # noqa: BLE001
+        return title, desc
+    if ov.get("status") == "aprovado" and 10 <= len(ov.get("title", "")) <= 60 and 110 <= len(ov.get("description", "")) <= 155:
+        return ov["title"], ov["description"]
+    return title, desc
+
+
 def load_news(now: dt.datetime) -> list:
     items = []
     try:  # ignora notícias de fontes removidas da lista e itens com termos de descarte
@@ -560,7 +571,8 @@ def build(preview: bool):
 {legal}
 </article>
 {related_html}"""
-        page(f"/{a['slug']}/", a.get("seo_title") or a["title"], a["description"], content, schema,
+        _t, _d = seo_ov(a["slug"], a.get("seo_title") or a["title"], a["description"])
+        page(f"/{a['slug']}/", _t, _d, content, schema,
              noindex=not a["is_live"])
 
     # --- home ---
@@ -742,7 +754,8 @@ def build(preview: bool):
         if n.get("image") and n["image"].get("url"):
             share = (f'<meta property="og:image" content="{html.escape(abs_url(n["image"]["url"]))}">'
                      '<meta name="twitter:card" content="summary_large_image">')
-        page(f"/noticias/{n['slug']}/", n["title"], desc_src, content, ld + crumbs + share,
+        _t, _d = seo_ov(n["slug"], n["title"], desc_src)
+        page(f"/noticias/{n['slug']}/", _t, _d, content, ld + crumbs + share,
              noindex=not news_indexable(n))
 
     def listing(title_html, items, empty="Ainda não há notícias nesta seção."):
