@@ -8,6 +8,7 @@ Uso:
 Dependências: pip install markdown pyyaml
 """
 import argparse
+import hashlib
 import datetime as dt
 import html
 import json
@@ -56,7 +57,7 @@ def chip(site: dict, cluster: str) -> str:
     name = site["clusters"].get(cluster, "")
     if not name:
         return ""
-    return f'<span class="chip chip-{cluster}">{CLUSTER_EMOJI.get(cluster, "📄")} {html.escape(name)}</span>'
+    return f'<span class="kicker" style="--h:{CLUSTER_HUE.get(cluster, 225)}">{html.escape(name)}</span>'
 
 
 def post_card(a: dict, site: dict) -> str:
@@ -130,6 +131,45 @@ def load_news(now: dt.datetime) -> list:
             items.append(n)
     items.sort(key=lambda n: n["dt"], reverse=True)
     return items
+
+
+def cover_svg(seed: str, hue: int) -> str:
+    """Capa editorial gerada (SVG 640x360): degradê duotom + padrão geométrico determinado pelo texto da notícia."""
+    import math
+    h = hashlib.sha256(seed.encode()).digest()
+    r = lambda i, lo, hi: lo + (h[i % 32] / 255.0) * (hi - lo)
+    h2 = (hue + int(r(0, 18, 48))) % 360
+    kind = h[1] % 5
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">'
+           f'<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl({hue} 50% 18%)"/>'
+           f'<stop offset="1" stop-color="hsl({h2} 56% 34%)"/></linearGradient></defs><rect width="640" height="360" fill="url(#g)"/>']
+    if kind == 0:  # círculos sobrepostos
+        for i in range(4):
+            out.append(f'<circle cx="{r(2 + i * 3, 0, 640):.0f}" cy="{r(3 + i * 3, 0, 360):.0f}" r="{r(4 + i * 3, 70, 190):.0f}" '
+                       f'fill="#fff" fill-opacity="{r(5 + i * 3, .05, .15):.2f}"/>')
+    elif kind == 1:  # anéis concêntricos
+        cx, cy = r(2, 380, 700), r(3, -40, 200)
+        for k in range(1, 10):
+            out.append(f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{k * 40}" fill="none" stroke="#fff" stroke-opacity="{max(.04, .24 - k * .02):.2f}" stroke-width="2"/>')
+    elif kind == 2:  # grade de pontos com faixa diagonal
+        a = r(2, -0.6, 0.6)
+        for gx in range(20, 640, 30):
+            for gy in range(16, 360, 30):
+                d = abs((gy - 180) - (gx - 320) * a) / 180.0
+                op = max(0.04, 0.5 - d * 0.55)
+                out.append(f'<circle cx="{gx}" cy="{gy}" r="2.4" fill="#fff" fill-opacity="{op:.2f}"/>')
+    elif kind == 3:  # ondas
+        for k in range(6):
+            y0 = 90 + k * 42
+            amp, per, ph = r(2 + k, 12, 34), r(8 + k, 60, 120), r(14 + k, 0, 6.28)
+            pts = " ".join(f"{x},{y0 + amp * math.sin(x / per + ph):.1f}" for x in range(0, 661, 20))
+            out.append(f'<polyline points="{pts}" fill="none" stroke="#fff" stroke-opacity="{.26 - k * .03:.2f}" stroke-width="2.5"/>')
+    else:  # blocos arredondados
+        for i in range(5):
+            out.append(f'<rect x="{r(2 + i * 3, 20, 520):.0f}" y="{r(3 + i * 3, -20, 260):.0f}" width="{r(4 + i * 3, 90, 220):.0f}" height="{r(5 + i * 3, 90, 220):.0f}" '
+                       f'rx="26" fill="#fff" fill-opacity="{r(6 + i * 2, .05, .14):.2f}" transform="rotate({r(7 + i, -25, 25):.0f} 320 180)"/>')
+    out.append('<rect x="28" y="318" width="64" height="5" fill="hsl(40 82% 60%)"/></svg>')
+    return "".join(out)
 
 
 def load_site():
@@ -289,7 +329,8 @@ def build(preview: bool):
     news = load_news(now_utc)
     for n in news:
         n["cat"] = cat_by.get(n.get("category"), default_cat)
-    nav_html = "".join(f'<a href="/noticias/{c["slug"]}/">{html.escape(c["name"])}</a>' for c in cats[:6]) \
+    cats_live = [c for c in cats if any(n.get("category") == c["slug"] for n in news)] or cats
+    nav_html = "".join(f'<a href="/noticias/{c["slug"]}/">{html.escape(c["name"])}</a>' for c in cats_live[:6]) \
         + '<a href="/guias/" class="nav-strong">Guias</a><a href="/sobre/">Sobre</a>'
     indexable_mode = site.get("news_indexable", "auto")
 
@@ -301,7 +342,9 @@ def build(preview: bool):
         return len(n.get("summary", "")) >= 120
 
     def cat_chip(c) -> str:
-        return f'<span class="chip" style="--h:{c["hue"]}">{c["emoji"]} {html.escape(c["name"])}</span>'
+        return f'<span class="kicker" style="--h:{c["hue"]}">{html.escape(c["name"])}</span>'
+
+    (OUT / "covers").mkdir(parents=True, exist_ok=True)
 
     def cover(n, caption=False) -> str:
         c = n["cat"]
@@ -311,10 +354,12 @@ def build(preview: bool):
             if caption and img.get("credit"):
                 cap = (f'<figcaption>Foto: <a href="{html.escape(img.get("credit_url") or img.get("page") or "#")}" '
                        f'rel="nofollow noopener" target="_blank">{html.escape(img["credit"])}</a> / {html.escape(img.get("provider", ""))}</figcaption>')
-            return (f'<figure class="cover cover-img"><img src="{html.escape(img["url"])}" alt="{html.escape(img.get("alt") or n["title"])}" '
+            return (f'<figure class="cover"><img src="{html.escape(img["url"])}" alt="{html.escape(img.get("alt") or n["title"])}" '
                     f'loading="lazy" decoding="async" width="640" height="360">{cap}</figure>')
-        return (f'<div class="cover" style="--h:{c["hue"]}" aria-hidden="true"><span class="cover-emoji">{c["emoji"]}</span>'
-                f'<span class="cover-label">{html.escape(c["name"])}</span></div>')
+        f_ = OUT / "covers" / f"{n['slug']}.svg"
+        if not f_.exists():
+            f_.write_text(cover_svg(n["slug"], c["hue"]), encoding="utf-8")
+        return (f'<figure class="cover"><img src="/covers/{n["slug"]}.svg" alt="" loading="lazy" decoding="async" width="640" height="360"></figure>')
 
     def story_card(n) -> str:
         return (f'<a class="story-card" href="/noticias/{n["slug"]}/">{cover(n)}<div class="story-body">{cat_chip(n["cat"])}'
@@ -325,9 +370,19 @@ def build(preview: bool):
         return (f'<a class="feature-card" href="/noticias/{n["slug"]}/">{cover(n)}<div class="feature-body">{cat_chip(n["cat"])}'
                 f'<h2>{html.escape(n["title"])}</h2>{ex}<p class="story-meta">{html.escape(n["source"])} · {ago(n["dt"], now_utc)}</p></div></a>')
 
+    def side_story(n) -> str:
+        return (f'<a class="side-story" href="/noticias/{n["slug"]}/"><div class="side-text">{cat_chip(n["cat"])}'
+                f'<span class="row-title">{html.escape(n["title"])}</span>'
+                f'<span class="story-meta">{html.escape(n["source"])} · {ago(n["dt"], now_utc)}</span></div>{cover(n)}</a>')
+
     def story_row(n) -> str:
         return (f'<a class="story-row" href="/noticias/{n["slug"]}/">{cat_chip(n["cat"])}<span class="row-title">{html.escape(n["title"])}</span>'
                 f'<span class="story-meta">{html.escape(n["source"])} · {ago(n["dt"], now_utc)}</span></a>')
+
+    def list_row(n) -> str:
+        return (f'<a class="list-row" href="/noticias/{n["slug"]}/"><span class="row-when">{ago(n["dt"], now_utc)}</span>'
+                f'<div>{cat_chip(n["cat"])}<span class="row-title">{html.escape(n["title"])}</span>'
+                f'<span class="story-meta">{html.escape(n["source"])}</span></div></a>')
 
     md = markdown.Markdown(extensions=["extra", "toc", "sane_lists", "admonition"],
                            extension_configs={"toc": {"toc_depth": "2-2", "permalink": False}})
@@ -351,6 +406,7 @@ def build(preview: bool):
             "head_extra": head_extra,
             "body_end": body_end,
             "nav": nav_html,
+            "tagline_short": html.escape(site.get("tagline_short", "Notícias de pós-graduação, mestrado e doutorado")),
             "today_label": today_label(today),
         })
         html_out = prefix_links(html_out)
@@ -510,37 +566,35 @@ def build(preview: bool):
     guides_band = ""
     band_slugs = [x for x in site.get("news_guides_default", []) if x in live_by_slug][:3]
     if band_slugs:
-        guides_band = ("<section class='guides-band'><div class='band-head'><p class='eyebrow'>Prova de proficiência</p>"
+        items_ = "".join(
+            f"<li><a href='/{x}/'><span class='num'>{i + 1}</span><span class='band-text'><span class='band-title'>{html.escape(live_by_slug[x]['title'])}</span>"
+            f"<span class='band-desc'>{html.escape(live_by_slug[x]['description'])}</span></span></a></li>" for i, x in enumerate(band_slugs))
+        guides_band = ("<section class='guides-band'><div class='band-head'><span class='kicker kicker-brand'>Prova de proficiência</span>"
                        "<h2>Vai fazer a prova de proficiência? Comece por aqui</h2>"
                        "<p>Guias práticos para entender a prova, estudar com método e confirmar o que o seu programa aceita.</p></div>"
-                       "<div class='card-grid'>" + "".join(post_card(live_by_slug[x], site) for x in band_slugs)
-                       + "</div><p class='more'><a href='/guias/'>Ver todos os guias →</a></p></section>")
+                       f"<ol class='band-list'>{items_}</ol><p class='more'><a class='btn' href='/guias/'>Ver todos os guias</a></p></section>")
 
     if news:
         top = news[0]
         side = news[1:5]
         grid3 = news[5:8]
-        more_rows = news[8:20]
+        more_rows = news[8:22]
         edit = [n for n in news if n.get("category") == "editais-selecoes"][:5]
         lead = (f"<section class='lead-grid'>{feature_card(top)}<div class='side-stories'>"
-                + "".join(story_row(n) for n in side) + "</div></section>")
-        grid_html = ("<section class='home-sec'><h2 class='sec-title'>Em destaque</h2><div class='card-grid'>"
+                + "".join(side_story(n) for n in side) + "</div></section>")
+        grid_html = ("<section class='home-sec'><h2 class='sec-title'>Em destaque</h2><div class='cards-3'>"
                      + "".join(story_card(n) for n in grid3) + "</div></section>") if grid3 else ""
-        more_html = ("<section class='home-sec'><h2 class='sec-title'>Mais notícias</h2><div class='rows'>"
-                     + "".join(story_row(n) for n in more_rows) + "</div><p class='more'><a href='/noticias/'>Ver todas as notícias →</a></p></section>") if more_rows else ""
-        side_guides = "".join(f"<li><a href='/{x}/'>{html.escape(live_by_slug[x]['title'])}</a></li>"
-                              for x in [y for y in dict.fromkeys(site.get('home_start', []) + site.get('news_guides_default', [])) if y in live_by_slug][:4])
+        more_html = ("<section class='home-sec'><h2 class='sec-title'>Mais notícias</h2><div class='list-cols'>"
+                     + "".join(list_row(n) for n in more_rows) + "</div><p class='more'><a href='/noticias/'>Ver todas as notícias →</a></p></section>") if more_rows else ""
+        counts = {c["slug"]: sum(1 for n in news if n.get("category") == c["slug"]) for c in cats}
         side_html = "<aside class='portal-side'>"
-        if side_guides:
-            side_html += f"<div class='side-box side-guides'><h3>Guias da prova de proficiência</h3><ul>{side_guides}</ul><a class='btn' href='/guias/'>Ver guias</a></div>"
-        side_html += ("<div class='side-box'><h3>Categorias</h3><ul class='cat-list'>"
-                      + "".join(f"<li><a href='/noticias/{c['slug']}/'>{c['emoji']} {html.escape(c['name'])}</a></li>" for c in cats)
+        side_html += ("<div class='side-box'><h3>Editorias</h3><ul class='cat-list'>"
+                      + "".join(f"<li><a href='/noticias/{c['slug']}/'>{html.escape(c['name'])}<span>{counts[c['slug']]}</span></a></li>" for c in cats_live)
                       + "</ul></div>")
         if edit:
             side_html += "<div class='side-box'><h3>Editais e seleções</h3><div class='rows'>" + "".join(story_row(n) for n in edit) + "</div></div>"
         side_html += "</aside>"
-        portal = f"<div class='portal'><div class='portal-main'>{lead}{grid_html}{guides_band}{more_html}</div>{side_html}</div>"
-        home = portal
+        home = f"<div class='portal'><div class='portal-main'>{lead}{guides_band}{grid_html}{more_html}</div>{side_html}</div>"
     else:
         home = home_guides
     page("/", f"{site['name']} — {site['home_title_suffix']}", site["tagline"], home, home_ld)
