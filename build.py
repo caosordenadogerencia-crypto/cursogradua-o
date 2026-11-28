@@ -709,7 +709,7 @@ def build(preview: bool):
 <nav class="crumbs"><a href="/">Início</a> <span>›</span> <a href="/noticias/">Notícias</a> <span>›</span> <a href="/noticias/{c['slug']}/">{html.escape(c['name'])}</a></nav>
 <header class="post-head">{cat_chip(c)}<h1>{html.escape(n['title'])}</h1>
 <p class="meta">{pub_d.strftime('%d/%m/%Y')} às {pub_d.strftime('%H:%M')} · Fonte: <strong>{html.escape(n['source'])}</strong></p>
-<p class="byline"><img src="/manuela.svg" alt="" width="36" height="36"> <span>Por <a href="/manuela-brezolin/">Manuela Brezolin</a> · Redação {html.escape(site['name'])}</span></p></header>
+<p class="byline"><img src="/douglas-vince.jpg" alt="" width="36" height="36"> <span>Por <a href="/douglas-vince/">Douglas Vince</a> · Redação {html.escape(site['name'])}</span></p></header>
 {cover(n, caption=True)}
 <div class="prose">
 {summary}
@@ -780,10 +780,10 @@ def build(preview: bool):
 </ul>
 <h2>Fale com a gente</h2>
 <p>Encontrou algo desatualizado ou tem uma dúvida? Escreva para {html.escape(site['contact_email'])}.</p>""", plain=True)
-    page("/manuela-brezolin/", f"Manuela Brezolin, redatora — {site['name']}", "Manuela Brezolin é redatora, dona de agência de marketing digital e responsável editorial do Radar Pós.", f"""<div class="author-card"><img src="/manuela.svg" alt="Manuela Brezolin" width="120" height="120"><div><h1>Manuela Brezolin</h1><p class="muted">Redatora e responsável editorial · {html.escape(site['name'])}</p></div></div>
-<p>Manuela Brezolin é redatora com 15 anos de experiência, dona de uma agência de marketing digital e com bagagem em eventos editoriais. No {html.escape(site['name'])}, ela responde pela linha editorial do portal.</p>
+    page("/douglas-vince/", f"Douglas Vince, redator — {site['name']}", "Douglas Vince é redator, dono de agência de marketing digital e responsável editorial do Radar Pós.", f"""<div class="author-card"><img src="/douglas-vince.jpg" alt="Douglas Vince" width="120" height="120"><div><h1>Douglas Vince</h1><p class="muted">Redator e responsável editorial · {html.escape(site['name'])}</p></div></div>
+<p>Douglas Vince é redator com 15 anos de experiência, dono de uma agência de marketing digital e com bagagem em eventos editoriais. No {html.escape(site['name'])}, ele responde pela linha editorial do portal.</p>
 <h2>Como o conteúdo é produzido</h2>
-<ul><li>As notícias são resumos com link para a fonte original, produzidos com apoio de ferramentas de inteligência artificial e publicados sob a responsabilidade editorial de Manuela.</li>
+<ul><li>As notícias são resumos com link para a fonte original, produzidos com apoio de ferramentas de inteligência artificial e publicados sob a responsabilidade editorial de Douglas.</li>
 <li>O portal não copia o texto das matérias e não inventa números, prazos ou regras.</li>
 <li>Não há promessa de aprovação, de aceitação de certificado ou de resultado em provas.</li></ul>
 <p>Cada programa de pós-graduação define as suas regras: confirme sempre no edital e com a coordenação do curso. Veja também a <a href="/politica-editorial/">política editorial</a> e a página de <a href="/divulgacao/">parcerias e transparência</a>. Encontrou um erro? Escreva para <a href="mailto:{html.escape(site.get('contact_email',''))}">{html.escape(site.get('contact_email',''))}</a>.</p>""", plain=True)
@@ -823,7 +823,7 @@ def build(preview: bool):
     shutil.copy(OUT / "404" / "index.html", OUT / "404.html")
 
     # --- sitemap, robots, rss, llms.txt ---
-    urls = [domain + "/", domain + "/guias/", domain + "/sobre/", domain + "/manuela-brezolin/", domain + "/divulgacao/", domain + "/privacidade/"]
+    urls = [domain + "/", domain + "/guias/", domain + "/sobre/", domain + "/douglas-vince/", domain + "/divulgacao/", domain + "/privacidade/"]
     sm = ["<?xml version='1.0' encoding='UTF-8'?>",
           "<urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>"]
     for u in urls:
