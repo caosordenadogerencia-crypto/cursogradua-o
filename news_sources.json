@@ -51,7 +51,7 @@
         "https://jornal.usp.br/editorias/universidade/feed/"
       ],
       "filter": true,
-      "accept_weak": true
+      "accept_weak": false
     },
     {
       "name": "Agência FAPESP",
@@ -79,43 +79,43 @@
       "name": "UFRJ",
       "page": "https://ufrj.br/",
       "filter": true,
-      "accept_weak": true
+      "accept_weak": false
     },
     {
       "name": "UFSC",
       "page": "https://noticias.ufsc.br/",
       "filter": true,
-      "accept_weak": true
+      "accept_weak": false
     },
     {
       "name": "UFRGS",
       "page": "https://www.ufrgs.br/jornal/",
       "filter": true,
-      "accept_weak": true
+      "accept_weak": false
     },
     {
       "name": "UFPR",
       "page": "https://www.ufpr.br/portalufpr/",
       "filter": true,
-      "accept_weak": true
+      "accept_weak": false
     },
     {
       "name": "UFMG",
       "page": "https://ufmg.br/comunicacao/noticias",
       "filter": true,
-      "accept_weak": true
+      "accept_weak": false
     },
     {
       "name": "Unicamp",
       "page": "https://www.unicamp.br/unicamp/noticias/",
       "filter": true,
-      "accept_weak": true
+      "accept_weak": false
     },
     {
       "name": "UNESP",
       "page": "https://www.unesp.br/",
       "filter": true,
-      "accept_weak": true
+      "accept_weak": false
     },
     {
       "name": "Ciência Hoje",
@@ -123,25 +123,138 @@
       "filter": true,
       "accept_weak": true,
       "title_only": true
+    },
+    {
+      "name": "UnB",
+      "page": "https://noticias.unb.br/",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFF",
+      "page": "https://www.uff.br/",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFBA",
+      "page": "https://www.ufba.br/",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFC",
+      "page": "https://www.ufc.br/noticias",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFPE",
+      "page": "https://www.ufpe.br/",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFG",
+      "page": "https://www.ufg.br/",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFSCar",
+      "page": "https://www.ufscar.br/",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFES",
+      "page": "https://www.ufes.br/",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFRN",
+      "page": "https://ufrn.br/",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFPA",
+      "page": "https://portal.ufpa.br/",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFSM",
+      "page": "https://www.ufsm.br/",
+      "filter": true,
+      "accept_weak": false
+    },
+    {
+      "name": "UFPel",
+      "page": "https://institucional.ufpel.edu.br/",
+      "filter": true,
+      "accept_weak": false
     }
   ],
   "weak_keywords": [
-    "universidade",
-    "universidades",
     "ensino superior",
     "educacao superior",
     "pesquisa cientifica",
     "pesquisa academica",
-    "ciencia",
-    "cientifico",
-    "cientifica",
+    "universidades brasileiras",
     "estudo mostra",
     "estudo revela",
-    "instituto federal",
-    "reitor",
-    "reitoria",
-    "docentes",
-    "academico",
-    "academica"
+    "cotas",
+    "egressos",
+    "iniciacao cientifica",
+    "ciencia e tecnologia"
+  ],
+  "negative_keywords": [
+    "plano de saude",
+    "planos de saude",
+    "cinema",
+    "filme",
+    "filmes",
+    "animacao",
+    "festival",
+    "show",
+    "shows",
+    "futebol",
+    "esporte",
+    "esportes",
+    "novela",
+    "musica",
+    "carnaval",
+    "poema",
+    "poemas",
+    "poesia",
+    "literatura",
+    "livro",
+    "livros",
+    "teatro",
+    "exposicao",
+    "gastronomia",
+    "receita",
+    "turismo",
+    "horoscopo",
+    "oswald de andrade",
+    "centenario",
+    "obituario",
+    "falecimento",
+    "nota de pesar",
+    "reajuste",
+    "vale-alimentacao",
+    "estacionamento",
+    "restaurante universitario"
+  ],
+  "drop_keywords": [
+    "nota de pesar",
+    "falece",
+    "falecimento",
+    "obituario",
+    "luto oficial",
+    "plano de saude",
+    "planos de saude"
   ]
 }

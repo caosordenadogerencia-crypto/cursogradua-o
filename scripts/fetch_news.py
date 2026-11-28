@@ -27,6 +27,7 @@ import urllib.parse
 import urllib.request
 import urllib.robotparser
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -37,13 +38,15 @@ IMG_CACHE = ROOT / "content" / "news_images_cache.json"
 SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 UA = f"PortalPosBot/1.0 (+{SITE.get('domain', '')}; leitor de feeds RSS)"
 
-CATEGORY_RULES = [  # (categoria, termos); a primeira que casar vence
-    ("editais-selecoes", ["edital", "editais", "chamada publica", "chamada aberta", "inscricoes abertas", "processo seletivo", "selecao de mestrado", "selecao de doutorado", "vagas"]),
+CATEGORY_RULES = [  # (categoria, termos); a primeira que casar vence. Termos casam como palavra inteira.
+    ("editais-selecoes", ["edital", "editais", "chamada publica", "chamada aberta", "chamadas abertas", "inscricoes abertas", "abre inscricoes",
+                          "abrem inscricoes", "inscricoes para", "processo seletivo", "selecao de mestrado", "selecao de doutorado", "vagas"]),
     ("bolsas-fomento", ["bolsa", "bolsas", "auxilio", "fomento", "financiamento", "cnpq", "fapesp", "faperj", "fapemig"]),
-    ("politica-avaliacao", ["avaliacao quadrienal", "avaliacao", "portaria", "ministerio", "mec", "capes", "orcamento", "politica", "regulamenta", "resolucao"]),
-    ("doutorado", ["doutorado", "doutorando", "doutorandos", "pos-doutorado", "tese"]),
-    ("mestrado", ["mestrado", "mestrando", "mestrandos", "dissertacao"]),
-    ("carreira", ["carreira", "mercado de trabalho", "empregabilidade", "concurso", "docente", "professor universitario"]),
+    ("politica-avaliacao", ["avaliacao quadrienal", "capes", "mec", "ministerio da educacao", "portaria", "orcamento", "politica nacional",
+                            "regulamenta", "resolucao", "plano nacional de pos-graduacao"]),
+    ("doutorado", ["doutorado", "doutorando", "doutorandos", "doutoranda", "pos-doutorado", "tese"]),
+    ("mestrado", ["mestrado", "mestrando", "mestrandos", "mestranda", "dissertacao"]),
+    ("carreira", ["carreira", "mercado de trabalho", "empregabilidade", "concurso publico", "docente", "docentes"]),
 ]
 DEFAULT_CATEGORY = "pesquisa-ciencia"
 
@@ -90,7 +93,7 @@ def discover_feeds(page_url: str):
         except Exception as e:  # noqa: BLE001
             print(f"  ! não consegui abrir {page_url}: {e}")
     base = page_url.rstrip("/")
-    found += [base + "/RSS", base + "/search_rss", base + "/feed"]
+    found += [base + "/feed", base + "/RSS"]
     seen, out = set(), []
     for u in found:
         if u not in seen:
@@ -164,19 +167,29 @@ def parse_feed(data: bytes):
     return items
 
 
-def classify(text: str, hint: str = "") -> str:
-    t = norm(text)
-    for cat, terms in CATEGORY_RULES:
-        if any(term in t for term in terms):
-            return cat
+def has_term(t: str, term: str) -> bool:
+    return re.search(r"(?<![a-z0-9])" + re.escape(term) + r"(?![a-z0-9])", t) is not None
+
+
+def classify(title: str, summary: str = "", hint: str = "") -> str:
+    for text in (norm(title), norm(f"{title} {summary}")):  # título tem prioridade
+        for cat, terms in CATEGORY_RULES:
+            if any(has_term(text, term) for term in terms):
+                return cat
     return hint or DEFAULT_CATEGORY
 
 
-def relevant(text: str, keywords, weak=(), accept_weak=False) -> bool:
+def relevant(text: str, keywords, weak=(), accept_weak=False, negative=(), drop=()) -> bool:
+    """Palavras fortes (pós-graduação, mestrado, CAPES...) sempre valem. Palavras fracas (universidade, ciência...)
+    só valem em fontes marcadas com accept_weak e se o texto não tiver termos de assunto alheio (negative)."""
     t = norm(text)
-    if any(k in t for k in keywords):
+    if any(has_term(t, d) for d in drop):
+        return False
+    if any(has_term(t, k) for k in keywords):
         return True
-    return bool(accept_weak and any(k in t for k in weak))
+    if accept_weak and not any(has_term(t, n) for n in negative):
+        return any(has_term(t, k) for k in weak)
+    return False
 
 
 def pexels_photo(category: str, seed: str, queries: dict, cache: dict, key: str):
@@ -215,13 +228,34 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--sources", default=str(SOURCES))
+    ap.add_argument("--reclassify", action="store_true", help="reavalia as notícias já gravadas: remove as fora do tema e reclassifica")
     args = ap.parse_args()
 
     cfg = json.loads(Path(args.sources).read_text(encoding="utf-8"))
     keywords = [norm(k) for k in cfg.get("keywords", [])]
     weak = [norm(k) for k in cfg.get("weak_keywords", [])]
+    negative = [norm(k) for k in cfg.get("negative_keywords", [])]
+    drop = [norm(k) for k in cfg.get("drop_keywords", [])]
     now = dt.datetime.now(dt.timezone.utc)
     max_age = dt.timedelta(days=cfg.get("max_age_days", 30))
+    if args.reclassify:
+        by_name = {x["name"]: x for x in cfg["sources"]}
+        kept_n = removed_n = changed_n = 0
+        for f in NEWS_DIR.glob("*.json"):
+            n = json.loads(f.read_text(encoding="utf-8"))
+            src = by_name.get(n["source"], {})
+            if not relevant(f"{n['title']} {n.get('summary', '')}", keywords, weak, src.get("accept_weak", False), negative, drop):
+                f.unlink()
+                removed_n += 1
+                continue
+            cat = classify(n["title"], n.get("summary", ""), src.get("category_hint", ""))
+            if cat != n["category"]:
+                n["category"] = cat
+                f.write_text(json.dumps(n, ensure_ascii=False, indent=2), encoding="utf-8")
+                changed_n += 1
+            kept_n += 1
+        print(f"Reavaliação: {kept_n} mantidas ({changed_n} reclassificadas), {removed_n} removidas por fugir do tema")
+        return 0
     NEWS_DIR.mkdir(parents=True, exist_ok=True)
 
     existing = {}
@@ -234,25 +268,27 @@ def main():
     seen_titles = {norm(n["title"]) for _, n in existing.values()}
 
     new_items, report = [], []
-    for src in cfg["sources"]:
-        if time.time() - started > 360:  # limite total de 6 minutos
-            report.append("(tempo esgotado: fontes restantes ficam para a próxima execução)")
-            break
-        name = src["name"]
+
+    def load_source(src):
         if src.get("feed"):
             feeds = src["feed"] if isinstance(src["feed"], list) else [src["feed"]]
         else:
             feeds = discover_feeds(src["page"])
-        items, used = [], None
         for fu in feeds:
             try:
                 data, _ = http_get(fu, accept="application/rss+xml, application/atom+xml, application/xml, text/xml")
-                items = parse_feed(data)
-                if items:
-                    used = fu
-                    break
+                found = parse_feed(data)
+                if found:
+                    return found, fu
             except Exception as e:  # noqa: BLE001
-                print(f"  - {name}: {fu} -> {type(e).__name__}: {str(e)[:80]}")
+                print(f"  - {src['name']}: {fu} -> {type(e).__name__}: {str(e)[:70]}")
+        return [], None
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        loaded = list(pool.map(load_source, cfg["sources"]))
+
+    for src, (items, used) in zip(cfg["sources"], loaded):
+        name = src["name"]
         if not items:
             report.append(f"{name}: SEM FEED UTILIZÁVEL")
             continue
@@ -267,11 +303,11 @@ def main():
                 continue
             summary = "" if src.get("title_only") else truncate(clean_text(it["desc"]))
             blob = f"{it['title']} {summary}"
-            if src.get("filter", True) and not relevant(blob, keywords, weak, src.get("accept_weak", False)):
+            if src.get("filter", True) and not relevant(blob, keywords, weak, src.get("accept_weak", False), negative, drop):
                 continue
             if kept >= src.get("max_per_run", 25):
                 break
-            category = classify(blob, src.get("category_hint", ""))
+            category = classify(it["title"], summary, src.get("category_hint", ""))
             new_items.append({
                 "id": nid, "slug": f"{slugify(it['title'])}-{nid[:6]}", "title": it["title"], "url": url,
                 "source": name, "published": published.isoformat(), "fetched": now.isoformat(),
@@ -280,7 +316,6 @@ def main():
             seen_titles.add(norm(it["title"]))
             kept += 1
         report.append(f"{name}: {len(items)} itens no feed ({used}) -> {kept} novos relevantes")
-        time.sleep(0.5)
 
     new_items.sort(key=lambda n: n["published"], reverse=True)
     new_items = new_items[: cfg.get("max_new_per_run", 60)]
