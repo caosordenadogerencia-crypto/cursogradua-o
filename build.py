@@ -679,6 +679,19 @@ def build(preview: bool):
         else:
             summary = (f"<p class='news-summary'>{html.escape(n['source'])} divulgou a informação acima, que interessa a quem faz ou "
                        "pretende fazer pós-graduação.</p>")
+        ex = site.get("news_explainers", {}).get(n.get("category"))
+        explainer_html = ""
+        if ex:
+            parts = []
+            for s_ in ex.get("sections", []):
+                parts.append(f"<h2>{html.escape(s_['h'])}</h2>")
+                parts += [f"<p>{html.escape(p_)}</p>" for p_ in s_.get("p", [])]
+                if s_.get("li"):
+                    parts.append("<ul>" + "".join(f"<li>{html.escape(i_)}</li>" for i_ in s_["li"]) + "</ul>")
+            if ex.get("faq"):
+                parts.append("<h2>Perguntas frequentes</h2>")
+                parts += [f"<h3>{html.escape(f_['q'])}</h3><p>{html.escape(f_['a'])}</p>" for f_ in ex["faq"]]
+            explainer_html = "<section class='explainer'>" + "".join(parts) + "</section>"
         # transição para o assunto vendido: texto por editoria + guia interno + caixa de produto (identificada como publicidade)
         br = site.get("news_bridge", {}).get(n.get("category"))
         bridge_html = ""
@@ -713,6 +726,7 @@ def build(preview: bool):
 {cover(n, caption=True)}
 <div class="prose">
 {summary}
+{explainer_html}
 {bridge_html}
 <p class="source-line">Fonte: <strong>{html.escape(n['source'])}</strong>. Resumo informativo; <a href="{html.escape(n['url'])}" target="_blank" rel="noopener nofollow" data-source="{html.escape(n['source'])}">ver a publicação original</a>.</p>
 {lic}

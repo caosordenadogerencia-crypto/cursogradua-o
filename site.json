@@ -277,5 +277,205 @@
       "text": "Preparação para leitura e interpretação em espanhol.",
       "button": "Ver o curso"
     }
+  },
+  "news_explainers": {
+    "editais-selecoes": {
+      "sections": [
+        {
+          "h": "Como funciona um processo seletivo de pós-graduação",
+          "p": [
+            "Cada programa de mestrado ou doutorado publica o seu próprio edital, e é ele que manda: prazos, número de vagas, documentos, critérios de avaliação e etapas da seleção. Por isso, duas seleções na mesma universidade podem ter regras bem diferentes.",
+            "As etapas mais comuns incluem a inscrição com documentos, a análise de currículo e de um projeto de pesquisa, e, em muitos programas, provas escritas ou entrevistas. Também é frequente haver a exigência de comprovar proficiência em língua estrangeira, em uma data definida pelo edital."
+          ]
+        },
+        {
+          "h": "O que conferir antes de se inscrever",
+          "li": [
+            "Datas de inscrição, de divulgação dos resultados e de matrícula.",
+            "Documentos exigidos e se algum precisa de reconhecimento ou tradução.",
+            "Como e quando a proficiência em língua estrangeira deve ser comprovada.",
+            "Se há vagas para ampla concorrência e para ações afirmativas, e como funciona cada uma.",
+            "Se o programa oferece bolsas e quais são os critérios para recebê-las."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Preciso de orientador antes de me inscrever?",
+          "a": "Depende do programa. Alguns pedem a indicação de um possível orientador no ato da inscrição; outros definem a orientação só depois da aprovação. O edital informa."
+        },
+        {
+          "q": "Onde encontro o edital completo?",
+          "a": "Na página do programa de pós-graduação, no site da universidade. Use sempre o documento oficial, e não resumos de terceiros, para confirmar datas e exigências."
+        }
+      ]
+    },
+    "bolsas-fomento": {
+      "sections": [
+        {
+          "h": "Como costumam funcionar as bolsas de pós-graduação",
+          "p": [
+            "As bolsas de mestrado e doutorado vêm, em geral, de agências de fomento federais e estaduais e das próprias universidades. Os valores, a duração e as regras mudam conforme a agência e o ano, por isso vale conferir sempre o comunicado oficial mais recente.",
+            "Em muitos casos, a bolsa é distribuída pelo programa de pós-graduação entre os estudantes aprovados, e não pelo candidato diretamente. Isso significa que ter sido aprovado na seleção não garante uma bolsa: ela depende da disponibilidade de cotas do programa."
+          ]
+        },
+        {
+          "h": "O que conferir",
+          "li": [
+            "Se a bolsa exige dedicação exclusiva e quais atividades são permitidas.",
+            "Se há acúmulo com vínculo de trabalho e em que condições.",
+            "Prazo de duração da bolsa e regras de renovação.",
+            "Como e quando é feito o pagamento, e o que acontece em caso de desligamento."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quem decide quem recebe a bolsa?",
+          "a": "Normalmente, a comissão de bolsas do programa de pós-graduação, seguindo critérios do edital e da agência de fomento."
+        },
+        {
+          "q": "A bolsa é para todos os aprovados?",
+          "a": "Não necessariamente. O número de bolsas costuma ser menor do que o de vagas, e a distribuição segue os critérios do programa."
+        }
+      ]
+    },
+    "mestrado": {
+      "sections": [
+        {
+          "h": "O que é o mestrado e como ele funciona",
+          "p": [
+            "O mestrado acadêmico é uma pós-graduação stricto sensu voltada à pesquisa. Em geral, inclui disciplinas, desenvolvimento de um projeto sob orientação de um professor, exame de qualificação e a defesa de uma dissertação. O mestrado profissional segue a mesma lógica de rigor, mas costuma ter foco na aplicação prática no mercado.",
+            "A duração e as regras variam entre programas, e cada um define os próprios requisitos de proficiência em língua estrangeira, de créditos e de prazos."
+          ]
+        },
+        {
+          "h": "O que conferir no seu programa",
+          "li": [
+            "Exigência de proficiência em língua estrangeira e prazo para comprová-la.",
+            "Número mínimo de créditos e disciplinas obrigatórias.",
+            "Prazo máximo para a defesa e regras de prorrogação.",
+            "Linhas de pesquisa e professores que podem orientar."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Mestrado e especialização são a mesma coisa?",
+          "a": "Não. A especialização é uma pós-graduação lato sensu, mais curta e voltada ao aprofundamento profissional. O mestrado é stricto sensu e tem foco em pesquisa."
+        },
+        {
+          "q": "Posso fazer doutorado sem mestrado?",
+          "a": "Em alguns programas, sim, mas é uma regra de cada programa. Confira no regulamento ou no edital."
+        }
+      ]
+    },
+    "doutorado": {
+      "sections": [
+        {
+          "h": "Como funciona o doutorado",
+          "p": [
+            "O doutorado é o nível mais alto da pós-graduação stricto sensu. Em geral, o estudante desenvolve uma pesquisa original sob orientação de um professor, cumpre disciplinas e atividades, passa por exame de qualificação e defende uma tese.",
+            "As exigências variam: alguns programas pedem comprovação de proficiência em mais de uma língua, publicações ao longo do curso ou estágio de docência. Tudo isso fica no regulamento do programa."
+          ]
+        },
+        {
+          "h": "O que conferir",
+          "li": [
+            "Quantas línguas estrangeiras são exigidas e em que prazo.",
+            "Se é preciso ter mestrado ou se há ingresso direto.",
+            "Exigências de publicação, qualificação e prazo máximo para a defesa.",
+            "Disponibilidade de bolsa e regras de dedicação."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quanto tempo dura um doutorado?",
+          "a": "Varia conforme o programa e a área. O regulamento do curso informa o prazo e as regras de prorrogação."
+        },
+        {
+          "q": "Preciso falar inglês para o doutorado?",
+          "a": "Muitos programas exigem comprovação de proficiência, geralmente em leitura. O formato e a língua exigida dependem do programa."
+        }
+      ]
+    },
+    "politica-avaliacao": {
+      "sections": [
+        {
+          "h": "Por que a política de pós-graduação importa para quem estuda",
+          "p": [
+            "As regras da pós-graduação brasileira são acompanhadas por órgãos como a Capes, que coordena a avaliação dos programas. Essa avaliação influencia a oferta de bolsas, a nota dos cursos e, em alguns casos, as regras de funcionamento.",
+            "Mudanças de política podem afetar prazos, critérios de avaliação e formas de financiamento. Por isso, vale acompanhar os comunicados oficiais e as orientações do seu programa."
+          ]
+        },
+        {
+          "h": "O que observar",
+          "li": [
+            "Se a mudança afeta o programa em que você estuda ou pretende ingressar.",
+            "Se há prazo de adaptação ou regra de transição.",
+            "O que o seu programa divulgou oficialmente sobre o assunto."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "O que é a avaliação da Capes?",
+          "a": "É o processo pelo qual os programas de pós-graduação são acompanhados e recebem uma nota, usada como referência de qualidade e para a distribuição de recursos."
+        }
+      ]
+    },
+    "pesquisa-ciencia": {
+      "sections": [
+        {
+          "h": "Por que acompanhar notícias de pesquisa",
+          "p": [
+            "Pesquisas divulgadas por universidades e centros científicos mostram quais temas estão em evidência e ajudam quem faz pós-graduação a se atualizar na própria área e a identificar grupos de pesquisa.",
+            "Ao ler um resultado de pesquisa divulgado na imprensa, vale lembrar que o texto jornalístico resume um trabalho maior. Para detalhes de método e limitações, o caminho é consultar o artigo ou o relatório original."
+          ]
+        },
+        {
+          "h": "Como ler uma notícia sobre ciência",
+          "li": [
+            "Veja quem realizou o estudo e em que instituição.",
+            "Procure o link para o artigo ou o relatório original.",
+            "Observe a amostra e o método, quando divulgados.",
+            "Desconfie de títulos que afirmam certezas absolutas a partir de um único estudo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Onde encontro o artigo original?",
+          "a": "Normalmente a própria instituição ou a fonte da notícia indica o link. Se não, busque o título ou os autores em bases de artigos científicos."
+        }
+      ]
+    },
+    "carreira": {
+      "sections": [
+        {
+          "h": "A carreira acadêmica na prática",
+          "p": [
+            "A trajetória acadêmica costuma passar por mestrado, doutorado, estágios de pesquisa e concursos ou seleções para docência. Em paralelo, cresce a importância de publicar, participar de grupos de pesquisa e dominar línguas estrangeiras para ler e escrever artigos.",
+            "Cada instituição tem suas regras para contratação e progressão. Os editais de concurso e os regulamentos de carreira são a fonte oficial para prazos e exigências."
+          ]
+        },
+        {
+          "h": "Pontos de atenção",
+          "li": [
+            "Exigências de titulação e tempo de experiência dos editais.",
+            "Domínio de línguas estrangeiras, especialmente leitura de artigos em inglês.",
+            "Participação em grupos de pesquisa e produção científica.",
+            "Prazos de editais de concurso e de seleção."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "É preciso doutorado para ser professor universitário?",
+          "a": "Em muitas instituições públicas, sim, mas a exigência depende do edital e da categoria da vaga. Confira o documento oficial."
+        }
+      ]
+    }
   }
 }

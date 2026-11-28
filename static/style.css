@@ -259,3 +259,5 @@ summary::-webkit-details-marker{display:none}summary::after{content:"+";font-wei
 .author-card img{border-radius:50%;flex:none}
 .author-card h1{margin:0}
 .muted{opacity:.7;margin:.2rem 0 0}
+
+.explainer{margin:1.6rem 0}.explainer h3{font-size:1.05rem;margin:1.1rem 0 .3rem}
