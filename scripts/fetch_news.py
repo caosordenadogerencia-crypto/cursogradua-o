@@ -325,13 +325,32 @@ def main():
     new_items = new_items[: cfg.get("max_new_per_run", 60)]
 
     key = os.environ.get("PEXELS_API_KEY", "").strip()
-    if key and new_items:
+    backfilled = 0
+    if key:
         queries = SITE.get("news_image_queries", {})
         cache = json.loads(IMG_CACHE.read_text(encoding="utf-8")) if IMG_CACHE.exists() else {}
         for n in new_items:
             n["image"] = pexels_photo(n["category"], n["id"], queries, cache, key)
+        # notícias já gravadas que ainda não têm foto (por exemplo, coletadas antes de a chave existir)
+        for f in sorted(NEWS_DIR.glob("*.json"), reverse=True):
+            if backfilled >= 80:
+                break
+            try:
+                n = json.loads(f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            if n.get("image"):
+                continue
+            photo = pexels_photo(n.get("category", ""), n["id"], queries, cache, key)
+            if photo and not args.dry_run:
+                n["image"] = photo
+                f.write_text(json.dumps(n, ensure_ascii=False, indent=2), encoding="utf-8")
+                backfilled += 1
         if not args.dry_run:
             IMG_CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+        print(f"Fotos do Pexels: {backfilled} notícias antigas receberam foto")
+    else:
+        print("Sem PEXELS_API_KEY: as notícias usam as capas geradas pelo site.")
 
     print("\n".join(report))
     print(f"Total de notícias novas: {len(new_items)}")
