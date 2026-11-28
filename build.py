@@ -688,7 +688,10 @@ def build(preview: bool):
 </article>
 {guides_box}
 <div class="post">{more_n}</div>"""
-        page(f"/noticias/{n['slug']}/", n["title"], (n.get("summary") or n["title"])[:155], content, ld + crumbs,
+        desc_src = (n["body"][0] if n.get("body") else n.get("summary")) or n["title"]
+        if len(desc_src) > 155:
+            desc_src = desc_src[:152].rsplit(" ", 1)[0].rstrip(" ,;:-(") + "…"
+        page(f"/noticias/{n['slug']}/", n["title"], desc_src, content, ld + crumbs,
              noindex=not news_indexable(n))
 
     def listing(title_html, items, empty="Ainda não há notícias nesta seção."):
