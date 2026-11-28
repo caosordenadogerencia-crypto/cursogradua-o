@@ -284,6 +284,24 @@ def build_cta(a: dict, site: dict, where: str, warnings: list) -> str:
               "Este é um link de parceria: podemos receber uma comissão se você contratar, sem custo extra para você.</p></aside>")
 
 
+def ad_banner(site: dict, slot: str, kind: str) -> str:
+    """Espaço de anunciante (banner largo ou quadrado). Hoje preenchido com os links de afiliado."""
+    sl = (site.get("ad_slots") or {}).get(slot)
+    if not sl:
+        return ""
+    prod = site["products"].get(sl.get("produto", ""), {})
+    dest = sl.get("destino", "produto")
+    url = ((prod.get("sales_url") if dest == "vendas" else prod.get("url")) or prod.get("url", "")).strip()
+    if not url:
+        return ""
+    e = html.escape
+    return (f'<aside class="ad ad-{kind}" aria-label="Publicidade"><span class="ad-label">Publicidade</span>'
+            f'<span class="ad-eyebrow">{e(sl.get("eyebrow", ""))}</span><strong class="ad-title">{e(sl.get("title", ""))}</strong>'
+            f'<span class="ad-text">{e(sl.get("text", ""))}</span>'
+            f'<a class="ad-btn" href="{e(url)}" rel="sponsored nofollow noopener" target="_blank" '
+            f'data-product="{e(sl.get("produto", ""))}" data-dest="{e(dest)}">{e(sl.get("button", "Saiba mais"))}</a></aside>')
+
+
 def email_form(site: dict) -> str:
     action = (site.get("email_form_action") or "").strip()
     # Sem provedor de e-mail configurado, não exibe o formulário (evita captar e-mails sem destino)
@@ -618,13 +636,13 @@ def build(preview: bool):
         more_rows = news[8:22]
         edit = [n for n in news if n.get("category") == "editais-selecoes"][:5]
         lead = (f"<section class='lead-grid'>{feature_card(top)}<div class='side-stories'>"
-                + "".join(side_story(n) for n in side) + "</div></section>")
+                + "".join(side_story(n) for n in side) + "</div></section>" + ad_banner(site, "wide", "wide"))
         grid_html = ("<section class='home-sec'><h2 class='sec-title'>Em destaque</h2><div class='cards-3'>"
                      + "".join(story_card(n) for n in grid3) + "</div></section>") if grid3 else ""
         more_html = ("<section class='home-sec'><h2 class='sec-title'>Mais notícias</h2><div class='list-cols'>"
                      + "".join(list_row(n) for n in more_rows) + "</div><p class='more'><a href='/noticias/'>Ver todas as notícias →</a></p></section>") if more_rows else ""
         counts = {c["slug"]: sum(1 for n in news if n.get("category") == c["slug"]) for c in cats}
-        side_html = "<aside class='portal-side'>"
+        side_html = "<aside class='portal-side'><div class='ad-squares'>" + ad_banner(site, "sq1", "sq") + ad_banner(site, "sq2", "sq") + "</div>"
         side_html += ("<div class='side-box'><h3>Editorias</h3><ul class='cat-list'>"
                       + "".join(f"<li><a href='/noticias/{c['slug']}/'>{html.escape(c['name'])}<span>{counts[c['slug']]}</span></a></li>" for c in cats_live)
                       + "</ul></div>")
@@ -696,6 +714,7 @@ def build(preview: bool):
 {lic}
 </div>
 </article>
+{ad_banner(site, "wide", "wide")}
 {guides_box}
 <div class="post">{more_n}</div>"""
         desc_src = (n["body"][0] if n.get("body") else n.get("summary")) or n["title"]

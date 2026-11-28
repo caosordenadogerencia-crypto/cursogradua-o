@@ -251,5 +251,31 @@
       "guide_text": "Veja o guia da prova de proficiência"
     }
   },
-  "affiliate_note": "Este site contém publicidade e links de afiliado da Hotmart. Se você contratar um produto por um desses links, podemos receber uma comissão, sem custo extra para você."
+  "affiliate_note": "Este site contém publicidade e links de afiliado da Hotmart. Se você contratar um produto por um desses links, podemos receber uma comissão, sem custo extra para você.",
+  "ad_slots": {
+    "wide": {
+      "produto": "curso_ingles",
+      "destino": "vendas",
+      "eyebrow": "Prova de proficiência em inglês",
+      "title": "Vai fazer a prova de inglês do mestrado ou doutorado?",
+      "text": "Curso de Proficiência em Inglês, da Marta Garcia: preparação para a prova de leitura em 10 aulas. Veja conteúdo, preço e garantia na página oficial.",
+      "button": "Conhecer o curso"
+    },
+    "sq1": {
+      "produto": "curso_ingles",
+      "destino": "produto",
+      "eyebrow": "Inglês",
+      "title": "Proficiência em Inglês",
+      "text": "Preparação para a prova de leitura, em 10 aulas.",
+      "button": "Ver o curso"
+    },
+    "sq2": {
+      "produto": "curso_espanhol",
+      "destino": "produto",
+      "eyebrow": "Espanhol",
+      "title": "Proficiência em Espanhol",
+      "text": "Preparação para leitura e interpretação em espanhol.",
+      "button": "Ver o curso"
+    }
+  }
 }
