@@ -298,16 +298,6 @@
             "Se o programa oferece bolsas e quais são os critérios para recebê-las."
           ]
         }
-      ],
-      "faq": [
-        {
-          "q": "Preciso de orientador antes de me inscrever?",
-          "a": "Depende do programa. Alguns pedem a indicação de um possível orientador no ato da inscrição; outros definem a orientação só depois da aprovação. O edital informa."
-        },
-        {
-          "q": "Onde encontro o edital completo?",
-          "a": "Na página do programa de pós-graduação, no site da universidade. Use sempre o documento oficial, e não resumos de terceiros, para confirmar datas e exigências."
-        }
       ]
     },
     "bolsas-fomento": {
@@ -327,16 +317,6 @@
             "Prazo de duração da bolsa e regras de renovação.",
             "Como e quando é feito o pagamento, e o que acontece em caso de desligamento."
           ]
-        }
-      ],
-      "faq": [
-        {
-          "q": "Quem decide quem recebe a bolsa?",
-          "a": "Normalmente, a comissão de bolsas do programa de pós-graduação, seguindo critérios do edital e da agência de fomento."
-        },
-        {
-          "q": "A bolsa é para todos os aprovados?",
-          "a": "Não necessariamente. O número de bolsas costuma ser menor do que o de vagas, e a distribuição segue os critérios do programa."
         }
       ]
     },
@@ -358,16 +338,6 @@
             "Linhas de pesquisa e professores que podem orientar."
           ]
         }
-      ],
-      "faq": [
-        {
-          "q": "Mestrado e especialização são a mesma coisa?",
-          "a": "Não. A especialização é uma pós-graduação lato sensu, mais curta e voltada ao aprofundamento profissional. O mestrado é stricto sensu e tem foco em pesquisa."
-        },
-        {
-          "q": "Posso fazer doutorado sem mestrado?",
-          "a": "Em alguns programas, sim, mas é uma regra de cada programa. Confira no regulamento ou no edital."
-        }
       ]
     },
     "doutorado": {
@@ -388,16 +358,6 @@
             "Disponibilidade de bolsa e regras de dedicação."
           ]
         }
-      ],
-      "faq": [
-        {
-          "q": "Quanto tempo dura um doutorado?",
-          "a": "Varia conforme o programa e a área. O regulamento do curso informa o prazo e as regras de prorrogação."
-        },
-        {
-          "q": "Preciso falar inglês para o doutorado?",
-          "a": "Muitos programas exigem comprovação de proficiência, geralmente em leitura. O formato e a língua exigida dependem do programa."
-        }
       ]
     },
     "politica-avaliacao": {
@@ -417,12 +377,6 @@
             "O que o seu programa divulgou oficialmente sobre o assunto."
           ]
         }
-      ],
-      "faq": [
-        {
-          "q": "O que é a avaliação da Capes?",
-          "a": "É o processo pelo qual os programas de pós-graduação são acompanhados e recebem uma nota, usada como referência de qualidade e para a distribuição de recursos."
-        }
       ]
     },
     "pesquisa-ciencia": {
@@ -431,23 +385,17 @@
           "h": "Por que acompanhar notícias de pesquisa",
           "p": [
             "Pesquisas divulgadas por universidades e centros científicos mostram quais temas estão em evidência e ajudam quem faz pós-graduação a se atualizar na própria área e a identificar grupos de pesquisa.",
-            "Ao ler um resultado de pesquisa divulgado na imprensa, vale lembrar que o texto jornalístico resume um trabalho maior. Para detalhes de método e limitações, o caminho é consultar o artigo ou o relatório original."
+            "Ao ler um resultado de pesquisa divulgado na imprensa, vale lembrar que o texto jornalístico resume um trabalho maior: o que aparece aqui é o recorte principal, e as conclusões de um único estudo costumam ser parte de um debate mais amplo na área."
           ]
         },
         {
           "h": "Como ler uma notícia sobre ciência",
           "li": [
             "Veja quem realizou o estudo e em que instituição.",
-            "Procure o link para o artigo ou o relatório original.",
             "Observe a amostra e o método, quando divulgados.",
-            "Desconfie de títulos que afirmam certezas absolutas a partir de um único estudo."
+            "Desconfie de títulos que afirmam certezas absolutas a partir de um único estudo.",
+            "Pense no que o resultado significa para a sua área de pesquisa."
           ]
-        }
-      ],
-      "faq": [
-        {
-          "q": "Onde encontro o artigo original?",
-          "a": "Normalmente a própria instituição ou a fonte da notícia indica o link. Se não, busque o título ou os autores em bases de artigos científicos."
         }
       ]
     },
@@ -468,12 +416,6 @@
             "Participação em grupos de pesquisa e produção científica.",
             "Prazos de editais de concurso e de seleção."
           ]
-        }
-      ],
-      "faq": [
-        {
-          "q": "É preciso doutorado para ser professor universitário?",
-          "a": "Em muitas instituições públicas, sim, mas a exigência depende do edital e da categoria da vaga. Confira o documento oficial."
         }
       ]
     }
