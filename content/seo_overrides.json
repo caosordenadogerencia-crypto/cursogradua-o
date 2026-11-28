@@ -1,1 +1,98 @@
-{}
+{
+ "usp-recebe-inscricoes-para-mestrado-em-nutricao-em-saude-publica-fe20f7": {
+  "title": "Mestrado em Nutrição em Saúde Pública na USP: inscrições",
+  "description": "A USP está com inscrições abertas para o mestrado em Nutrição em Saúde Pública, segundo a Agência FAPESP. Confira os detalhes da seleção.",
+  "status": "aprovado",
+  "motivo": "O título original tem o termo de busca no fim e a página não tem descrição forte. A nova versão começa pelo assunto (mestrado, programa, USP) e cita a fonte.",
+  "at": "2026-11-28",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 136. Cita a fonte, não promete nada e não inventa dado."
+ },
+ "pos-em-engenharia-de-alimentos-da-ufsc-abre-inscricoes-para-mestrado-e-9919ae": {
+  "title": "Mestrado e doutorado em Engenharia de Alimentos na UFSC",
+  "description": "O PPGEAL da UFSC está com inscrições abertas para os processos seletivos de mestrado e doutorado. Veja o que informa a UFSC sobre o ingresso.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 60 caracteres e seria cortado na busca. A nova versão põe curso e instituição, as palavras que o candidato pesquisa, no começo.",
+  "at": "2026-11-28",
+  "decisao": "Título com 55 caracteres e descrição com cerca de 141. Informativo e dentro do resumo."
+ },
+ "programa-de-pos-graduacao-em-recursos-geneticos-vegetais-abre-inscrico-a44381": {
+  "title": "Recursos Genéticos Vegetais na UFSC: mestrado e doutorado",
+  "description": "O PPGRGV, do CCA/UFSC, está com inscrições abertas para novos alunos de mestrado e doutorado em Recursos Genéticos Vegetais. Veja os detalhes.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e a sigla do programa não ajuda na busca. A nova versão cabe em 60 caracteres e começa pelo nome do programa.",
+  "at": "2026-11-28",
+  "decisao": "Título com 58 caracteres e descrição com cerca de 142. Começa pelo nome do programa e não tem exagero."
+ },
+ "pos-graduacao-em-zoologia-abre-selecao-para-mestrado-e-doutorado-com-i-e90ddf": {
+  "title": "Zoologia na UFPR: mestrado e doutorado com ingresso em 2027",
+  "description": "O PPGZoo da UFPR abriu seleção para mestrado e doutorado em Zoologia, com ingresso previsto para 2027, segundo a instituição. Veja os detalhes.",
+  "status": "aprovado",
+  "motivo": "O título original passa do limite. A nova versão mantém a informação mais útil para o candidato, que é o ingresso em 2027, e deixa claro que a fonte é a instituição.",
+  "at": "2026-11-28",
+  "decisao": "Título com exatamente 60 caracteres, no limite. Descrição com cerca de 141, atribuída à instituição."
+ },
+ "pibid-uff-conquista-conceito-maximo-na-avaliacao-nacional-da-capes-842f6a": {
+  "title": "PIBID da UFF recebe conceito máximo em avaliação da CAPES",
+  "description": "A UFF obteve conceito máximo (A), com nota 175,92, na avaliação do Projeto Institucional do PIBID, conduzida nacionalmente pela CAPES.",
+  "status": "aprovado",
+  "motivo": "O título original é claro, mas o verbo \"conquista\" é mais promocional que informativo. A nova versão tem as palavras-chave PIBID, UFF e CAPES no começo e traz a nota na descrição.",
+  "at": "2026-11-28",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 135. Troca o verbo promocional por um neutro e traz a nota do resumo."
+ },
+ "tres-minutos-para-explicar-uma-tese-concurso-da-ufrj-chega-a-final-2547ac": {
+  "title": "3MT UFRJ: concurso de teses em três minutos chega à final",
+  "description": "A segunda edição do 3MT, concurso da UFRJ em que pós-graduandos explicam teses em três minutos, recebeu 330 inscrições de 90 programas de pós-graduação.",
+  "status": "aprovado",
+  "motivo": "A sigla 3MT passa a abrir o título, o que ajuda a busca específica. Os números 330 e 90 vêm do resumo e dão contexto sem exagero.",
+  "at": "2026-11-28",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 151, abaixo do limite. Os números 330 e 90 constam no resumo."
+ },
+ "cotistas-igualam-engajamento-academico-nas-federais-mostra-estudo-com-b9301d": {
+  "title": "Cotistas têm igual engajamento acadêmico nas federais",
+  "description": "Estudo divulgado pela Agência Bori com cerca de 11 mil egressos mostra que cotistas das federais têm o mesmo engajamento acadêmico que os demais.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 60 caracteres. O tema é bom para Discover: o assunto principal fica no começo e a descrição cita a fonte e a amostra de cerca de 11 mil egressos, que constam no resumo.",
+  "at": "2026-11-28",
+  "decisao": "Título com cerca de 53 caracteres e descrição com cerca de 145. Cita a fonte e a amostra do resumo, sem clickbait."
+ },
+ "pesquisa-mostra-como-racismo-pode-comprometer-permanencia-de-estudante-05ee32": {
+  "title": "Racismo e a permanência de negros no ensino superior",
+  "description": "Pesquisa divulgada pela Agência Bori mostra como o racismo pode comprometer a permanência de estudantes negros no ensino superior. Leia mais.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 90 caracteres. A nova versão é curta, tem o assunto no começo e a descrição completa traz a fonte e o contexto.",
+  "at": "2026-11-28",
+  "decisao": "Título com cerca de 52 caracteres e descrição com cerca de 142. Direto, com fonte citada."
+ },
+ "pesquisadoras-da-ufsc-lideram-primeira-expedicao-cientifica-brasileira-4c60a2": {
+  "title": "UFSC lidera expedição científica ao topo da Antártida",
+  "description": "Pesquisadoras da UFSC lideram a primeira expedição científica brasileira ao topo da Antártida, segundo a instituição. Veja o que se sabe da equipe.",
+  "status": "aprovado",
+  "motivo": "É a notícia com mais potencial de Discover entre as pendentes, por ser um fato inédito e visual. O título novo cabe em 60 caracteres e a descrição não cita a data de partida, que já passou.",
+  "at": "2026-11-28",
+  "decisao": "Título com cerca de 53 caracteres e descrição com cerca de 146. Atribuída à instituição e sem data de partida."
+ },
+ "curso-proficiencia-ingles-mestrado-vale-a-pena": {
+  "title": "Curso de proficiência em inglês: vale a pena? Como escolher",
+  "description": "Veja como avaliar um curso de preparação para a proficiência em leitura: critérios, perguntas, alternativas gratuitas e para quem faz sentido.",
+  "status": "aprovado",
+  "motivo": "O título atual passa de 70 caracteres. A pergunta é legítima porque o guia responde a ela. A descrição não usa a palavra \"garantia\", que o guia traz como critério de avaliação, para evitar leitura de ",
+  "at": "2026-11-28",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 140. A pergunta é respondida pelo guia, não promete resultado e não repete outro título."
+ },
+ "melhores-cursos-ingles-instrumental": {
+  "title": "Melhores cursos de inglês instrumental para a pós: formatos",
+  "description": "Compare formatos de preparação para a proficiência (universidade, online, aulas particulares, autoestudo) e veja o que combina com seu prazo.",
+  "status": "aprovado",
+  "motivo": "O título atual tem cerca de 75 caracteres e seria cortado. A versão nova mantém a palavra-chave principal, \"cursos de inglês instrumental\", no começo.",
+  "at": "2026-11-28",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 141. Mantém a palavra-chave no começo e não promete aprovação."
+ },
+ "prova-de-proficiencia-ingles-mestrado-doutorado": {
+  "title": "Prova de proficiência em inglês na pós: guia completo",
+  "description": "Como funciona a prova de proficiência em inglês na pós, o que costuma ser cobrado, como se preparar e o que conferir no edital do seu programa.",
+  "status": "aprovado",
+  "motivo": "Esta é a página principal do cluster e o título atual tem mais de 70 caracteres. A descrição atual passa de 155 caracteres e foi encurtada sem mudar o sentido.",
+  "at": "2026-11-28",
+  "decisao": "Título com cerca de 53 caracteres e descrição encurtada para cerca de 143. Fica com o termo genérico, sem canibalizar os outros guias."
+ }
+}
