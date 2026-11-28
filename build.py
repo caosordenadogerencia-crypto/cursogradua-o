@@ -295,11 +295,13 @@ def ad_banner(site: dict, slot: str, kind: str) -> str:
     if not url:
         return ""
     e = html.escape
+    img = "espanhol" if "espanhol" in sl.get("produto", "") else "ingles"
     return (f'<aside class="ad ad-{kind}" aria-label="Publicidade"><span class="ad-label">Publicidade</span>'
-            f'<span class="ad-eyebrow">{e(sl.get("eyebrow", ""))}</span><strong class="ad-title">{e(sl.get("title", ""))}</strong>'
+            f'<img class="ad-img" src="/ads/{img}.svg" alt="" width="600" height="400" loading="lazy">'
+            f'<div class="ad-body"><span class="ad-eyebrow">{e(sl.get("eyebrow", ""))}</span><strong class="ad-title">{e(sl.get("title", ""))}</strong>'
             f'<span class="ad-text">{e(sl.get("text", ""))}</span>'
             f'<a class="ad-btn" href="{e(url)}" rel="sponsored nofollow noopener" target="_blank" '
-            f'data-product="{e(sl.get("produto", ""))}" data-dest="{e(dest)}">{e(sl.get("button", "Saiba mais"))}</a></aside>')
+            f'data-product="{e(sl.get("produto", ""))}" data-dest="{e(dest)}">{e(sl.get("button", "Saiba mais"))}</a></div></aside>')
 
 
 def email_form(site: dict) -> str:
