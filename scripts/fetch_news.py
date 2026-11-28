@@ -19,6 +19,7 @@ import html
 import json
 import os
 import re
+import socket
 import sys
 import time
 import unicodedata
@@ -209,6 +210,8 @@ def pexels_photo(category: str, seed: str, queries: dict, cache: dict, key: str)
 
 
 def main():
+    socket.setdefaulttimeout(20)  # robots.txt e feeds nunca devem travar a coleta
+    started = time.time()
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--sources", default=str(SOURCES))
@@ -232,6 +235,9 @@ def main():
 
     new_items, report = [], []
     for src in cfg["sources"]:
+        if time.time() - started > 360:  # limite total de 6 minutos
+            report.append("(tempo esgotado: fontes restantes ficam para a próxima execução)")
+            break
         name = src["name"]
         if src.get("feed"):
             feeds = src["feed"] if isinstance(src["feed"], list) else [src["feed"]]
