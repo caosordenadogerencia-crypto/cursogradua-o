@@ -140,7 +140,7 @@ def load_news(now: dt.datetime) -> list:
                 continue
             if n["dt"] > now + dt.timedelta(days=1):
                 continue
-            if n.get("enrich_v") != 2:  # textos de versões antigas do enriquecimento não vão ao ar
+            if n.get("enrich_v") != 3:  # textos de versões antigas do enriquecimento não vão ao ar
                 n.pop("body", None)
                 n.pop("bridge_lead", None)
             if allowed and n.get("source") not in allowed:

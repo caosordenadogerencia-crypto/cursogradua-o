@@ -8,6 +8,7 @@ Depois, um validador rejeita saídas com números ou links que não existam na e
 Uso: ANTHROPIC_API_KEY=... python scripts/enrich_news.py --max 20
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -17,6 +18,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NEWS_DIR = ROOT / "content" / "news"
 MODEL = os.environ.get("ENRICH_MODEL", "claude-sonnet-5-5")
+ENRICH_V = 3
+PATTERNS = [
+    "Se você pretende ingressar em um mestrado ou doutorado, vale lembrar que muitos programas pedem comprovação de proficiência em língua estrangeira, com regras definidas por cada um.",
+    "Quem pensa em concorrer a uma vaga de pós-graduação deve conferir no edital se o programa exige comprovação de proficiência em língua estrangeira e qual é o prazo.",
+    "Um detalhe que costuma passar despercebido ao planejar a pós-graduação: muitos programas exigem comprovação de proficiência em língua estrangeira, cada um com as suas regras.",
+    "Antes de se candidatar a um programa de pós-graduação, confira se ele pede comprovação de proficiência em língua estrangeira e como ela deve ser feita.",
+    "Na hora de planejar o mestrado ou o doutorado, entra na conta a comprovação de proficiência em língua estrangeira, exigida por muitos programas, com regras próprias.",
+    "Muitos programas de pós-graduação pedem comprovação de proficiência em língua estrangeira. Quem quer entrar em um deles ganha tempo conferindo as regras com antecedência.",
+]
 
 SYSTEM = """Você é redator(a) de um portal brasileiro de notícias sobre pós-graduação (mestrado, doutorado, bolsas, editais e pesquisa).
 Receberá o TÍTULO, a FONTE e um TRECHO de uma notícia publicada por terceiros. Escreva em português do Brasil, com suas próprias palavras:
@@ -26,10 +36,10 @@ Receberá o TÍTULO, a FONTE e um TRECHO de uma notícia publicada por terceiros
    - NUNCA fale sobre o que falta: não use as palavras "trecho", "a fonte não informou", "não há mais detalhes", "o título indica" e similares.
      Se houver pouca informação, escreva UM parágrafo curto que reformule o título, atribuindo à instituição ("segundo a UFSC"), e pare ali.
 2) "bridge_lead": UMA frase neutra (até 35 palavras) que ligue o assunto à exigência de comprovação de proficiência em língua estrangeira,
-   comum em muitos programas de pós-graduação, cujas regras cada programa define. Modelo: "Se você pretende ingressar em um mestrado ou
-   doutorado, vale lembrar que muitos programas pedem comprovação de proficiência em língua estrangeira, com regras definidas por cada um."
-   Pode adaptar levemente ao tema (por exemplo, citar mestrado ou doutorado), mas NÃO faça afirmações sobre a notícia, sobre a área ou sobre o
-   mundo acadêmico em geral. Proibido: "cada vez mais", "internacional", "referências", "tendência". Não prometa aprovação, não afirme que o
+   comum em muitos programas de pós-graduação, cujas regras cada programa define. Você receberá um "PADRÃO DA TRANSIÇÃO": reescreva essa
+   frase com outras palavras e pequenas adaptações ao tema (por exemplo, citar mestrado, doutorado, edital ou seleção), mantendo a mesma
+   ideia e um tom natural. NÃO copie o padrão palavra por palavra e NÃO faça afirmações sobre a notícia, sobre a área ou sobre o mundo
+   acadêmico em geral. Proibido: "cada vez mais", "internacional", "referências", "tendência". Não prometa aprovação, não afirme que o
    certificado de alguém será aceito e não cite produtos ou marcas.
 
 Responda APENAS com JSON válido: {"body": ["..."], "bridge_lead": "..."}"""
@@ -64,6 +74,8 @@ def validate(out: dict, source_text: str) -> str:
         return "texto fala do que falta na fonte"
     if any(b in lead.lower() for b in BANNED_LEAD):
         return "transição com generalização"
+    if lead.strip() in PATTERNS:
+        return "transição idêntica ao padrão"
     return ""
 
 
@@ -81,13 +93,15 @@ def main():
     todo = []
     for f in sorted(NEWS_DIR.glob("*.json"), reverse=True):
         n = json.loads(f.read_text(encoding="utf-8"))
-        if n.get("enrich_v") != 2:
+        if n.get("enrich_v") != ENRICH_V:
             todo.append((f, n))
     done = rejected = 0
     for f, n in todo[: args.max]:
         src = f"{n['title']}\n{n.get('summary', '')}\n{n['published'][:10]}"
+        pattern = PATTERNS[int(hashlib.sha1(n["slug"].encode()).hexdigest(), 16) % len(PATTERNS)]
         prompt = (f"TÍTULO: {n['title']}\nFONTE: {n['source']}\nDATA: {n['published'][:10]}\n"
-                  f"TRECHO: {n.get('summary') or '(a fonte não ofereceu trecho; use apenas o título)'}")
+                  f"TRECHO: {n.get('summary') or '(a fonte não ofereceu trecho; use apenas o título)'}\n"
+                  f"PADRÃO DA TRANSIÇÃO: {pattern}")
         try:
             msg = client.messages.create(model=MODEL, max_tokens=700, system=SYSTEM,
                                          messages=[{"role": "user", "content": prompt}])
@@ -105,7 +119,7 @@ def main():
             continue
         n["body"] = [p.strip() for p in out["body"]]
         n["bridge_lead"] = out["bridge_lead"].strip()
-        n["enrich_v"] = 2
+        n["enrich_v"] = ENRICH_V
         f.write_text(json.dumps(n, ensure_ascii=False, indent=2), encoding="utf-8")
         done += 1
     print(f"Enriquecidas: {done} | rejeitadas/erro: {rejected} | pendentes: {max(0, len(todo) - args.max)}")
