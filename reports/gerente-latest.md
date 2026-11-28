@@ -4,16 +4,16 @@ Aprovadas: 0 · Rejeitadas: 0
 
 ## Avaliação do dia (28/11/2026)
 
-### Especialista em SEO: nota 2/10
-Nenhuma proposta válida foi registrada e a resposta bruta veio vazia, sem observações nem explicação da falha. Não há o que aprovar ou rejeitar. O problema pode ser técnico (falha de geração ou de parsing), mas o agente deveria ter sinalizado isso. **Melhorar:** registrar o motivo quando não houver propostas e, se possível, entregar ao menos um rascunho ou diagnóstico. Os limites de 60 caracteres no título e 155 na descrição continuam valendo para a próxima rodada.
+### Especialista em SEO — nota 2/10
+- **Resultado:** nenhuma proposta válida. A resposta veio vazia porque o limite de tokens (`max_tokens`) foi atingido durante o raciocínio (blocos: só `thinking`, 4000 tokens usados).
+- **Problema:** é uma falha operacional. Não há nada a aprovar ou rejeitar, e o portal fica um dia sem otimização de títulos e descrições.
+- **Melhorar:** reduzir o raciocínio, ou aumentar o limite de tokens, para que o JSON final seja sempre produzido. Também seria útil entregar propostas em lotes menores e priorizar páginas de maior potencial, como editais e guias comerciais.
 
-### Analista de Dados: nota 7/10
-**Pontos fortes:** avisou logo no início que o GA4 não está conectado e separou o que é fato (inventário) do que é hipótese. Isso evitou inventar métricas. As ações são práticas, como linkar editais aos guias de proficiência e priorizar os guias comparativos. Também percebeu a concentração de fontes (UFSC) e a lacuna de cobertura sobre bolsas.
+### Analista de Dados — nota 8/10
+- **Bom:** avisou com clareza que o GA4 não está conectado e separou FATO de HIPÓTESE. Não inventou métricas e recomendou conectar o GA4 antes de qualquer corte. As ações são concretas: priorizar editais, ligar notícias aos guias de proficiência, diversificar fontes e editorias, e escrever guias que fazem ponte com os editais.
+- **Melhorar:** a lista de inventário veio truncada e os números são aproximados ("cerca de"). Uma contagem exata e uma lista de páginas sem links internos para os guias dariam mais utilidade. A regra de "no máximo uma pauta institucional por semana" é uma sugestão sem base em dados e deve ser tratada como teste.
 
-**Melhorar:**
-- Analisou só cerca de 30 das 39 páginas porque o texto foi cortado. Deveria pedir o inventário completo ou deixar claro o que ficou de fora.
-- Sugerir reduzir matérias de homenagem se apoia em hipótese, sem dados. Deve ser tratado como teste, não como regra.
-- Ligar as recomendações ao trabalho do SEO, por exemplo indicando páginas prioritárias para otimizar título e descrição.
-
-### Encaminhamento
-Nada vai ao ar hoje por SEO. Prioridade: reexecutar o SEO e conectar o GA4.
+### Próximos passos
+1. Corrigir o limite de tokens do SEO e reexecutar.
+2. Conectar o GA4 com eventos de afiliado e banner.
+3. Pedir ao SEO que comece pelas páginas de editais e pelos dois guias comerciais.

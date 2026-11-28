@@ -7,5 +7,5 @@
 
 ## Resposta bruta (início)
 ```
-
+[resposta vazia: stop_reason=max_tokens, blocos=['thinking'], uso=4000]
 ```
