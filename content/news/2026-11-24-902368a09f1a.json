@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:39:34.358676+00:00",
   "category": "pesquisa-ciencia",
   "summary": "",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-5169689.jpg",
+    "credit": "Excellentcc",
+    "credit_url": "https://pixabay.com/users/Excellentcc-15820328/",
+    "page": "https://pixabay.com/photos/covid-19-health-coronavirus-corona-5169689/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Pesquisadores pedem que a triagem de doadores de sêmen leve em conta variantes genéticas regionais, segundo a Agência Bori. O pedido surge a partir do caso de uma criança que herdou de um doador uma variante associada ao câncer."

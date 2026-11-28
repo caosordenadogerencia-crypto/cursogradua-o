@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:39:34.358676+00:00",
   "category": "pesquisa-ciencia",
   "summary": "",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-4402809.jpg",
+    "credit": "ckstockphoto",
+    "credit_url": "https://pixabay.com/users/ckstockphoto-13299590/",
+    "page": "https://pixabay.com/photos/analysis-analyzing-beaker-4402809/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Pesquisadores defendem que o avanço da inteligência artificial exige a criação de novos direitos para proteger o pensamento humano, segundo a Agência Bori."

@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:39:34.358676+00:00",
   "category": "editais-selecoes",
   "summary": "O Programa de Pós-Graduação em Engenharia de Alimentos (PPGEAL) da Universidade Federal de Santa Catarina (UFSC) está com inscrições abertas para os processos seletivos de mestrado e doutorado, com ingresso previsto para o primeiro trimestre de 2027. Os…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-1400313.jpg",
+    "credit": "andrew_t8",
+    "credit_url": "https://pixabay.com/users/andrew_t8-1822880/",
+    "page": "https://pixabay.com/photos/library-la-trobe-study-students-1400313/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "O Programa de Pós-Graduação em Engenharia de Alimentos (PPGEAL) da Universidade Federal de Santa Catarina (UFSC) está com inscrições abertas para os processos seletivos de mestrado e doutorado.",

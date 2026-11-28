@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:44:47.896475+00:00",
   "category": "pesquisa-ciencia",
   "summary": "No próximo domingo, 22 de novembro, uma equipe de pesquisadores da Universidade Federal de Santa Catarina (UFSC) e de outras universidades parte rumo ao Monte Vinson, o pico mais alto da Antártida, com 4.892 metros de altitude, a 1.200 quilômetros do Polo…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2821207.jpg",
+    "credit": "ernestoeslava",
+    "credit_url": "https://pixabay.com/users/ernestoeslava-6289958/",
+    "page": "https://pixabay.com/photos/laboratory-care-health-medical-2821207/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Pesquisadoras da Universidade Federal de Santa Catarina (UFSC) lideram a primeira expedição científica brasileira ao topo da Antártida, segundo a instituição.",

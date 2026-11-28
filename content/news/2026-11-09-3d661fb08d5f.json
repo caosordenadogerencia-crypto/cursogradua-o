@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:39:34.358676+00:00",
   "category": "pesquisa-ciencia",
   "summary": "Sessão solene na Casa da Ciência celebra mais de quatro décadas de dedicação ao ensino e o pioneirismo na pós-graduação em Estatística",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2141259.jpg",
+    "credit": "luvqs",
+    "credit_url": "https://pixabay.com/users/luvqs-4807750/",
+    "page": "https://pixabay.com/photos/scientist-drugstore-microscope-2141259/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "A UFRJ concedeu o título de professor emérito a Dani Gamerman, em sessão solene realizada na Casa da Ciência.",

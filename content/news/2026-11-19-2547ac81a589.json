@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:39:34.358676+00:00",
   "category": "doutorado",
   "summary": "Segunda edição do 3MT recebeu 330 inscrições de 90 programas de pós-graduação. Público poderá participar da escolha dos vencedores",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2030261.jpg",
+    "credit": "Kost9n4",
+    "credit_url": "https://pixabay.com/users/Kost9n4-2105326/",
+    "page": "https://pixabay.com/photos/analysis-biochemistry-biologist-2030261/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "A segunda edição do 3MT, concurso da UFRJ em que pós-graduandos explicam suas teses em três minutos, chega à fase final. Segundo a universidade, a competição recebeu 330 inscrições, provenientes de 90 programas de pós-graduação.",

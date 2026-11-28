@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:44:47.896475+00:00",
   "category": "pesquisa-ciencia",
   "summary": "Primeira edição do evento reúne artistas, estudantes e pesquisadores em dois dias de atividades voltadas à produção gráfica independente",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-5169689.jpg",
+    "credit": "Excellentcc",
+    "credit_url": "https://pixabay.com/users/Excellentcc-15820328/",
+    "page": "https://pixabay.com/photos/covid-19-health-coronavirus-corona-5169689/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "A UFSM realizou a primeira edição da Feira Gráfica 1ª Página, evento que promove a intersecção entre a comunicação e a arte.",

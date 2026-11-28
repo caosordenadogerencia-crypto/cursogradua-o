@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:39:34.358676+00:00",
   "category": "pesquisa-ciencia",
   "summary": "Homenagem reconhece contribuições aos estudos sobre o Brasil colonial e à formação de gerações de pesquisadores",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-219985.jpg",
+    "credit": "PublicDomainPictures",
+    "credit_url": "https://pixabay.com/users/PublicDomainPictures-14/",
+    "page": "https://pixabay.com/photos/people-scientist-microscope-white-219985/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "A UFRJ concedeu o título de professor emérito ao historiador João Fragoso. Segundo a universidade, a homenagem reconhece suas contribuições aos estudos sobre o Brasil colonial e a formação de gerações de pesquisadores."

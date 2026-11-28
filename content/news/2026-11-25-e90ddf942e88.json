@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:39:34.358676+00:00",
   "category": "doutorado",
   "summary": "Texto produzido sob supervisão O Programa de Pós-Graduação em Zoologia da Universidade Federal do Paraná (PPGZoo-UFPR) está com […]",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2815640.jpg",
+    "credit": "jarmoluk",
+    "credit_url": "https://pixabay.com/users/jarmoluk-143740/",
+    "page": "https://pixabay.com/photos/chemist-laboratory-analysis-2815640/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "O Programa de Pós-Graduação em Zoologia da Universidade Federal do Paraná (PPGZoo-UFPR) abriu seleção para cursos de mestrado e doutorado com ingresso previsto para 2027, segundo a instituição."

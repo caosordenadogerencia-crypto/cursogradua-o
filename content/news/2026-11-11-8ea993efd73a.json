@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:39:34.358676+00:00",
   "category": "pesquisa-ciencia",
   "summary": "",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-4904923.jpg",
+    "credit": "dmchannelsng",
+    "credit_url": "https://pixabay.com/users/dmchannelsng-15497646/",
+    "page": "https://pixabay.com/photos/hospital-healthcare-medical-4904923/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Segundo a Agência Bori, um estudo mostra que 85,5% das pessoas se dizem adaptadas à insegurança. Mesmo assim, o medo da violência restringe a liberdade de circular nas ruas."

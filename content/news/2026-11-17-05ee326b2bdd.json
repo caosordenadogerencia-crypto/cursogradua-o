@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:39:34.358676+00:00",
   "category": "pesquisa-ciencia",
   "summary": "",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-219985.jpg",
+    "credit": "PublicDomainPictures",
+    "credit_url": "https://pixabay.com/users/PublicDomainPictures-14/",
+    "page": "https://pixabay.com/photos/people-scientist-microscope-white-219985/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Uma pesquisa divulgada pela Agência Bori mostra como o racismo pode comprometer a permanência de estudantes negros no ensino superior."

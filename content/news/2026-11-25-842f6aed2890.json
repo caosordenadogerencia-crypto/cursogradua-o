@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:44:47.896475+00:00",
   "category": "politica-avaliacao",
   "summary": "A Universidade Federal Fluminense (UFF) alcançou o conceito máximo (A), com nota 175,92, na avaliação de seu Projeto Institucional do Programa Institucional de Bolsa de Iniciação à Docência (PIBID), realizada […]",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-637999.jpg",
+    "credit": "LoboStudioHamburg",
+    "credit_url": "https://pixabay.com/users/LoboStudioHamburg-13838/",
+    "page": "https://pixabay.com/photos/federal-chancellery-637999/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "A Universidade Federal Fluminense (UFF) obteve o conceito máximo (A), com nota 175,92, na avaliação do seu Projeto Institucional do Programa Institucional de Bolsa de Iniciação à Docência (PIBID). O resultado integra a avaliação nacional conduzida pela CAPES, segundo a universidade."

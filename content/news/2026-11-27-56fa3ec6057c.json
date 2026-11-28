@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:44:47.896475+00:00",
   "category": "carreira",
   "summary": "Cerimônia reconhece papel central do docente na criação do Centro de Desenvolvimento Sustentável (CDS) e na formação de pesquisadores",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-4796952.jpg",
+    "credit": "vidhyarthidarpan",
+    "credit_url": "https://pixabay.com/users/vidhyarthidarpan-15046730/",
+    "page": "https://pixabay.com/photos/education-learning-engineering-4796952/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Marcel Bursztyn recebeu o título de Professor Emérito da Universidade de Brasília (UnB), em cerimônia que reconheceu o papel central do docente na criação do Centro de Desenvolvimento Sustentável (CDS).",

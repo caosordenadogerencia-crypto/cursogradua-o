@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:39:34.358676+00:00",
   "category": "pesquisa-ciencia",
   "summary": "",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2141259.jpg",
+    "credit": "luvqs",
+    "credit_url": "https://pixabay.com/users/luvqs-4807750/",
+    "page": "https://pixabay.com/photos/scientist-drugstore-microscope-2141259/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Estudantes cotistas das universidades federais apresentam o mesmo nível de engajamento acadêmico que os demais, segundo um estudo divulgado pela Agência Bori. A pesquisa analisou dados de cerca de 11 mil egressos."

@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:44:47.896475+00:00",
   "category": "pesquisa-ciencia",
   "summary": "Pesquisadores do Laboratório de Estudos em Multimídia e Experiência (Lemme), vinculado ao Programa de Pós-Graduação em Design da Universidade Federal de Santa Catarina (UFSC), receberam o prêmio de melhor artigo (Best Paper Award) na AIMEDIA 2026, conferência…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2141259.jpg",
+    "credit": "luvqs",
+    "credit_url": "https://pixabay.com/users/luvqs-4807750/",
+    "page": "https://pixabay.com/photos/scientist-drugstore-microscope-2141259/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Pesquisadores do Laboratório de Estudos em Multimídia e Experiência (Lemme), ligado ao Programa de Pós-Graduação em Design da Universidade Federal de Santa Catarina (UFSC), receberam o prêmio de melhor artigo, o Best Paper Award, na AIMEDIA 2026.",

@@ -8,7 +8,14 @@
   "fetched": "2026-11-28T00:44:47.896475+00:00",
   "category": "pesquisa-ciencia",
   "summary": "Evento reúne jovens pesquisadores do Brasil e da China e membros afiliados da Academia Brasileira de Ciências até sexta-feira (27) Texto: Anna Júlia Moreira Fotos: Kharen Stecca A discussão sobre o papel central da ciência na construção e manutenção da…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-4904923.jpg",
+    "credit": "dmchannelsng",
+    "credit_url": "https://pixabay.com/users/dmchannelsng-15497646/",
+    "page": "https://pixabay.com/photos/hospital-healthcare-medical-4904923/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Um encontro promovido pela UFG discute o papel da ciência na soberania nacional. O evento reúne jovens pesquisadores do Brasil e da China, além de membros afiliados da Academia Brasileira de Ciências.",
