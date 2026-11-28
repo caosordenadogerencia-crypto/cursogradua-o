@@ -18,6 +18,11 @@
         page_path: location.pathname
       });
     });
+    document.addEventListener("click", function (e) {
+      var s = e.target.closest && e.target.closest("a[data-source]");
+      if (!s) return;
+      window.gtag("event", "news_source_click", { source: s.getAttribute("data-source"), page_path: location.pathname });
+    });
     document.addEventListener("submit", function (e) {
       if (e.target.classList && e.target.classList.contains("optin")) {
         window.gtag("event", "generate_lead", { page_path: location.pathname });

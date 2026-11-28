@@ -86,6 +86,52 @@ def related_posts(a: dict, live: list, n: int = 3) -> list:
     return pool[:n]
 
 
+MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
+DIAS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
+BRT = dt.timezone(dt.timedelta(hours=-3))
+NEWS_DIR = ROOT / "content" / "news"
+
+
+def fmt_date(d) -> str:
+    return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
+
+
+def today_label(d) -> str:
+    return f"{DIAS[d.weekday()].capitalize()}, {fmt_date(d)}"
+
+
+def ago(d: dt.datetime, now: dt.datetime) -> str:
+    secs = (now - d).total_seconds()
+    if secs < 3600:
+        return "agora há pouco"
+    if secs < 86400:
+        return f"há {int(secs // 3600)} h"
+    days = int(secs // 86400)
+    if days == 1:
+        return "ontem"
+    if days < 7:
+        return f"há {days} dias"
+    return d.astimezone(BRT).strftime("%d/%m/%Y")
+
+
+def load_news(now: dt.datetime) -> list:
+    items = []
+    if NEWS_DIR.exists():
+        for f in NEWS_DIR.glob("*.json"):
+            try:
+                n = json.loads(f.read_text(encoding="utf-8"))
+                n["dt"] = dt.datetime.fromisoformat(n["published"])
+                if n["dt"].tzinfo is None:
+                    n["dt"] = n["dt"].replace(tzinfo=dt.timezone.utc)
+            except Exception:
+                continue
+            if n["dt"] > now + dt.timedelta(days=1):
+                continue
+            items.append(n)
+    items.sort(key=lambda n: n["dt"], reverse=True)
+    return items
+
+
 def load_site():
     return json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 
@@ -174,7 +220,7 @@ def build_cta(a: dict, site: dict, where: str, warnings: list) -> str:
             + (f'<p>{text}</p>' if text else "")
             + f'<p><a class="btn" href="{html.escape(url)}" rel="sponsored nofollow noopener" target="_blank" '
               f'data-product="{html.escape(key)}" data-dest="{html.escape(dest)}">{html.escape(label)}</a></p>'
-            + "<p class='fine'>Link de afiliado: podemos receber comissão, sem custo extra para você. "
+            + "<p class='fine'><strong>Publicidade</strong> · link de afiliado. "
               "Cada programa de pós-graduação decide o que aceita: confirme com a sua coordenação.</p></aside>")
 
 
@@ -234,6 +280,55 @@ def build(preview: bool):
         if not base_path:
             return h
         return re.sub(r"""(href|src)=(["'])/(?!/)""", lambda m: f"{m.group(1)}={m.group(2)}{base_path}/", h)
+
+    # --- notícias (portal) ---
+    cats = site.get("news_categories", [])
+    cat_by = {c["slug"]: c for c in cats}
+    default_cat = {"slug": "pesquisa-ciencia", "name": "Pesquisa e ciência", "emoji": "🔬", "hue": 160, "desc": ""}
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    news = load_news(now_utc)
+    for n in news:
+        n["cat"] = cat_by.get(n.get("category"), default_cat)
+    nav_html = "".join(f'<a href="/noticias/{c["slug"]}/">{html.escape(c["name"])}</a>' for c in cats[:6]) \
+        + '<a href="/guias/" class="nav-strong">Guias</a><a href="/sobre/">Sobre</a>'
+    indexable_mode = site.get("news_indexable", "auto")
+
+    def news_indexable(n) -> bool:
+        if indexable_mode is True or indexable_mode == "true":
+            return True
+        if indexable_mode is False or indexable_mode == "false":
+            return False
+        return len(n.get("summary", "")) >= 120
+
+    def cat_chip(c) -> str:
+        return f'<span class="chip" style="--h:{c["hue"]}">{c["emoji"]} {html.escape(c["name"])}</span>'
+
+    def cover(n, caption=False) -> str:
+        c = n["cat"]
+        img = n.get("image")
+        if img and img.get("url"):
+            cap = ""
+            if caption and img.get("credit"):
+                cap = (f'<figcaption>Foto: <a href="{html.escape(img.get("credit_url") or img.get("page") or "#")}" '
+                       f'rel="nofollow noopener" target="_blank">{html.escape(img["credit"])}</a> / {html.escape(img.get("provider", ""))}</figcaption>')
+            return (f'<figure class="cover cover-img"><img src="{html.escape(img["url"])}" alt="{html.escape(img.get("alt") or n["title"])}" '
+                    f'loading="lazy" decoding="async" width="640" height="360">{cap}</figure>')
+        return (f'<div class="cover" style="--h:{c["hue"]}" aria-hidden="true"><span class="cover-emoji">{c["emoji"]}</span>'
+                f'<span class="cover-label">{html.escape(c["name"])}</span></div>')
+
+    def story_card(n) -> str:
+        return (f'<a class="story-card" href="/noticias/{n["slug"]}/">{cover(n)}<div class="story-body">{cat_chip(n["cat"])}'
+                f'<h3>{html.escape(n["title"])}</h3><p class="story-meta">{html.escape(n["source"])} · {ago(n["dt"], now_utc)}</p></div></a>')
+
+    def feature_card(n) -> str:
+        ex = f'<p class="feature-excerpt">{html.escape(n["summary"])}</p>' if n.get("summary") else ""
+        return (f'<a class="feature-card" href="/noticias/{n["slug"]}/">{cover(n)}<div class="feature-body">{cat_chip(n["cat"])}'
+                f'<h2>{html.escape(n["title"])}</h2>{ex}<p class="story-meta">{html.escape(n["source"])} · {ago(n["dt"], now_utc)}</p></div></a>')
+
+    def story_row(n) -> str:
+        return (f'<a class="story-row" href="/noticias/{n["slug"]}/">{cat_chip(n["cat"])}<span class="row-title">{html.escape(n["title"])}</span>'
+                f'<span class="story-meta">{html.escape(n["source"])} · {ago(n["dt"], now_utc)}</span></a>')
+
     md = markdown.Markdown(extensions=["extra", "toc", "sane_lists", "admonition"],
                            extension_configs={"toc": {"toc_depth": "2-2", "permalink": False}})
 
@@ -255,6 +350,8 @@ def build(preview: bool):
             "footer_note": html.escape(site["disclaimer"]),
             "head_extra": head_extra,
             "body_end": body_end,
+            "nav": nav_html,
+            "today_label": today_label(today),
         })
         html_out = prefix_links(html_out)
         target = OUT / path.strip("/") / "index.html" if path != "/" else OUT / "index.html"
@@ -264,12 +361,19 @@ def build(preview: bool):
     # --- artigos ---
     live_articles = sorted([a for a in articles if a["is_live"]], key=lambda a: a["date"], reverse=True)
     live_by_slug = {a["slug"]: a for a in live_articles}
+    built_slugs = {a["slug"] for a in articles}
+    all_article_slugs = {p_.stem for p_ in CONTENT.glob("*.md")}
 
     for a in articles:
         md.reset()
         body = apply_shortcodes(a["body"], site, warnings, a["slug"])
         body_html = md.convert(body)
         body_html = body_html.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
+        # links para guias ainda não publicados viram texto simples (voltam a ser link quando o guia sair)
+        def _unwrap(m):
+            slug = m.group(1)
+            return m.group(0) if (slug in built_slugs or slug not in all_article_slugs) else m.group(2)
+        body_html = re.sub(r'<a href="/([a-z0-9-]+)/">(.*?)</a>', _unwrap, body_html, flags=re.S)
         url = f"{domain}/{a['slug']}/"
         cluster = a.get("cluster", "")
         cluster_name = site["clusters"].get(cluster, "")
@@ -310,9 +414,7 @@ def build(preview: bool):
             resumo = ("<aside class='tldr'><span class='tldr-icon' aria-hidden='true'>⚡</span><div>"
                       "<p class='tldr-title'>Resposta rápida</p><p>" + html.escape(a["resumo"]) + "</p></div></aside>")
         draft_banner = "" if a["is_live"] else "<p class='draft'>RASCUNHO — não publicado</p>"
-        disclosure = ("<p class='disclosure'>Transparência: esta página pode conter links de afiliado. "
-                      "Se você comprar por eles, podemos receber comissão, sem custo extra para você. "
-                      "<a href='/divulgacao/'>Saiba mais</a>.</p>")
+        disclosure = ""
         legal = f"<p class='fine legal'>{html.escape(site['disclaimer'])}</p>"
         cta_top = build_cta(a, site, "topo", warnings)
         cta_end = build_cta(a, site, "fim", warnings)
@@ -385,7 +487,7 @@ def build(preview: bool):
                       "<p>Estamos publicando dois guias por semana, às segundas e quintas. "
                       "Volte em breve ou assine o <a href='/rss.xml'>feed RSS</a>.</p></section>")
 
-    home = f"""<section class="hero">
+    home_guides = f"""<section class="hero">
 <div class="hero-text">
 <p class="eyebrow">Mestrado e doutorado</p>
 <h1>Prova de proficiência, sem drama</h1>
@@ -400,11 +502,103 @@ def build(preview: bool):
 <ul class="trust-list">
 <li><span aria-hidden="true">🔎</span><div><strong>Regra do seu programa vem primeiro.</strong> Formato, prazo e certificados mudam de curso para curso. Aqui você aprende a conferir.</div></li>
 <li><span aria-hidden="true">🤝</span><div><strong>Sem promessa de aprovação.</strong> Nada de "aprovado garantido". Ensinamos método, não milagre.</div></li>
-<li><span aria-hidden="true">🏷️</span><div><strong>Transparência com afiliados.</strong> Alguns links podem render comissão, sem custo extra para você, e isso não muda o que escrevemos. <a href="/divulgacao/">Saiba mais</a>.</div></li>
+<li><span aria-hidden="true">🏷️</span><div><strong>Fontes sempre citadas.</strong> Cada notícia leva à matéria original, e os botões de produtos aparecem identificados como publicidade. <a href="/politica-editorial/">Política editorial</a>.</div></li>
 </ul>
 </section>
 {email_form(site)}"""
+    # ---- home em formato de portal de notícias (se houver notícias) ----
+    guides_band = ""
+    band_slugs = [x for x in site.get("news_guides_default", []) if x in live_by_slug][:3]
+    if band_slugs:
+        guides_band = ("<section class='guides-band'><div class='band-head'><p class='eyebrow'>Prova de proficiência</p>"
+                       "<h2>Vai fazer a prova de proficiência? Comece por aqui</h2>"
+                       "<p>Guias práticos para entender a prova, estudar com método e confirmar o que o seu programa aceita.</p></div>"
+                       "<div class='card-grid'>" + "".join(post_card(live_by_slug[x], site) for x in band_slugs)
+                       + "</div><p class='more'><a href='/guias/'>Ver todos os guias →</a></p></section>")
+
+    if news:
+        top = news[0]
+        side = news[1:5]
+        grid3 = news[5:8]
+        more_rows = news[8:20]
+        edit = [n for n in news if n.get("category") == "editais-selecoes"][:5]
+        lead = (f"<section class='lead-grid'>{feature_card(top)}<div class='side-stories'>"
+                + "".join(story_row(n) for n in side) + "</div></section>")
+        grid_html = ("<section class='home-sec'><h2 class='sec-title'>Em destaque</h2><div class='card-grid'>"
+                     + "".join(story_card(n) for n in grid3) + "</div></section>") if grid3 else ""
+        more_html = ("<section class='home-sec'><h2 class='sec-title'>Mais notícias</h2><div class='rows'>"
+                     + "".join(story_row(n) for n in more_rows) + "</div><p class='more'><a href='/noticias/'>Ver todas as notícias →</a></p></section>") if more_rows else ""
+        side_guides = "".join(f"<li><a href='/{x}/'>{html.escape(live_by_slug[x]['title'])}</a></li>"
+                              for x in [y for y in dict.fromkeys(site.get('home_start', []) + site.get('news_guides_default', [])) if y in live_by_slug][:4])
+        side_html = "<aside class='portal-side'>"
+        if side_guides:
+            side_html += f"<div class='side-box side-guides'><h3>Guias da prova de proficiência</h3><ul>{side_guides}</ul><a class='btn' href='/guias/'>Ver guias</a></div>"
+        side_html += ("<div class='side-box'><h3>Categorias</h3><ul class='cat-list'>"
+                      + "".join(f"<li><a href='/noticias/{c['slug']}/'>{c['emoji']} {html.escape(c['name'])}</a></li>" for c in cats)
+                      + "</ul></div>")
+        if edit:
+            side_html += "<div class='side-box'><h3>Editais e seleções</h3><div class='rows'>" + "".join(story_row(n) for n in edit) + "</div></div>"
+        side_html += "</aside>"
+        portal = f"<div class='portal'><div class='portal-main'>{lead}{grid_html}{guides_band}{more_html}</div>{side_html}</div>"
+        home = portal
+    else:
+        home = home_guides
     page("/", f"{site['name']} — {site['home_title_suffix']}", site["tagline"], home, home_ld)
+
+    # ---- páginas de notícia, categorias e índice ----
+    for n in news:
+        c = n["cat"]
+        url = f"{domain}/noticias/{n['slug']}/"
+        pub_d = n["dt"].astimezone(BRT)
+        ld = jsonld({"@context": "https://schema.org", "@type": "NewsArticle", "headline": n["title"],
+                     "datePublished": n["dt"].isoformat(), "inLanguage": site["lang"], "mainEntityOfPage": url,
+                     "isBasedOn": n["url"], "publisher": {"@type": "Organization", "name": site["name"]},
+                     "author": {"@type": "Organization", "name": site["name"]},
+                     **({"image": [n["image"]["url"]]} if n.get("image") and n["image"].get("url") else {})})
+        crumbs = jsonld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Início", "item": domain + "/"},
+            {"@type": "ListItem", "position": 2, "name": c["name"], "item": f"{domain}/noticias/{c['slug']}/"},
+            {"@type": "ListItem", "position": 3, "name": n["title"], "item": url}]})
+        summary = (f"<p class='news-summary'>{html.escape(n['summary'])}</p>" if n.get("summary") else "")
+        lic = f"<p class='fine'>Licença da fonte: {html.escape(n['license'])}.</p>" if n.get("license") else ""
+        rel_news = [x for x in news if x["slug"] != n["slug"] and x.get("category") == n.get("category")][:4] \
+            or [x for x in news if x["slug"] != n["slug"]][:4]
+        guides_n = [live_by_slug[x] for x in site.get("news_guides_default", []) if x in live_by_slug][:2]
+        guides_box = ""
+        if guides_n:
+            guides_box = ("<section class='guides-band compact'><h2>Para quem faz pós: guias da prova de proficiência</h2><div class='card-grid'>"
+                          + "".join(post_card(g, site) for g in guides_n) + "</div></section>")
+        more_n = ("<section class='related'><h2>Mais notícias</h2><div class='rows'>" + "".join(story_row(x) for x in rel_news) + "</div></section>") if rel_news else ""
+        content = f"""<article class="post news-post">
+<nav class="crumbs"><a href="/">Início</a> <span>›</span> <a href="/noticias/">Notícias</a> <span>›</span> <a href="/noticias/{c['slug']}/">{html.escape(c['name'])}</a></nav>
+<header class="post-head">{cat_chip(c)}<h1>{html.escape(n['title'])}</h1>
+<p class="meta">{pub_d.strftime('%d/%m/%Y')} às {pub_d.strftime('%H:%M')} · Fonte: <strong>{html.escape(n['source'])}</strong></p></header>
+{cover(n, caption=True)}
+<div class="prose">
+{summary}
+<p>Este é um resumo informativo. A reportagem completa foi publicada por <strong>{html.escape(n['source'])}</strong>.</p>
+<p><a class="btn" href="{html.escape(n['url'])}" target="_blank" rel="noopener nofollow" data-source="{html.escape(n['source'])}">Ler a matéria completa em {html.escape(n['source'])} ↗</a></p>
+{lic}
+</div>
+</article>
+{guides_box}
+<div class="post">{more_n}</div>"""
+        page(f"/noticias/{n['slug']}/", n["title"], (n.get("summary") or n["title"])[:155], content, ld + crumbs,
+             noindex=not news_indexable(n))
+
+    def listing(title_html, items, empty="Ainda não há notícias nesta seção."):
+        if not items:
+            return f"<p>{empty}</p>"
+        return "<div class='card-grid'>" + "".join(story_card(n) for n in items[:60]) + "</div>"
+
+    for c in cats:
+        its = [n for n in news if n.get("category") == c["slug"]]
+        page(f"/noticias/{c['slug']}/", f"{c['name']}: notícias de pós-graduação — {site['name']}", c["desc"] or c["name"],
+             f"<header class='page-head'><p class='eyebrow'>{c['emoji']} Notícias</p><h1>{html.escape(c['name'])}</h1>"
+             f"<p class='lead'>{html.escape(c['desc'])}</p></header>{listing(c['name'], its)}", noindex=not its)
+    page("/noticias/", f"Últimas notícias de pós-graduação — {site['name']}", "Notícias recentes sobre pós-graduação, mestrado, doutorado, bolsas e editais.",
+         "<header class='page-head'><h1>Últimas notícias</h1><p class='lead'>Notícias recentes sobre pós-graduação, com link para a fonte.</p></header>"
+         + listing("Notícias", news), noindex=not news)
 
     # --- índice de guias ---
     groups = {}
@@ -441,7 +635,23 @@ def build(preview: bool):
 </ul>
 <h2>Fale com a gente</h2>
 <p>Encontrou algo desatualizado ou tem uma dúvida? Escreva para {html.escape(site['contact_email'])}.</p>""", plain=True)
-    page("/divulgacao/", "Divulgação de links de afiliado", "Como ganhamos dinheiro com este site.", """<h1>Divulgação de links de afiliado</h1>
+    page("/politica-editorial/", "Política editorial", "Como selecionamos notícias, citamos fontes e tratamos correções.", f"""<h1>Política editorial</h1>
+<p class="lead">Como o {html.escape(site['name'])} escolhe, resume e identifica as notícias que publica.</p>
+<h2>De onde vêm as notícias</h2>
+<p>Coletamos manchetes de feeds públicos de órgãos e veículos sobre pós-graduação, como agências de notícias, universidades e instituições de fomento. Cada notícia mostra a <strong>fonte</strong> e leva à <strong>matéria original</strong>.</p>
+<h2>O que publicamos</h2>
+<ul>
+<li>Título e um <strong>trecho</strong> oferecido pela própria fonte, nunca a reportagem completa.</li>
+<li>Em fontes com licença restritiva, apenas o título e o link.</li>
+<li>Link claro para a matéria completa, para quem quiser ler na fonte.</li>
+</ul>
+<h2>Imagens</h2>
+<p>As capas são ilustrações geradas pelo próprio site ou fotos de bancos de imagens gratuitos, com crédito ao autor. Não reproduzimos fotos das matérias das fontes.</p>
+<h2>Publicidade</h2>
+<p>Alguns guias do site trazem botões de produtos, sempre identificados como <strong>publicidade</strong> (link de afiliado). A publicidade não influencia a seleção das notícias.</p>
+<h2>Correções e remoção de conteúdo</h2>
+<p>Encontrou um erro ou é responsável por uma fonte e quer que um item seja removido? Escreva para {html.escape(site['contact_email'])} com o link da página. Atendemos rapidamente.</p>""", plain=True)
+    page("/divulgacao/", "Publicidade e links de afiliado", "Como ganhamos dinheiro com este site.", """<h1>Divulgação de links de afiliado</h1>
 <p class="lead">Transparência: este site pode ganhar uma comissão quando você compra por alguns dos nossos links.</p>
 <p>Se você comprar um produto por um desses links, podemos receber uma comissão, <strong>sem custo adicional para você</strong>.</p>
 <h2>O que isso muda no conteúdo?</h2>
@@ -467,6 +677,14 @@ def build(preview: bool):
         sm.append(f"<url><loc>{u}</loc></url>")
     for a in live_articles:
         sm.append(f"<url><loc>{domain}/{a['slug']}/</loc><lastmod>{a.get('updated', a['date'])}</lastmod></url>")
+    if news:
+        sm.append(f"<url><loc>{domain}/noticias/</loc></url>")
+        for c in cats:
+            if any(n.get("category") == c["slug"] for n in news):
+                sm.append(f"<url><loc>{domain}/noticias/{c['slug']}/</loc></url>")
+        for n in news:
+            if news_indexable(n):
+                sm.append(f"<url><loc>{domain}/noticias/{n['slug']}/</loc><lastmod>{n['dt'].date()}</lastmod></url>")
     sm.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {domain}/sitemap.xml\n", encoding="utf-8")
@@ -483,7 +701,7 @@ def build(preview: bool):
 
     llms = [f"# {site['name']}", "", f"> {site['tagline']}", "",
             site["llms_description"], "",
-            "## Artigos"]
+            "## Guias"]
     for a in live_articles:
         llms.append(f"- [{a['title']}]({domain}/{a['slug']}/): {a['description']}")
     (OUT / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")

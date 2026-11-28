@@ -1,0 +1,48 @@
+{
+  "max_age_days": 30,
+  "max_new_per_run": 60,
+  "keep_days": 150,
+  "keywords": [
+    "pos-graduacao", "pos graduacao", "posgraduacao", "mestrado", "doutorado", "pos-doutorado", "stricto sensu",
+    "lato sensu", "capes", "cnpq", "bolsa de estudo", "bolsas de estudo", "bolsa de pesquisa", "iniciacao cientifica",
+    "programa de pos", "pesquisadores", "pesquisador", "cientistas", "fomento a pesquisa", "avaliacao quadrienal",
+    "selecao de mestrado", "selecao de doutorado", "doutorando", "mestrando", "pos-graduandos", "tese", "dissertacao"
+  ],
+  "sources": [
+    {
+      "name": "Agência Brasil",
+      "feed": "https://agenciabrasil.ebc.com.br/feed/ultimasnoticias/feed.xml",
+      "filter": true,
+      "license": "CC BY 3.0 BR (atribuição)"
+    },
+    {
+      "name": "Agência Gov",
+      "page": "https://agenciagov.ebc.com.br/noticias/educacao",
+      "filter": true
+    },
+    {
+      "name": "CAPES",
+      "page": "https://www.gov.br/capes/pt-br/assuntos/noticias",
+      "filter": false,
+      "category_hint": "politica-avaliacao"
+    },
+    {
+      "name": "CNPq",
+      "page": "https://www.gov.br/cnpq/pt-br/assuntos/noticias",
+      "filter": false,
+      "category_hint": "bolsas-fomento"
+    },
+    {
+      "name": "Jornal da USP",
+      "page": "https://jornal.usp.br/",
+      "filter": true
+    },
+    {
+      "name": "Agência FAPESP",
+      "feed": "https://agencia.fapesp.br/rss/",
+      "filter": true,
+      "title_only": true,
+      "license": "CC BY-NC-ND: só título e link, sem trecho"
+    }
+  ]
+}

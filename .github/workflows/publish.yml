@@ -1,13 +1,12 @@
-name: Gerar site e publicar na branch vercel-deploy
+name: Coletar notícias, gerar site e publicar na branch vercel-deploy
 
-# A Vercel (projeto "inglesnapos") está ligada a este repositório e publica a branch
-# vercel-deploy. Este workflow gera o site e envia o resultado para essa branch.
-# Não precisa de nenhum segredo da Vercel.
+# A Vercel (projeto "inglesnapos") publica a branch vercel-deploy.
+# A cada execução: coleta notícias dos feeds, grava em content/news, gera o site e envia para vercel-deploy.
 
 on:
   schedule:
-    # Segundas e quintas, 11:00 UTC (08:00 em Brasília). Libera os artigos cuja data chegou.
-    - cron: "0 11 * * 1,4"
+    # A cada 4 horas. Também libera os guias cuja data de publicação chegou.
+    - cron: "15 */4 * * *"
   push:
     branches: [main]
   workflow_dispatch:
@@ -22,6 +21,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      TZ: America/Sao_Paulo
     steps:
       - uses: actions/checkout@v4
 
@@ -32,20 +33,36 @@ jobs:
       - name: Instalar dependências
         run: pip install markdown pyyaml anthropic
 
-      # Opcional: gera rascunhos novos. Só roda se existir o secret ANTHROPIC_API_KEY
-      # e a variável de repositório DRAFT_ENABLED=true. Por padrão os rascunhos ficam
-      # com status 'review' e NÃO vão ao ar até você revisar e mudar para 'published'.
-      - name: Gerar rascunhos (opcional)
-        if: ${{ vars.DRAFT_ENABLED == 'true' && github.event_name != 'push' }}
+      # Coleta de notícias (feeds públicos). Nunca derruba o build: se uma fonte falhar, segue com as outras.
+      # Fotos (opcional): defina o secret PEXELS_API_KEY para usar fotos do Pexels com crédito.
+      - name: Coletar notícias
+        continue-on-error: true
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python scripts/fetch_news.py
+
+      - name: Salvar notícias no repositório
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/news content/news_images_cache.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Notícias atualizadas"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      # Opcional: gera rascunhos novos de guias. Só roda se existir o secret ANTHROPIC_API_KEY
+      # e a variável de repositório DRAFT_ENABLED=true. Rascunhos ficam com status 'review'.
+      - name: Gerar rascunhos de guias (opcional)
+        if: ${{ vars.DRAFT_ENABLED == 'true' && github.event_name == 'workflow_dispatch' }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}
         run: |
           python scripts/draft_article.py --max 2
-          git config user.name "github-actions"
-          git config user.email "actions@users.noreply.github.com"
           git add content/articles
-          git diff --cached --quiet || (git commit -m "Novos rascunhos de artigos" && git push)
+          git diff --cached --quiet || (git commit -m "Novos rascunhos de artigos" && git pull --rebase origin main && git push origin HEAD:main)
 
       - name: Gerar site
         run: python build.py
@@ -59,6 +76,6 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git commit -q -m "Site gerado em $(date -u +%Y-%m-%d)"
+          git commit -q -m "Site gerado em $(date -u +%Y-%m-%dT%H:%MZ)"
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
           git push -f origin vercel-deploy

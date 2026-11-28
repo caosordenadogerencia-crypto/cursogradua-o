@@ -1,0 +1,311 @@
+#!/usr/bin/env python3
+"""Coleta notícias de pós-graduação em feeds públicos (RSS/Atom) e salva em content/news/*.json.
+
+Princípios:
+- Guarda apenas título, o trecho que o próprio feed oferece e o link da matéria original, com a fonte.
+  Não copia o texto completo nem imagens das matérias.
+- Respeita o robots.txt ao descobrir feeds a partir de páginas.
+- Fontes que falham são ignoradas; o script nunca derruba o build.
+- Fotos são opcionais: com PEXELS_API_KEY, escolhe fotos do Pexels (licença gratuita) por categoria.
+
+Uso:
+  python scripts/fetch_news.py            # coleta e grava
+  python scripts/fetch_news.py --dry-run  # só mostra o que seria gravado
+"""
+import argparse
+import datetime as dt
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.parse
+import urllib.request
+import urllib.robotparser
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+NEWS_DIR = ROOT / "content" / "news"
+SOURCES = ROOT / "news_sources.json"
+IMG_CACHE = ROOT / "content" / "news_images_cache.json"
+SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
+UA = f"PortalPosBot/1.0 (+{SITE.get('domain', '')}; leitor de feeds RSS)"
+
+CATEGORY_RULES = [  # (categoria, termos); a primeira que casar vence
+    ("editais-selecoes", ["edital", "editais", "chamada publica", "chamada aberta", "inscricoes abertas", "processo seletivo", "selecao de mestrado", "selecao de doutorado", "vagas"]),
+    ("bolsas-fomento", ["bolsa", "bolsas", "auxilio", "fomento", "financiamento", "cnpq", "fapesp", "faperj", "fapemig"]),
+    ("politica-avaliacao", ["avaliacao quadrienal", "avaliacao", "portaria", "ministerio", "mec", "capes", "orcamento", "politica", "regulamenta", "resolucao"]),
+    ("doutorado", ["doutorado", "doutorando", "doutorandos", "pos-doutorado", "tese"]),
+    ("mestrado", ["mestrado", "mestrando", "mestrandos", "dissertacao"]),
+    ("carreira", ["carreira", "mercado de trabalho", "empregabilidade", "concurso", "docente", "professor universitario"]),
+]
+DEFAULT_CATEGORY = "pesquisa-ciencia"
+
+
+def norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
+def slugify(s: str) -> str:
+    s = re.sub(r"[^a-z0-9]+", "-", norm(s)).strip("-")
+    return s[:70].rstrip("-")
+
+
+def http_get(url: str, timeout: int = 25, accept: str = "*/*"):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read(), r.geturl()
+
+
+def robots_allows(url: str) -> bool:
+    try:
+        p = urllib.parse.urlparse(url)
+        rp = urllib.robotparser.RobotFileParser()
+        rp.set_url(f"{p.scheme}://{p.netloc}/robots.txt")
+        rp.read()
+        return rp.can_fetch(UA, url)
+    except Exception:
+        return True
+
+
+def discover_feeds(page_url: str):
+    """Procura <link rel=alternate type=rss/atom> na página; tenta também sufixos comuns (Plone/gov.br)."""
+    found = []
+    if robots_allows(page_url):
+        try:
+            body, final = http_get(page_url, accept="text/html")
+            text = body.decode("utf-8", "ignore")
+            for tag in re.findall(r"<link[^>]+>", text, re.I):
+                if re.search(r'rel=["\']alternate["\']', tag, re.I) and re.search(r"(rss|atom)\+xml", tag, re.I):
+                    m = re.search(r'href=["\']([^"\']+)["\']', tag, re.I)
+                    if m:
+                        found.append(urllib.parse.urljoin(final, html.unescape(m.group(1))))
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! não consegui abrir {page_url}: {e}")
+    base = page_url.rstrip("/")
+    found += [base + "/RSS", base + "/search_rss", base + "/feed"]
+    seen, out = set(), []
+    for u in found:
+        if u not in seen:
+            seen.add(u)
+            out.append(u)
+    return out
+
+
+def local(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1]
+
+
+def clean_text(raw: str) -> str:
+    t = re.sub(r"<[^>]+>", " ", raw or "")
+    t = html.unescape(t)
+    t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"(?i)\b(leia mais|continue lendo|read more)\b.*$", "", t).strip()
+    t = re.sub(r"(?i)the post .* appeared first on .*$", "", t).strip()
+    return t
+
+
+def truncate(t: str, n: int = 260) -> str:
+    if len(t) <= n:
+        return t
+    cut = t[:n].rsplit(" ", 1)[0].rstrip(" ,;:-")
+    return cut + "…"
+
+
+def parse_date(s: str):
+    if not s:
+        return None
+    s = s.strip()
+    try:
+        d = parsedate_to_datetime(s)
+    except Exception:
+        d = None
+    if d is None:
+        try:
+            d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=dt.timezone.utc)
+    return d.astimezone(dt.timezone.utc)
+
+
+def parse_feed(data: bytes):
+    root = ET.fromstring(data)
+    items = []
+    for el in root.iter():
+        name = local(el.tag)
+        if name not in ("item", "entry"):
+            continue
+        row = {"title": "", "link": "", "date": "", "desc": ""}
+        for ch in el:
+            n = local(ch.tag)
+            if n == "title":
+                row["title"] = clean_text("".join(ch.itertext()))
+            elif n == "link":
+                if ch.attrib.get("href"):
+                    if ch.attrib.get("rel", "alternate") == "alternate":
+                        row["link"] = ch.attrib["href"]
+                elif (ch.text or "").strip():
+                    row["link"] = ch.text.strip()
+            elif n in ("pubDate", "published", "updated", "date") and not row["date"]:
+                row["date"] = (ch.text or "").strip()
+            elif n in ("description", "summary") and not row["desc"]:
+                row["desc"] = "".join(ch.itertext())
+        if row["title"] and row["link"]:
+            items.append(row)
+    return items
+
+
+def classify(text: str, hint: str = "") -> str:
+    t = norm(text)
+    for cat, terms in CATEGORY_RULES:
+        if any(term in t for term in terms):
+            return cat
+    return hint or DEFAULT_CATEGORY
+
+
+def relevant(text: str, keywords) -> bool:
+    t = norm(text)
+    return any(k in t for k in keywords)
+
+
+def pexels_photo(category: str, seed: str, queries: dict, cache: dict, key: str):
+    """Escolhe uma foto do Pexels por categoria (licença gratuita). Retorna dict ou None."""
+    q = queries.get(category) or queries.get("default")
+    if not q:
+        return None
+    entry = cache.get(category) or {}
+    age_ok = entry.get("at") and (time.time() - entry["at"]) < 14 * 86400
+    if not (entry.get("photos") and age_ok):
+        try:
+            url = "https://api.pexels.com/v1/search?" + urllib.parse.urlencode(
+                {"query": q, "per_page": 30, "orientation": "landscape", "locale": "pt-BR"})
+            req = urllib.request.Request(url, headers={"Authorization": key, "User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            entry = {"at": time.time(), "photos": [{
+                "url": p["src"]["large"], "credit": p.get("photographer", ""),
+                "credit_url": p.get("photographer_url", ""), "page": p.get("url", ""),
+                "alt": p.get("alt", "")} for p in data.get("photos", [])]}
+            cache[category] = entry
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! Pexels falhou ({category}): {e}")
+            return None
+    photos = entry.get("photos") or []
+    if not photos:
+        return None
+    pick = photos[int(hashlib.sha1(seed.encode()).hexdigest(), 16) % len(photos)]
+    return {"url": pick["url"], "credit": pick["credit"], "credit_url": pick["credit_url"],
+            "page": pick["page"], "provider": "Pexels", "alt": pick.get("alt", "")}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--sources", default=str(SOURCES))
+    args = ap.parse_args()
+
+    cfg = json.loads(Path(args.sources).read_text(encoding="utf-8"))
+    keywords = [norm(k) for k in cfg.get("keywords", [])]
+    now = dt.datetime.now(dt.timezone.utc)
+    max_age = dt.timedelta(days=cfg.get("max_age_days", 30))
+    NEWS_DIR.mkdir(parents=True, exist_ok=True)
+
+    existing = {}
+    for f in NEWS_DIR.glob("*.json"):
+        try:
+            n = json.loads(f.read_text(encoding="utf-8"))
+            existing[n["id"]] = (f, n)
+        except Exception:
+            pass
+    seen_titles = {norm(n["title"]) for _, n in existing.values()}
+
+    new_items, report = [], []
+    for src in cfg["sources"]:
+        name = src["name"]
+        feeds = [src["feed"]] if src.get("feed") else discover_feeds(src["page"])
+        items, used = [], None
+        for fu in feeds:
+            try:
+                data, _ = http_get(fu, accept="application/rss+xml, application/atom+xml, application/xml, text/xml")
+                items = parse_feed(data)
+                if items:
+                    used = fu
+                    break
+            except Exception as e:  # noqa: BLE001
+                print(f"  - {name}: {fu} -> {type(e).__name__}: {str(e)[:80]}")
+        if not items:
+            report.append(f"{name}: SEM FEED UTILIZÁVEL")
+            continue
+        kept = 0
+        for it in items:
+            published = parse_date(it["date"]) or now
+            if now - published > max_age:
+                continue
+            url = it["link"].strip()
+            nid = hashlib.sha1(url.encode()).hexdigest()[:12]
+            if nid in existing or norm(it["title"]) in seen_titles:
+                continue
+            summary = "" if src.get("title_only") else truncate(clean_text(it["desc"]))
+            blob = f"{it['title']} {summary}"
+            if src.get("filter", True) and not relevant(blob, keywords):
+                continue
+            category = classify(blob, src.get("category_hint", ""))
+            new_items.append({
+                "id": nid, "slug": f"{slugify(it['title'])}-{nid[:6]}", "title": it["title"], "url": url,
+                "source": name, "published": published.isoformat(), "fetched": now.isoformat(),
+                "category": category, "summary": summary, "image": None,
+                "license": src.get("license", "")})
+            seen_titles.add(norm(it["title"]))
+            kept += 1
+        report.append(f"{name}: {len(items)} itens no feed ({used}) -> {kept} novos relevantes")
+        time.sleep(1)
+
+    new_items.sort(key=lambda n: n["published"], reverse=True)
+    new_items = new_items[: cfg.get("max_new_per_run", 60)]
+
+    key = os.environ.get("PEXELS_API_KEY", "").strip()
+    if key and new_items:
+        queries = SITE.get("news_image_queries", {})
+        cache = json.loads(IMG_CACHE.read_text(encoding="utf-8")) if IMG_CACHE.exists() else {}
+        for n in new_items:
+            n["image"] = pexels_photo(n["category"], n["id"], queries, cache, key)
+        if not args.dry_run:
+            IMG_CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+
+    print("\n".join(report))
+    print(f"Total de notícias novas: {len(new_items)}")
+    if args.dry_run:
+        for n in new_items[:15]:
+            print(f"  [{n['category']}] {n['source']}: {n['title'][:90]}")
+        return 0
+
+    for n in new_items:
+        (NEWS_DIR / f"{n['published'][:10]}-{n['id']}.json").write_text(
+            json.dumps(n, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # Remove notícias antigas
+    keep = dt.timedelta(days=cfg.get("keep_days", 150))
+    removed = 0
+    for f in NEWS_DIR.glob("*.json"):
+        try:
+            n = json.loads(f.read_text(encoding="utf-8"))
+            if now - dt.datetime.fromisoformat(n["published"]) > keep:
+                f.unlink()
+                removed += 1
+        except Exception:
+            pass
+    if removed:
+        print(f"Removidas por idade: {removed}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

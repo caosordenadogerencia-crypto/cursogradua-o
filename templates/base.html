@@ -20,17 +20,18 @@
 <body>
 <div id="progress" aria-hidden="true"></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="topbar"><div class="topbar-in"><span>{{today_label}}</span><span class="topbar-tag">Notícias de pós-graduação</span></div></div>
 <header class="site-header">
-<a class="brand" href="/"><span class="brand-mark" aria-hidden="true">P</span><span>{{site_name}}</span></a>
-<nav class="nav" aria-label="Principal"><a href="/guias/">Guias</a><a href="/sobre/">Sobre</a></nav>
+<a class="brand" href="/"><span class="brand-mark" aria-hidden="true">R</span><span>{{site_name}}</span></a>
 </header>
+<nav class="nav" aria-label="Principal"><div class="nav-in">{{nav}}</div></nav>
 <main id="conteudo">
 {{content}}
 </main>
 <footer class="site-footer">
 <p class="foot-brand"><strong>{{site_name}}</strong> · {{tagline}}</p>
 <p>{{footer_note}}</p>
-<p class="foot-links"><a href="/guias/">Guias</a> · <a href="/sobre/">Sobre</a> · <a href="/divulgacao/">Divulgação de afiliados</a> · <a href="/privacidade/">Privacidade</a> · <a href="/rss.xml">RSS</a></p>
+<p class="foot-links"><a href="/guias/">Guias</a> · <a href="/sobre/">Sobre</a> · <a href="/politica-editorial/">Política editorial</a> · <a href="/divulgacao/">Publicidade</a> · <a href="/privacidade/">Privacidade</a> · <a href="/rss.xml">RSS</a></p>
 <p class="fine">© {{year}} {{site_name}}</p>
 </footer>
 {{body_end}}

@@ -54,6 +54,17 @@ O código já está pronto e fica **desligado** até você preencher dois campos
 4. No GA4, vincule o Search Console (Admin > Vínculos de produtos > Search Console).
 5. Depois de publicar, teste: abra o site, aceite os cookies e veja o evento em tempo real no GA4 (Relatórios > Tempo real).
 
+## Notícias (portal)
+O site funciona como portal de notícias de pós-graduação, com os guias de conversão no meio da home.
+
+- **Coleta automática:** `scripts/fetch_news.py` lê feeds públicos (lista em `news_sources.json`) a cada 4 horas pelo GitHub Actions e grava em `content/news/*.json`. Guarda só **título, trecho do feed e link da fonte**, com atribuição. Não copia a matéria inteira nem imagens.
+- **Filtro e categorias:** palavras-chave de pós-graduação filtram o que entra, e regras classificam em Bolsas, Editais, Mestrado, Doutorado, Política, Pesquisa e Carreira.
+- **Imagens:** capas geradas pelo site. Para fotos, crie uma chave gratuita no Pexels (pexels.com/api) e salve como secret `PEXELS_API_KEY` no GitHub; as fotos passam a ter crédito ao autor. Não use imagens de buscadores ou de outros sites.
+- **Indexação:** `news_indexable` em `site.json` ("auto" indexa só notícias com trecho de pelo menos 120 caracteres; `true` indexa todas; `false` nenhuma).
+- **Fontes:** em `news_sources.json`, cada fonte pode ter `feed` (URL do RSS) ou `page` (o script procura o feed na página). `title_only: true` grava só título e link (para licenças restritivas). Respeite os termos de cada fonte.
+- Teste local: `python scripts/fetch_news.py --dry-run`.
+- Publicidade: os botões de produtos continuam identificados como **Publicidade** (link de afiliado), como exigem a lei e as regras da Hotmart.
+
 ## Rodar localmente
 ```bash
 pip install markdown pyyaml

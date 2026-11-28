@@ -1,10 +1,10 @@
 {
-  "name": "Proficiência na Pós",
-  "tagline": "Guias diretos para entender a prova de proficiência, estudar com método e confirmar o que o seu programa aceita",
-  "home_title_suffix": "prova de proficiência em inglês para mestrado e doutorado",
-  "about": "O Proficiência na Pós reúne guias práticos para quem precisa comprovar proficiência em leitura de língua estrangeira no mestrado ou no doutorado: como funcionam as provas, como estudar com pouco tempo e como verificar as regras do seu programa. Nosso conteúdo é informativo e independente. Cada programa de pós-graduação define as suas próprias exigências, por isso confirme sempre o edital e o regulamento do seu curso.",
-  "disclaimer": "Conteúdo informativo, sem garantia de aprovação ou de aceitação de certificados. Cada programa de pós-graduação define as suas regras: confirme no edital e com a coordenação do seu curso.",
-  "llms_description": "Site editorial em português sobre provas de proficiência em línguas estrangeiras para mestrado e doutorado: formato das provas, estratégias de leitura, planos de estudo e como verificar as regras do programa.",
+  "name": "Radar Pós",
+  "tagline": "Notícias de pós-graduação, mestrado, doutorado, bolsas e editais, e guias para passar na prova de proficiência",
+  "home_title_suffix": "notícias de pós-graduação, mestrado e doutorado",
+  "about": "O Radar Pós reúne as notícias mais recentes sobre pós-graduação, mestrado, doutorado, bolsas e editais, sempre com link para a fonte, e publica guias práticos para quem precisa passar na prova de proficiência. Nosso conteúdo é informativo e independente: cada programa de pós-graduação define as suas próprias exigências, por isso confirme sempre o edital e o regulamento do seu curso.",
+  "disclaimer": "Conteúdo informativo. As notícias são resumos com link para a fonte. Cada programa de pós-graduação define as suas regras: confirme no edital e com a coordenação do seu curso.",
+  "llms_description": "Portal em português com notícias de pós-graduação (mestrado, doutorado, bolsas, editais e política de pesquisa) e guias sobre provas de proficiência em línguas.",
   "domain": "https://extremedoctors.com.br",
   "lang": "pt-BR",
   "author": "Equipe Proficiência na Pós",
@@ -88,5 +88,73 @@
       "title": "Reprovei. E agora?",
       "text": "Um passo a passo para ajustar a rota."
     }
-  ]
+  ],
+  "news_categories": [
+    {
+      "slug": "bolsas-fomento",
+      "name": "Bolsas e fomento",
+      "emoji": "💰",
+      "hue": 42,
+      "desc": "Bolsas, auxílios e chamadas de fomento à pesquisa."
+    },
+    {
+      "slug": "editais-selecoes",
+      "name": "Editais e seleções",
+      "emoji": "📢",
+      "hue": 12,
+      "desc": "Processos seletivos, inscrições e chamadas abertas."
+    },
+    {
+      "slug": "mestrado",
+      "name": "Mestrado",
+      "emoji": "🎓",
+      "hue": 225,
+      "desc": "Notícias para quem faz ou quer fazer mestrado."
+    },
+    {
+      "slug": "doutorado",
+      "name": "Doutorado",
+      "emoji": "🧑‍🎓",
+      "hue": 270,
+      "desc": "Notícias para quem faz ou quer fazer doutorado."
+    },
+    {
+      "slug": "politica-avaliacao",
+      "name": "Política e avaliação",
+      "emoji": "🏛️",
+      "hue": 200,
+      "desc": "CAPES, MEC, avaliação quadrienal e regras da pós-graduação."
+    },
+    {
+      "slug": "pesquisa-ciencia",
+      "name": "Pesquisa e ciência",
+      "emoji": "🔬",
+      "hue": 160,
+      "desc": "Estudos e descobertas de pesquisadores brasileiros."
+    },
+    {
+      "slug": "carreira",
+      "name": "Carreira acadêmica",
+      "emoji": "🧭",
+      "hue": 100,
+      "desc": "Mercado, docência e trajetória acadêmica."
+    }
+  ],
+  "news_guides_default": [
+    "prova-de-proficiencia-ingles-mestrado-doutorado",
+    "como-passar-prova-proficiencia-ingles",
+    "curso-proficiencia-ingles-mestrado-vale-a-pena",
+    "certificado-proficiencia-aceito-programa-pos"
+  ],
+  "news_indexable": "auto",
+  "news_image_queries": {
+    "default": "university students campus",
+    "bolsas-fomento": "scholarship student university",
+    "editais-selecoes": "students applying university",
+    "mestrado": "master degree student library",
+    "doutorado": "phd researcher laboratory",
+    "politica-avaliacao": "government education building",
+    "pesquisa-ciencia": "scientist laboratory research",
+    "carreira": "professor classroom university"
+  }
 }
