@@ -296,8 +296,9 @@ def ad_banner(site: dict, slot: str, kind: str) -> str:
         return ""
     e = html.escape
     img = "espanhol" if "espanhol" in sl.get("produto", "") else "ingles"
+    ext = "jpg" if (STATIC / "ads" / f"{img}.jpg").exists() else "svg"
     return (f'<aside class="ad ad-{kind}" aria-label="Publicidade"><span class="ad-label">Publicidade</span>'
-            f'<img class="ad-img" src="/ads/{img}.svg" alt="" width="600" height="400" loading="lazy">'
+            f'<img class="ad-img" src="/ads/{img}.{ext}" alt="" width="600" height="400" loading="lazy">'
             f'<div class="ad-body"><span class="ad-eyebrow">{e(sl.get("eyebrow", ""))}</span><strong class="ad-title">{e(sl.get("title", ""))}</strong>'
             f'<span class="ad-text">{e(sl.get("text", ""))}</span>'
             f'<a class="ad-btn" href="{e(url)}" rel="sponsored nofollow noopener" target="_blank" '

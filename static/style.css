@@ -246,3 +246,9 @@ summary::-webkit-details-marker{display:none}summary::after{content:"+";font-wei
 .ad-sq .ad-body{padding:14px 18px 18px}
 .ad-label{z-index:2;background:rgba(0,0,0,.45);padding:4px 7px;border-radius:4px;opacity:1}
 @media (max-width:560px){.ad-wide{flex-direction:column}.ad-wide .ad-img{order:0;width:100%;max-width:none;aspect-ratio:3/2}}
+
+/* correção de contraste: fundo fixo escuro, independente do tema */
+.ad{background:linear-gradient(135deg,#0f2a6b,#1d3557)!important;color:#fff!important}
+.ad .ad-title,.ad .ad-text,.ad .ad-eyebrow{color:#fff}
+.ad .ad-eyebrow{color:#ffd166}
+.ad-img{background:#0f2a6b}
