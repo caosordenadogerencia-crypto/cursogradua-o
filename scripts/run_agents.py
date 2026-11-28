@@ -77,15 +77,25 @@ def run_seo():
     inv = inventory(); ov = json.loads(rd("content/seo_overrides.json", "{}") or "{}")
     pend = [i for i in inv if ov.get(i["slug"], {}).get("status") not in ("aprovado", "proposto")]
     msg = f"Data: {today()}\nRelatório do analista:\n{rd('reports/analista-latest.md')[:3000]}\nPáginas sem proposta ainda:\n{json.dumps(pend[:40], ensure_ascii=False)}"
-    res = jparse(llm(rd("agents/seo.md"), msg, 3000))
-    valid = {i["slug"] for i in inv}; n = 0
+    raw = llm(rd("agents/seo.md"), msg, 4000)
+    try:
+        res = jparse(raw)
+    except Exception as e:  # noqa: BLE001
+        res = {}; raw = f"[JSON inválido: {e}] " + raw
+    valid = {i["slug"] for i in inv}; n = 0; rej = []
     for p in res.get("propostas", [])[:12]:
         s, t, d = p.get("slug"), (p.get("title") or "").strip(), (p.get("description") or "").strip()
-        if s in valid and 10 <= len(t) <= 60 and 110 <= len(d) <= 155 and not BANNED.search(t + " " + d):
-            ov[s] = {"title": t, "description": d, "status": "proposto", "motivo": p.get("motivo", "")[:200], "at": today()}; n += 1
+        why = ("slug desconhecido" if s not in valid else f"título {len(t)} car." if not 10 <= len(t) <= 60
+               else f"descrição {len(d)} car." if not 110 <= len(d) <= 155 else "termo proibido" if BANNED.search(t + " " + d) else "")
+        if why:
+            rej.append(f"{s}: {why}"); continue
+        ov[s] = {"title": t, "description": d, "status": "proposto", "motivo": p.get("motivo", "")[:200], "at": today()}; n += 1
     wr("content/seo_overrides.json", json.dumps(ov, ensure_ascii=False, indent=1))
     obs = "\n".join(f"- {o}" for o in res.get("observacoes", []))
-    wr("reports/seo-latest.md", f"# Especialista em SEO — {today()}\n\n{n} proposta(s) válida(s) registrada(s).\n\n## Observações\n{obs}\n")
+    extra = ("\n## Descartadas pelas regras automáticas\n" + "\n".join(f"- {r}" for r in rej) + "\n") if rej else ""
+    if n == 0 and not res.get("propostas"):
+        extra += f"\n## Resposta bruta (início)\n```\n{raw[:600]}\n```\n"
+    wr("reports/seo-latest.md", f"# Especialista em SEO — {today()}\n\n{n} proposta(s) válida(s) registrada(s).\n\n## Observações\n{obs}\n{extra}")
 
 def run_gerente():
     ov = json.loads(rd("content/seo_overrides.json", "{}") or "{}")
