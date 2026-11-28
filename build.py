@@ -350,6 +350,8 @@ def build(preview: bool):
     for n in news:
         n["cat"] = cat_by.get(n.get("category"), default_cat)
     cats_live = [c for c in cats if any(n.get("category") == c["slug"] for n in news)] or cats
+    photo_credit = ('<p class="fine">Fotos das notícias por <a href="https://www.pexels.com" target="_blank" rel="noopener nofollow">Pexels</a>, '
+                    'com crédito aos fotógrafos nas páginas.</p>') if any((n.get("image") or {}).get("provider") == "Pexels" for n in news) else ""
     nav_html = "".join(f'<a href="/noticias/{c["slug"]}/">{html.escape(c["name"])}</a>' for c in cats_live[:6]) \
         + '<a href="/guias/" class="nav-strong">Guias</a><a href="/sobre/">Sobre</a>'
     indexable_mode = site.get("news_indexable", "auto")
@@ -426,6 +428,7 @@ def build(preview: bool):
             "head_extra": head_extra,
             "body_end": body_end,
             "nav": nav_html,
+            "photo_credit": photo_credit,
             "tagline_short": html.escape(site.get("tagline_short", "Notícias de pós-graduação, mestrado e doutorado")),
             "today_label": today_label(today),
         })
