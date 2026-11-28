@@ -11,9 +11,9 @@
   "image": null,
   "license": "",
   "body": [
-    "A professora Grace Marcon Dal Sasso, vinculada ao Programa de Pós-Graduação em Informática em Saúde da Universidade Federal de Santa Catarina (UFSC), desenvolveu o HAC (Human–AI Competence Evidence Agent), um protótipo voltado a identificar evidências de aprendizagem em atividades realizadas com inteligência artificial.",
-    "Segundo a UFSC, a ferramenta busca auxiliar docentes nesse processo."
+    "A professora Grace Marcon Dal Sasso, vinculada ao Programa de Pós-Graduação em Informática em Saúde da Universidade Federal de Santa Catarina (UFSC), desenvolveu o HAC (Human–AI Competence Evidence Agent), segundo a instituição.",
+    "O protótipo busca auxiliar docentes na identificação de evidências de aprendizagem em atividades que envolvem o uso de inteligência artificial."
   ],
-  "bridge_lead": "Se você pretende ingressar em um mestrado ou doutorado, vale lembrar que muitos programas pedem comprovação de proficiência em língua estrangeira, com regras definidas por cada um.",
-  "enrich_v": 2
+  "bridge_lead": "Quem pensa em seguir para o mestrado ou o doutorado deve lembrar que muitos programas pedem comprovação de proficiência em língua estrangeira, e cada um define suas próprias regras.",
+  "enrich_v": 3
 }
