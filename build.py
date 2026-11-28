@@ -435,6 +435,7 @@ def build(preview: bool):
             "body_end": body_end,
             "nav": nav_html,
             "photo_credit": photo_credit,
+            "affiliate_note": html.escape(site.get("affiliate_note", "")),
             "tagline_short": html.escape(site.get("tagline_short", "Notícias de pós-graduação, mestrado e doutorado")),
             "today_label": today_label(today),
         })
