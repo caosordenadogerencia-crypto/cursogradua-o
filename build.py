@@ -396,7 +396,14 @@ def build(preview: bool):
             return True
         if indexable_mode is False or indexable_mode == "false":
             return False
-        return len(n.get("summary", "")) >= 120
+        # Qualidade antes de quantidade: só entra no Google a notícia útil (editais, bolsas, regras) com texto suficiente
+        if n.get("category") not in ("editais-selecoes", "bolsas-fomento", "mestrado", "doutorado", "politica-avaliacao"):
+            return False
+        low = re.compile(r"em[eé]rit|homenag|solene|cerim[oô]nia|honoris|men[cç][aã]o honrosa|premi|concurso|feira|lan[cç]a s[eé]rie|evento|encontro", re.I)
+        if low.search(n.get("title", "")):
+            return False
+        txt = " ".join(n.get("body") or []) or n.get("summary", "")
+        return len(txt) >= 120
 
     def cat_chip(c) -> str:
         return f'<span class="kicker" style="--h:{c["hue"]}">{html.escape(c["name"])}</span>'
