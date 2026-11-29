@@ -1,33 +1,33 @@
-# Analista de Dados — 2026-11-28
+# Analista de Dados — 2026-11-29
 
-# Análise Radar Pós: 28/11/2026
+# Radar Pós: análise de 29/11/2026
 
-**⚠️ Sem métricas reais:** o GA4 não está conectado. Não há dados de tráfego, cliques em afiliados/banners nem queda por página. Abaixo, só o que o inventário mostra (39 páginas; a lista recebida está cortada nos guias, então a leitura é parcial).
+**Aviso:** o GA4 não está conectado, então não há dados de tráfego, cliques em afiliados/banners nem queda por página. Tudo abaixo vem apenas do inventário. Não há números de desempenho, e qualquer leitura sobre audiência é hipótese.
 
-## FATO (inventário)
+## O que o inventário mostra (FATO)
 
-- **Notícias (20 listadas, 09 a 28/11):**
-  - **pesquisa-ciencia:** 11 (maior volume)
-  - **editais-selecoes:** 3 (UFSC ×2, USP)
-  - **doutorado:** 3
-  - **carreira:** 2
-  - **politica-avaliacao:** 1
-- **Fontes:** UFSC lidera (cerca de 8), seguida de Agência Bori (5) e UFRJ (3). Há concentração em poucas fontes.
-- **Temas recorrentes:** títulos de professor emérito (UFRJ ×2, UnB), seleções de mestrado/doutorado, IA na pesquisa e no ensino, estudos sobre cotas e racismo no ensino superior.
-- **Guias (cerca de 10 visíveis):** quase todos giram em torno de **proficiência em inglês** (prova, estudo, cursos, certificado, falsos cognatos, conectivos, prazo). O cluster é coeso, mas não há guias visíveis de outros temas.
-- **Guias com perfil comercial:** "Curso de proficiência vale a pena?", "Melhores cursos de inglês instrumental" e "Certificado de proficiência". São os candidatos naturais a links de afiliado/banners.
+- **Notícias (21 listadas, de 09 a 28/11):** concentram-se em `pesquisa-ciencia` (cerca de 12), seguida por `editais-selecoes` (3), `doutorado` (3), `carreira` (2) e `politica-avaliacao` (1).
+- **Fontes:** UFSC lidera (cerca de 7), seguida por Agência Bori (5) e UFRJ (3). Há dependência de poucas fontes.
+- **Temas recorrentes:** títulos de professor emérito (UFRJ ×2, UnB), IA (UFSC, Bori), cotas e permanência no ensino superior (Bori) e seleções de mestrado/doutorado (UFSC, UFPR, USP).
+- **Guias (cerca de 10 visíveis, lista truncada):** quase todos sobre proficiência em inglês e leitura acadêmica. Há dois de intenção comercial: "Curso de proficiência: vale a pena?" e "Melhores cursos de inglês instrumental".
+- **Lacunas:** não há guias visíveis sobre seleção de pós, bolsas, projeto de pesquisa, carta de intenção ou currículo Lattes. A lista truncada pode esconder alguns.
 
-## HIPÓTESES (a validar no GA4)
+## Hipóteses (não verificadas)
 
-- Editais de seleção tendem a ter busca com prazo e intenção clara, então podem ser a editoria de maior retorno. Hoje têm só 3 notícias.
-- Os guias de curso e certificado provavelmente concentram os cliques em afiliados. Os guias de técnica (falsos cognatos, conectivos) alimentam o funil.
-- Notícias de pesquisa-ciencia podem gerar audiência, mas com baixa conversão comercial.
-- Matérias de "professor emérito" são institucionais e de nicho; provavelmente rendem pouco.
+- Editais e seleções com prazo tendem a ter mais busca e utilidade imediata do que notícias institucionais de homenagens.
+- Os guias comparativos de cursos provavelmente são os que mais levam a cliques em afiliados, e as notícias de edital podem alimentar esses guias.
+- Sem dados, não dá para afirmar queda ou alta em nenhuma editoria.
+
+## Recomendações
+
+**Cobrir mais:** editais e seleções com ingresso em 2027, bolsas, avaliação CAPES e cotas/permanência.
+**Cortar ou reduzir:** homenagens e títulos honoríficos, premiações isoladas e eventos locais sem utilidade para quem quer ingressar na pós.
+**Guias a escrever primeiro:** (1) como se preparar para seleção de mestrado/doutorado, (2) projeto de pesquisa e carta de intenção, (3) bolsas CAPES/CNPq/FAPs.
 
 ## Ações para a redação
 
-1. **Conectar o GA4** e configurar eventos de clique em afiliado/banner. Sem isso, qualquer priorização é palpite.
-2. **Ampliar editais-selecoes** (mestrado/doutorado com prazo aberto), ligando cada nota ao guia de proficiência e ao de prazo no regulamento.
-3. **Reduzir pautas institucionais** (títulos de emérito, premiações locais) a favor de pautas com utilidade prática para candidatos à pós.
-4. **Guias a escrever primeiro:** os de fundo de funil (comparativo de cursos, certificado aceito, prazo) com CTA claro; depois diversificar para outros temas (bolsas, projeto de pesquisa, carta de intenção).
-5. **Diversificar fontes** além de UFSC, Bori e UFRJ, incluindo FAPESP, CAPES e CNPq.
+1. **Conectar o GA4** com urgência, incluindo eventos de clique em afiliado e banner.
+2. **Priorizar editais** com prazo, com link interno para os guias de proficiência.
+3. **Diversificar fontes** além de UFSC, Bori e UFRJ (CAPES, CNPq, FAPs, outras federais).
+4. **Reduzir notícias honoríficas** e substituí-las por pautas de utilidade prática.
+5. **Criar os três guias** acima e inserir chamadas cruzadas nas notícias de edital.

@@ -94,5 +94,101 @@
   "motivo": "Esta é a página principal do cluster e o título atual tem mais de 70 caracteres. A descrição atual passa de 155 caracteres e foi encurtada sem mudar o sentido.",
   "at": "2026-11-28",
   "decisao": "Título com cerca de 53 caracteres e descrição encurtada para cerca de 143. Fica com o termo genérico, sem canibalizar os outros guias."
+ },
+ "estudo-mostra-que-85-5-se-dizem-adaptados-a-inseguranca-mas-medo-da-vi-8ea993": {
+  "title": "85,5% se dizem adaptados à insegurança, mostra estudo",
+  "description": "Segundo a Agência Bori, estudo mostra que 85,5% se dizem adaptados à insegurança, mas o medo da violência restringe a liberdade nas ruas.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e seria cortado na busca. A nova versão põe o dado e o assunto no começo, o que ajuda no Discover. A descrição cita a fonte e fica dentro do limite.",
+  "at": "2026-11-29",
+  "decisao": "Título com 53 caracteres e descrição com cerca de 137. Cita a fonte, sem promessa nem clickbait."
+ },
+ "crianca-herdou-de-doador-de-semen-variante-ligada-a-cancer-pesquisador-902368": {
+  "title": "Variante ligada a câncer herdada de doador de sêmen",
+  "description": "Segundo a Agência Bori, pesquisadores pedem que a triagem de doadores de sêmen considere variantes regionais, a partir do caso de uma criança.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 100 caracteres. A versão curta mantém o fato central e as palavras-chave (variante, câncer, doador de sêmen), sem sensacionalismo.",
+  "at": "2026-11-29",
+  "decisao": "Título com 51 caracteres e descrição com cerca de 142. Factual, sem sensacionalismo."
+ },
+ "avanco-da-ia-exige-novos-direitos-para-proteger-o-pensamento-humano-de-e8b984": {
+  "title": "IA exige novos direitos para proteger o pensamento humano",
+  "description": "Pesquisadores defendem, segundo a Agência Bori, que o avanço da inteligência artificial exige novos direitos para proteger o pensamento humano.",
+  "status": "aprovado",
+  "motivo": "O título cabe em 57 caracteres e começa pelo assunto principal (IA). A descrição ganha a expressão \"inteligência artificial\" por extenso, que melhora a busca.",
+  "at": "2026-11-29",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 144. A descrição atribui a tese aos pesquisadores."
+ },
+ "pesquisa-da-ufsc-e-premiada-em-conferencia-internacional-sobre-intelig-d75861": {
+  "title": "Pesquisa da UFSC ganha prêmio de melhor artigo na AIMEDIA",
+  "description": "Pesquisadores do Lemme, ligado ao Programa de Pós-Graduação em Design da UFSC, receberam o Best Paper Award na conferência AIMEDIA 2026.",
+  "status": "aprovado",
+  "motivo": "O título cita a instituição, o prêmio e o evento, que são os termos pesquisáveis. A descrição inclui o programa de pós-graduação, o que reforça a relevância para o público de pós.",
+  "at": "2026-11-29",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 136. Os termos pesquisáveis estão claros e não há dado inventado."
+ },
+ "professora-da-ufsc-desenvolve-prototipo-que-identifica-evidencias-de-a-5809b7": {
+  "title": "Protótipo da UFSC busca evidências de aprendizagem com IA",
+  "description": "A professora Grace Marcon Dal Sasso, da UFSC, desenvolveu o HAC, protótipo que identifica evidências de aprendizagem em atividades com IA.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 90 caracteres. A versão nova mantém IA, aprendizagem e UFSC, que são temas com boa chance de Discover. A descrição nomeia a pesquisadora e o protótipo.",
+  "at": "2026-11-29",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 136. Nomeia a pesquisadora e o protótipo, sem exagero."
+ },
+ "feira-grafica-1a-pagina-promove-a-interseccao-entre-a-comunicacao-e-a-5c530e": {
+  "title": "Feira Gráfica 1ª Página aproxima comunicação e arte na UFSM",
+  "description": "A UFSM realizou a primeira edição da Feira Gráfica 1ª Página, que reuniu artistas, estudantes e pesquisadores ao longo de dois dias.",
+  "status": "aprovado",
+  "motivo": "O título original tem cerca de 80 caracteres e seria truncado. A versão nova cabe em 58 e mantém o nome do evento e a instituição. A descrição só usa o que está no resumo.",
+  "at": "2026-11-29",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 132. Está dentro do limite e usa só o que consta no resumo."
+ },
+ "pesquisador-da-ufsc-e-mencao-honrosa-no-premio-mercosul-de-ciencia-tec-8cf0b2": {
+  "title": "UFSC: pesquisador tem menção honrosa no Prêmio Mercosul",
+  "description": "Guilherme Fidelis Peixer, pós-doutorando em Engenharia Mecânica da UFSC, recebeu menção honrosa na categoria Jovem Pesquisador do 19º Prêmio Mercosul.",
+  "status": "aprovado",
+  "motivo": "O título original passa do limite. A versão nova tem 54 caracteres e traz instituição e prêmio. A descrição acrescenta o nome, a área e a categoria.",
+  "at": "2026-11-29",
+  "decisao": "Título com 55 caracteres e descrição com cerca de 149, abaixo de 155. Informações objetivas."
+ },
+ "grupo-de-pesquisa-da-ufsc-e-portal-catarinas-lancam-serie-de-videos-pa-7ec4eb": {
+  "title": "UFSC e Portal Catarinas lançam série sobre desinformação",
+  "description": "O grupo Transverso, do PPG em Jornalismo da UFSC, e o Portal Catarinas lançaram série de vídeos para combater a desinformação sobre gênero.",
+  "status": "aprovado",
+  "motivo": "O título original é longo demais. A nova versão foca em desinformação, tema forte, e a descrição completa o contexto com gênero e a ligação com a pós-graduação em Jornalismo.",
+  "at": "2026-11-29",
+  "decisao": "Título com 56 caracteres e descrição com cerca de 138. Sem promessa e sem clickbait."
+ },
+ "conectivos-ingles-leitura-academica": {
+  "title": "Conectivos em inglês: however, whereas e although no texto",
+  "description": "Guia dos conectivos mais comuns em textos acadêmicos em inglês, por função (contraste, causa, concessão, adição), com exemplos para a leitura.",
+  "status": "aprovado",
+  "motivo": "O título atual tem 77 caracteres e perde o final na busca. A nova versão cabe em 58 e mantém os exemplos de conectivos como palavras-chave.",
+  "at": "2026-11-29",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 140. Descreve o conteúdo do guia sem prometer resultado."
+ },
+ "proficiencia-espanhol-mestrado": {
+  "title": "Proficiência em espanhol no mestrado: prova e preparação",
+  "description": "Como costuma ser a prova de proficiência em espanhol no mestrado e no doutorado, com falsos amigos, plano de estudo e o que confirmar no regulamento.",
+  "status": "aprovado",
+  "motivo": "O título atual tem cerca de 80 caracteres. A nova versão cabe no limite, mantém a palavra-chave principal e preserva o aviso de conferir o regulamento.",
+  "at": "2026-11-29",
+  "decisao": "Título com 56 caracteres e descrição com cerca de 150. Mantém o aviso de conferir o regulamento."
+ },
+ "tradutor-ia-estudar-leitura-ingles": {
+  "title": "Tradutor e IA para ler em inglês: o que ajuda e atrapalha",
+  "description": "Veja como usar tradutores e ferramentas de IA para estudar leitura em inglês sem criar dependência: o que ajuda, o que atrapalha e um método seguro.",
+  "status": "aprovado",
+  "motivo": "O título atual passa de 70 caracteres. A versão nova tem 57, mantém IA e tradutor (termos em alta) e traz o benefício de forma clara, sem promessa.",
+  "at": "2026-11-29",
+  "decisao": "Título com 56 caracteres e descrição com cerca de 148. Equilibrado, sem promessa de resultado."
+ },
+ "reprovei-proficiencia-ingles-o-que-fazer": {
+  "title": "Reprovei na proficiência em inglês: o que fazer agora",
+  "description": "Reprovou na proficiência? Veja um passo a passo para entender o regulamento, descobrir onde errou, montar novo plano e decidir se vale pedir ajuda.",
+  "status": "aprovado",
+  "motivo": "O título atual tem 62 caracteres e seria cortado. A nova versão cabe em 54 e mantém a intenção de busca de quem reprovou, sem prometer resultado.",
+  "at": "2026-11-29",
+  "decisao": "Título com 53 caracteres e descrição com cerca de 149. Atende a intenção de busca sem prometer aprovação."
  }
 }
