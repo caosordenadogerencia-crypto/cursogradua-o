@@ -190,5 +190,101 @@
   "motivo": "O título atual tem 62 caracteres e seria cortado. A nova versão cabe em 54 e mantém a intenção de busca de quem reprovou, sem prometer resultado.",
   "at": "2026-11-29",
   "decisao": "Título com 53 caracteres e descrição com cerca de 149. Atende a intenção de busca sem prometer aprovação."
+ },
+ "tupancireta-especialistas-da-ufsm-analisam-fenomeno-que-causou-destrui-9fc7b7": {
+  "title": "Tupanciretã: UFSM analisa fenômeno que causou destruição",
+  "description": "Especialistas da UFSM analisam o fenômeno que provocou destruição em Tupanciretã e alertam que condições para eventos severos devem continuar no verão.",
+  "status": "aprovado",
+  "motivo": "Assunto principal no começo do título, sem truncar, com título e resumo claros. É a nota com mais chance de Discover do lote, por ser factual e de interesse público. A descrição fica dentro do limite ",
+  "at": "2026-11-30",
+  "decisao": "Título com 56 caracteres e descrição com 151, factuais e sem clickbait. Conferir se o alerta sobre o verão consta no texto da nota."
+ },
+ "encontro-discute-o-papel-da-ciencia-na-soberania-nacional-db49ac": {
+  "title": "Ciência e soberania nacional: encontro reúne Brasil e China",
+  "description": "Encontro da UFG discute o papel da ciência na soberania nacional e reúne jovens pesquisadores do Brasil e da China.",
+  "status": "aprovado",
+  "motivo": "O título antigo não tinha as palavras-chave de busca no começo. O novo abre com o tema e traz o ângulo Brasil-China, que é específico e tem potencial de Discover. Não cita datas, porque o evento já pa",
+  "at": "2026-11-30",
+  "decisao": "Título com 59 caracteres e descrição curta, com o tema no começo e sem promessa."
+ },
+ "ufrj-concede-titulo-de-professor-emerito-ao-historiador-joao-fragoso-ba4c10": {
+  "title": "João Fragoso recebe título de professor emérito da UFRJ",
+  "description": "A UFRJ concedeu o título de professor emérito ao historiador João Fragoso, em reconhecimento às contribuições aos estudos sobre o Brasil colonial.",
+  "status": "aprovado",
+  "motivo": "O nome do homenageado fica no começo, o que ajuda a busca por nome. A descrição inclui a área (história do Brasil colonial) para dar contexto. Chance de Discover baixa; o ganho é só em busca por nome.",
+  "at": "2026-11-30",
+  "decisao": "Título com 55 e descrição com 146 caracteres. O nome vem primeiro e não há promessa."
+ },
+ "ufrj-concede-titulo-de-professor-emerito-a-dani-gamerman-3d661f": {
+  "title": "Dani Gamerman recebe título de professor emérito da UFRJ",
+  "description": "A UFRJ concedeu o título de professor emérito a Dani Gamerman em sessão na Casa da Ciência, que celebrou o pioneirismo na pós-graduação em Estatística.",
+  "status": "aprovado",
+  "motivo": "O nome vem primeiro, e o título deixa de repetir o padrão idêntico ao da nota de Fragoso. A descrição traz o ângulo da pós-graduação em Estatística, que é o que interessa ao público do portal.",
+  "at": "2026-11-30",
+  "decisao": "Título com 56 e descrição com 152 caracteres. O nome diferencia da nota de Fragoso, mas a estrutura do título é a mesma."
+ },
+ "marcel-bursztyn-recebe-titulo-de-professor-emerito-da-unb-56fa3e": {
+  "title": "Marcel Bursztyn recebe título de Professor Emérito da UnB",
+  "description": "Marcel Bursztyn recebeu o título de Professor Emérito da UnB, em cerimônia que reconheceu seu papel na criação do Centro de Desenvolvimento Sustentável.",
+  "status": "aprovado",
+  "motivo": "O título atual já está dentro do limite e começa pelo nome, então foi mantido. A descrição passa a destacar a criação do Centro de Desenvolvimento Sustentável, o fato central da nota.",
+  "at": "2026-11-30",
+  "decisao": "Título com 57 e descrição com 152 caracteres, ambos dentro do limite. O destaque ao Centro de Desenvolvimento Sustentável é factual."
+ },
+ "certificado-proficiencia-aceito-programa-pos": {
+  "title": "Certificado de proficiência: seu programa aceita?",
+  "description": "Antes de pagar por um certificado de proficiência, veja como confirmar com a coordenação o que o seu programa de pós aceita, com modelo de e-mail.",
+  "status": "aprovado",
+  "motivo": "O título atual tinha cerca de 64 caracteres e seria cortado no Google. O novo cabe em 49 e mantém a palavra-chave no começo. A descrição estava boa e foi mantida. Não promete aceitação de certificado.",
+  "at": "2026-11-30",
+  "decisao": "Título com 49 e descrição com 148 caracteres. Não promete aceitação do certificado e orienta a confirmar com a coordenação."
+ },
+ "como-passar-prova-proficiencia-ingles": {
+  "title": "Prova de proficiência em inglês: estratégia de leitura",
+  "description": "Estratégias para a prova de proficiência em inglês: ler as questões primeiro, localizar respostas, entender frases longas e evitar armadilhas.",
+  "status": "aprovado",
+  "motivo": "O título atual passava de 60 caracteres e usava \"como passar\", que sugere resultado. O novo põe a palavra-chave principal no começo, em 54 caracteres. A descrição agora cita \"inglês\", que faltava.",
+  "at": "2026-11-30",
+  "decisao": "Título com 54 caracteres, sem 'como passar', e descrição com cerca de 140. Não promete resultado."
+ },
+ "falsos-cognatos-prova-proficiencia": {
+  "title": "Falsos cognatos na prova de proficiência em inglês",
+  "description": "Lista de falsos cognatos em inglês mais comuns em textos acadêmicos e provas de proficiência, com significado correto e exemplos.",
+  "status": "aprovado",
+  "motivo": "O título atual tinha cerca de 64 caracteres. O novo tem 50, é neutro (sem \"derrubam\") e inclui \"inglês\". A descrição já estava adequada.",
+  "at": "2026-11-30",
+  "decisao": "Título com 50 caracteres, neutro e com a palavra-chave. Descrição dentro do limite."
+ },
+ "grupos-nominais-ingles-leitura": {
+  "title": "Grupos nominais em inglês: ler frases longas em artigos",
+  "description": "Aprenda a identificar o núcleo e os modificadores de grupos nominais em inglês e a ler frases longas de artigos científicos com mais segurança.",
+  "status": "aprovado",
+  "motivo": "O título atual tinha cerca de 75 caracteres e seria truncado. O novo tem 55 e mantém o termo principal no começo. A descrição já estava no tamanho certo.",
+  "at": "2026-11-30",
+  "decisao": "Título com 54 e descrição com cerca de 143 caracteres. Conteúdo claro e sem promessa."
+ },
+ "prazo-proficiencia-mestrado-regulamento": {
+  "title": "Prazo da proficiência no mestrado: o que ver no regulamento",
+  "description": "Quando comprovar a proficiência no mestrado ou doutorado? Veja o que conferir no regulamento do programa e como se organizar para não perder o prazo.",
+  "status": "aprovado",
+  "motivo": "O título atual tinha cerca de 78 caracteres. O novo tem 58 e mantém as palavras-chave \"prazo\", \"proficiência\" e \"mestrado\". A descrição foi mantida (149 caracteres).",
+  "at": "2026-11-30",
+  "decisao": "Título com 59 caracteres, no limite, e descrição com 148. Remete ao regulamento do programa, sem inventar prazo."
+ },
+ "proficiencia-alemao-doutorado": {
+  "title": "Proficiência em alemão para doutorado: quando é exigida",
+  "description": "Em quais situações o alemão aparece como exigência no doutorado, como costuma ser a prova e como organizar os estudos. Confirme no regulamento.",
+  "status": "aprovado",
+  "motivo": "O título atual tinha cerca de 70 caracteres. O novo tem 55. A descrição estava no limite de 155 caracteres e foi reduzida para 143, sem perder o aviso de confirmar no regulamento.",
+  "at": "2026-11-30",
+  "decisao": "Título com 55 e descrição com 142 caracteres. Inclui o aviso para confirmar no regulamento."
+ },
+ "skimming-scanning-prova-proficiencia": {
+  "title": "Skimming e scanning na prova de proficiência: técnicas",
+  "description": "Entenda skimming e scanning, as duas técnicas de leitura mais úteis na prova de proficiência, e aprenda a usá-las para encontrar respostas com rapidez.",
+  "status": "aprovado",
+  "motivo": "O título atual tinha cerca de 75 caracteres. O novo tem 54 e mantém os dois termos de busca no começo. A descrição foi mantida.",
+  "at": "2026-11-30",
+  "decisao": "Título com 54 e descrição com 150 caracteres, ambos dentro do limite. Sem promessa de resultado."
  }
 }
