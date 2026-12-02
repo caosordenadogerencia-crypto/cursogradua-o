@@ -286,5 +286,101 @@
   "motivo": "O título atual tinha cerca de 75 caracteres. O novo tem 54 e mantém os dois termos de busca no começo. A descrição foi mantida.",
   "at": "2026-11-30",
   "decisao": "Título com 54 e descrição com 150 caracteres, ambos dentro do limite. Sem promessa de resultado."
+ },
+ "ciencia-ufpr-como-uma-foto-no-seu-quintal-pode-contribuir-com-uma-desc-115f84": {
+  "title": "Ciência cidadã: como uma foto do quintal ajuda a pesquisa",
+  "description": "Segundo a UFPR, registros feitos pela população, como uma foto no quintal, ajudam pesquisadores a mapear espécies e acompanhar processos da natureza.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e começa por 'Ciência UFPR'. O novo traz o assunto principal (ciência cidadã) no início, com termo buscável e gancho concreto. Tem bom potencial para Discover.",
+  "at": "2026-12-02",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 149, atribuída à UFPR. Sem promessa nem clickbait."
+ },
+ "equipe-da-usp-e-premiada-em-competicao-internacional-de-biologia-sinte-021d7d": {
+  "title": "USP conquista ouro no iGEM com projeto sobre antibióticos",
+  "description": "A equipe iGEM-USP BR, formada por estudantes de seis unidades da USP, conquistou medalha de ouro na competição de biologia sintética iGEM, em Paris.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 100 caracteres e seria cortado nos resultados de busca. A nova versão cabe em 60, mantém o nome da competição e o tema, e a descrição inclui a palavra-chave 'biologia sintét",
+  "at": "2026-12-02",
+  "decisao": "Título com 57 caracteres e descrição dentro do limite. Ouro, Paris e seis unidades vêm do resumo. Ressalva: o tema 'antibióticos' só aparece no título, então a redação deve conferir no texto."
+ },
+ "evento-debate-futuro-da-pos-graduacao-e-internacionalizacao-5e1831": {
+  "title": "I Semana da Pós-Graduação da UFG debate internacionalização",
+  "description": "A UFG iniciou em 30 de novembro a I Semana da Pós-Graduação, no Auditório da Funape, com debate sobre o futuro da pós-graduação e a internacionalização.",
+  "status": "aprovado",
+  "motivo": "O título original é genérico ('Evento debate...') e não cita a instituição nem o nome do evento. O novo identifica a UFG e a Semana da Pós-Graduação e usa o termo central do público do portal.",
+  "at": "2026-12-02",
+  "decisao": "Título com 59 caracteres, identifica a UFG e o evento. Descrição com cerca de 152 e factual."
+ },
+ "presidente-da-capes-visita-a-reitoria-e-participa-de-seminario-sobre-a-946d73": {
+  "title": "Capes: presidente participa de seminário sobre avaliação",
+  "description": "O presidente da Capes visitou a Reitoria da USP e foi palestrante do seminário sobre avaliação institucional 'A Universidade Imortal'.",
+  "status": "aprovado",
+  "motivo": "O título original tem cerca de 90 caracteres. O novo começa por 'Capes', entidade de alta busca na pós-graduação, e a descrição traz o nome do seminário e o tema.",
+  "at": "2026-12-02",
+  "decisao": "Título com 56 caracteres e descrição fiel ao resumo, sem exagero."
+ },
+ "checklist-edital-proficiencia": {
+  "title": "Edital de proficiência: checklist do que conferir antes",
+  "description": "Checklist para ler o edital e o regulamento sobre a prova de proficiência: prazo, formato, nível, dicionário, certificados e validade.",
+  "status": "aprovado",
+  "motivo": "Este guia tem intenção prática e deve ser o destino dos links dos editais. A palavra-chave 'edital de proficiência' vai para o início do título. Retiradas as aspas literais que envolvem título e descr",
+  "at": "2026-12-02",
+  "decisao": "Dentro dos limites, sem promessa, com foco prático e distinto dos outros guias."
+ },
+ "proficiencia-ingles-pode-usar-dicionario": {
+  "title": "Dicionário na prova de proficiência em inglês: pode usar?",
+  "description": "Veja como saber se o seu programa permite dicionário na prova de proficiência, como usá-lo sem perder tempo e como treinar se não for permitido.",
+  "status": "aprovado",
+  "motivo": "A palavra-chave 'dicionário na prova de proficiência' passa a abrir o título. A descrição fica mais completa e continua sem prometer resultado.",
+  "at": "2026-12-02",
+  "decisao": "Título com 58 caracteres, foco distinto (dicionário) e sem promessa de resultado."
+ },
+ "toefl-ielts-ou-prova-interna-proficiencia": {
+  "title": "TOEFL, IELTS ou prova interna: qual escolher no mestrado",
+  "description": "Compare TOEFL, IELTS e prova interna de proficiência na pós-graduação: formato, custo, habilidades avaliadas e como decidir pelo seu programa.",
+  "status": "aprovado",
+  "motivo": "O título original tem 58 caracteres mais aspas literais, o que o deixa no limite. A nova versão é limpa e a descrição reforça 'proficiência na pós-graduação'.",
+  "at": "2026-12-02",
+  "decisao": "Título com 58 caracteres, comparação clara e descrição dentro do limite."
+ },
+ "plano-estudo-proficiencia-ingles-30-dias": {
+  "title": "Plano de estudo para proficiência em inglês em 30 dias",
+  "description": "Plano semana a semana para a prova de proficiência em leitura: o que fazer, quanto tempo estudar por dia e como treinar com provas anteriores.",
+  "status": "aprovado",
+  "motivo": "O título ganha clareza e fica abaixo de 60 caracteres. 'Plano de estudo' e 'proficiência em inglês' estão no começo. A descrição segue só o que o guia já informa.",
+  "at": "2026-12-02",
+  "decisao": "Título com 56 caracteres e descrição fiel ao guia, sem garantir aprovação."
+ },
+ "ingles-instrumental-vs-ingles-geral": {
+  "title": "Inglês instrumental ou geral: qual estudar para a pós?",
+  "description": "Entenda o que é inglês instrumental, como ele difere do inglês geral e qual faz mais sentido para a prova de proficiência em leitura na pós.",
+  "status": "aprovado",
+  "motivo": "Título mais curto, com a palavra-chave 'inglês instrumental' no início. A descrição responde à dúvida do leitor sem prometer aprovação.",
+  "at": "2026-12-02",
+  "decisao": "Título com cerca de 54 caracteres, foco próprio e sem promessa."
+ },
+ "quantas-linguas-exige-doutorado": {
+  "title": "Quantas línguas o doutorado exige? Veja como conferir",
+  "description": "Não existe número único: cada programa de doutorado define quantas línguas exige e em que nível. Veja onde conferir e o que perguntar à coordenação.",
+  "status": "aprovado",
+  "motivo": "O título cabe em 54 caracteres e mantém a pergunta de busca no início. A descrição estava no limite e foi reescrita sem aspas literais.",
+  "at": "2026-12-02",
+  "decisao": "Título com 54 caracteres e descrição com cerca de 148. Evita dar número único e orienta a conferir com o programa."
+ },
+ "como-ler-artigo-cientifico-em-ingles": {
+  "title": "Como ler artigo científico em inglês mais rápido",
+  "description": "Método prático para ler artigos científicos em inglês com mais velocidade: estrutura IMRaD, abstract, leitura em camadas e como anotar.",
+  "status": "aprovado",
+  "motivo": "Remove as aspas literais e usa a forma de busca mais comum, 'ler artigo científico em inglês'. A descrição mantém os termos IMRaD e abstract, que são específicos.",
+  "at": "2026-12-02",
+  "decisao": "Título com 48 caracteres, termo buscável e descrição específica, sem dado inventado."
+ },
+ "proficiencia-doutorado-diferenca-mestrado": {
+  "title": "Proficiência no doutorado e no mestrado: o que muda",
+  "description": "Como costuma ser a exigência de proficiência no doutorado em comparação com o mestrado: número de línguas, nível e formato. Confira seu regulamento.",
+  "status": "aprovado",
+  "motivo": "O título original tem exatamente 60 caracteres, sem folga. A nova versão menciona doutorado e mestrado juntos, o que ajuda na busca. A ressalva sobre o regulamento é mantida.",
+  "at": "2026-12-02",
+  "decisao": "Título com 51 caracteres. A descrição usa 'costuma' e remete ao regulamento, sem afirmar regra única."
  }
 }

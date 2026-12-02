@@ -1,28 +1,29 @@
-# Gerente Editorial — 2026-11-30
+# Gerente Editorial — 2026-12-02
 
 Aprovadas: 12 · Rejeitadas: 0
 
-## Avaliação do dia
+## Avaliação da rodada
 
 ### Especialista em SEO — nota 8,5
 **Pontos fortes:**
-- As 12 propostas respeitam os limites de 60 e 155 caracteres. Os títulos começam pela palavra-chave ou pelo nome.
-- Evitou promessas como "como passar" e "derrubam".
-- Avisou sobre as aspas literais nos guias e sobre o risco de canibalização entre os guias de proficiência em inglês.
-- Listou os guias que ficaram para a próxima rodada.
+- Todas as 12 propostas respeitam os limites de 60 e 155 caracteres.
+- Nenhuma promete aprovação nem recorre a clickbait.
+- Cada título tem foco próprio nos guias de proficiência, o que reduz o risco de canibalização.
+- Identificou as aspas literais nos títulos e descrições dos guias, um problema de template que vale corrigir.
+- Deixou claro que não há métricas reais.
 
 **Melhorar:**
-- A justificativa da nota de Gamerman diz que o título deixou de repetir o padrão de Fragoso, mas a estrutura é a mesma. Como os nomes diferem, aprovamos mesmo assim.
-- Duas justificativas vieram truncadas.
-- Vários títulos do cluster de proficiência ainda começam com "Prova de proficiência em inglês". Diferenciar o ângulo na próxima rodada.
+- Vários campos 'motivo' chegaram truncados, o que dificulta a conferência.
+- O 'antibióticos' do título da USP deveria ser justificado no motivo ou aparecer na descrição.
+- Sugerir links internos concretos entre os guias, em vez de apenas citar o risco.
 
 ### Analista de Dados — nota 7,5
 **Pontos fortes:**
-- Avisou desde o início que o GA4 está desconectado e separou fatos de hipóteses.
-- Recusou-se a inventar rankings.
-- As ações propostas são práticas, como ligar editais aos guias de proficiência e priorizar guias sobre bolsas.
+- Separou fato de hipótese e avisou que o GA4 não está conectado.
+- Apontou o erro de categoria da seleção de Zoologia, que é um edital.
+- As ações propostas são práticas: conectar o GA4, cobrir mais editais e reduzir notícias de prêmios e títulos honoríficos.
 
 **Melhorar:**
-- Recomenda reduzir as notas de homenagem com base em hipótese, mesmo dizendo que não há dado. Essa ação deveria ser condicionada à conexão do GA4.
-- A lista de guias foi truncada e a análise cobriu só parte do inventário. Pedir o inventário completo.
-- Cobrar a conexão do GA4 antes da próxima rodada.
+- A análise cobre só 26 notícias e 1 guia, por causa do inventário truncado. Pedir o inventário completo antes de concluir.
+- Várias conclusões são hipóteses sem número. Priorizar a conexão do GA4 para embasar cortes.
+- Quantificar melhor a dependência de releases institucionais.

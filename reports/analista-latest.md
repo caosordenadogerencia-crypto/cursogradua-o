@@ -1,31 +1,35 @@
-# Analista de Dados — 2026-11-30
+# Analista de Dados — 2026-12-02
 
-# Análise Radar Pós, 30/11/2026
+# Radar Pós: análise de 02/12/2026
 
-**Aviso: o GA4 não está conectado.** Não tenho cliques, sessões, CTR de afiliados/banners nem comparativos de queda. Tudo abaixo vem apenas do inventário (52 páginas; a lista recebida foi truncada no meio dos guias, então analiso só o que apareceu).
+**Aviso: não há métricas reais.** O GA4 não está conectado, então não tenho dados de cliques em afiliados, banners, tráfego ou quedas. Abaixo, só o que o inventário mostra. Ele lista 56 páginas, mas o texto chegou truncado: vejo 26 notícias e apenas 1 guia completo.
 
-## O que o inventário mostra (FATO)
+## FATO (inventário visível)
 
-- **Notícias (~21 visíveis, 09 a 30/11):** `pesquisa-ciencia` lidera, com cerca de 11 itens. Em seguida vêm `editais-selecoes` (3), `doutorado` (3), `carreira` (2) e `politica-avaliacao` (1).
-- **Fontes:** UFSC (~7) e Agência Bori (~5) dominam. Depois UFRJ (3), UFSM, UFG, UFPR, UFF, UnB e Agência FAPESP.
-- **Temas recorrentes:** títulos de professor emérito (UFRJ ×2, UnB), seleções de mestrado/doutorado (UFSC ×2, UFPR, USP), IA (UFSC, Bori), acesso e permanência no ensino superior (Bori: racismo, cotistas).
-- **Guias (~10 visíveis):** concentrados em **proficiência em inglês e leitura acadêmica** (checklist de edital, falsos cognatos, grupos nominais, conectivos, curso vale a pena?). O guia "curso de proficiência... vale a pena?" tem perfil de página com link de afiliado.
-- **Lacunas:** poucas pautas de `politica-avaliacao` e `carreira`. Nos guias visíveis não há nada sobre bolsas, projeto de pesquisa, carta de motivação ou Lattes.
+- **Distribuição por editoria (26 notícias, 9 a 1/12):**
+  - pesquisa-ciencia: 16 (~62%)
+  - doutorado: 3
+  - editais-selecoes: 3
+  - carreira: 2
+  - politica-avaliacao: 2
+- **Fontes:** UFSC (7) e Agência Bori (6) lideram, seguidas por UFRJ, USP/Jornal da USP, UFG, UFPR e UFSM.
+- **Temas recorrentes:** inteligência artificial (3 textos), títulos de professor emérito (3), prêmios e reconhecimentos (5 ou mais), inscrições de mestrado e doutorado (4).
+- **Guia visível:** "Certificado de proficiência: como saber se o seu programa aceita".
+- **Classificação:** a notícia da seleção de Zoologia (UFPR) está em "doutorado", mas é um edital.
 
-## Hipóteses (não verificadas)
+## HIPÓTESE (a validar com GA4)
 
-- Editais de seleção tendem a ter busca com intenção alta e são a melhor ponte para os guias de proficiência (quem se inscreve precisa da prova).
-- Pautas de política de pós (CAPES, bolsas) costumam atrair público engajado, mas sem dados não sei se aqui funcionam.
-- Notícias de homenagem (professor emérito) provavelmente têm audiência baixa fora da instituição.
-- Os cliques de afiliado devem concentrar-se nos guias de proficiência, sobretudo no de curso, mas não há como confirmar.
-
-## O que não dá para afirmar
-Quais assuntos estão em alta, onde há queda e quais páginas geram cliques. Qualquer ranking seria invenção.
+- Editais e seleções tendem a ter mais intenção de ação, e portanto mais cliques em afiliados, como cursos de proficiência, revisão de texto e ferramentas. Hoje são só 3 a 4 de 26 notícias.
+- Os textos de emérito e de prêmios institucionais provavelmente rendem pouco tráfego e nenhuma monetização.
+- Os temas de IA na pesquisa e de acesso e permanência (cotas, racismo) devem render bom tráfego orgânico. Não há dado que confirme.
+- O inventário depende demais de releases de universidades, o que pode gerar pouca diferenciação.
 
 ## Ações para a redação
 
-1. **Conectar o GA4** (e eventos de clique em afiliado/banner) antes da próxima rodada; sem isso a análise fica cega.
-2. **Cobrir mais editais**, com link interno para os guias de proficiência em cada nota de seleção.
-3. **Reduzir notas de homenagem institucional** (emérito) até haver dado que as justifique.
-4. **Ampliar `politica-avaliacao` e `carreira`**, hoje sub-representadas, como teste de audiência.
-5. **Guias a escrever primeiro:** bolsas (CAPES/CNPq/FAPs), projeto de pesquisa para seleção e como contatar orientador, mantendo o cluster de proficiência como base.
+1. **Conectar o GA4 e os eventos de clique em afiliado e banner** antes de decidir cortes. Sem isso, qualquer priorização é palpite.
+2. **Cobrir mais editais e seleções** (prazos, requisitos, calendário de ingresso 2027) e ligá-los ao guia de proficiência com links internos.
+3. **Reduzir notícias de título honorífico e prêmio institucional.** Agrupar em um único "resumo semanal" em vez de um texto por caso.
+4. **Priorizar guias de intenção prática primeiro:** como escolher programa, preparar projeto de pesquisa, bolsas, proficiência. Cada guia deve apontar para os editais abertos.
+5. **Corrigir a categorização** (Zoologia em "editais-selecoes") e dar mais peso a carreira, que hoje tem só 2 textos e é um tema forte para o público de pós.
+
+Se enviar o restante do inventário (guias) ou um export do GA4, refaço a análise com números.
