@@ -382,5 +382,77 @@
   "motivo": "O título original tem exatamente 60 caracteres, sem folga. A nova versão menciona doutorado e mestrado juntos, o que ajuda na busca. A ressalva sobre o regulamento é mantida.",
   "at": "2026-12-02",
   "decisao": "Título com 51 caracteres. A descrição usa 'costuma' e remete ao regulamento, sem afirmar regra única."
+ },
+ "pesquisa-se-propoe-a-avaliar-impactos-da-politica-de-comunicacao-65e10c": {
+  "title": "Pesquisa avalia Política de Comunicação da UFG; participe",
+  "description": "Pesquisa de doutorado avalia a Política de Comunicação da UFG, aprovada em maio de 2019. Comunidade acadêmica pode participar até 14 de dezembro.",
+  "status": "aprovado",
+  "motivo": "Põe o assunto e a instituição no começo e inclui a data-limite de participação, que está na página. Isso dá utilidade e urgência sem clickbait e ajuda no Discover. O título original era genérico e não",
+  "at": "2026-12-03",
+  "decisao": "Título com 57 e descrição com cerca de 145 caracteres. Usa só dados da página (maio de 2019, prazo de 14/12), sem clickbait nem promessa."
+ },
+ "estudo-revela-nova-especie-de-morcego-cara-de-cachorro-na-mata-atlanti-ed9f84": {
+  "title": "Nova espécie de morcego-cara-de-cachorro na Mata Atlântica",
+  "description": "Estudo identifica nova espécie de morcego-cara-de-cachorro na Mata Atlântica, segundo a Agência Bori. Leia a notícia sobre a descoberta científica.",
+  "status": "aprovado",
+  "motivo": "A descrição original era curta, só uma frase. A nova alcança o tamanho ideal e mantém a fonte. O assunto vem no início do título, que tem bom potencial de Discover por ser específico e ligado à biodiv",
+  "at": "2026-12-03",
+  "decisao": "Título com 58 e descrição com cerca de 147 caracteres. É específico, cita a fonte (Agência Bori) e não inventa dado."
+ },
+ "proficiencia-frances-mestrado": {
+  "title": "Proficiência em francês para mestrado e doutorado: guia",
+  "description": "Como costuma funcionar a exigência de francês na pós-graduação, quando aparece e como se preparar para a prova de leitura. Confirme no regulamento.",
+  "status": "aprovado",
+  "motivo": "O título atual tem 67 caracteres e seria cortado na busca. A versão nova cabe em 55 e mantém a palavra-chave 'proficiência em francês'. A descrição ficou dentro do limite e mantém o aviso para confirm",
+  "at": "2026-12-03",
+  "decisao": "Título com 55 e descrição com cerca de 147 caracteres. Mantém o aviso para confirmar no regulamento e não promete aprovação."
+ },
+ "proficiencia-ingles-direito": {
+  "title": "Proficiência em inglês para Direito: como se preparar",
+  "description": "Prova de proficiência em inglês em Direito: linguagem jurídica, falsos cognatos e leitura de textos acadêmicos. Confira o regulamento do programa.",
+  "status": "aprovado",
+  "motivo": "A descrição atual tem cerca de 161 caracteres e seria truncada. A nova tem cerca de 147. O título passa a começar pela palavra-chave 'proficiência em inglês' e segue o mesmo padrão dos guias por área.",
+  "at": "2026-12-03",
+  "decisao": "Título com 53 e descrição com cerca de 146 caracteres. Está dentro dos limites e é informativo."
+ },
+ "proficiencia-ingles-engenharia-exatas": {
+  "title": "Proficiência em inglês para engenharia e ciências exatas",
+  "description": "Prepare-se para a prova de proficiência em inglês em engenharia e exatas: textos técnicos, fórmulas, gráficos e vocabulário. Confirme no edital.",
+  "status": "aprovado",
+  "motivo": "A descrição atual passa de 155 caracteres (cerca de 159). A nova tem cerca de 144. O título começa pela palavra-chave e padroniza com os outros guias por área.",
+  "at": "2026-12-03",
+  "decisao": "Título com 56 e descrição com cerca de 144 caracteres. Segue o padrão dos guias por área, sem promessa."
+ },
+ "proficiencia-ingles-saude-medicina": {
+  "title": "Proficiência em inglês para pós em saúde: como se preparar",
+  "description": "Prepare-se para a prova de proficiência em inglês em programas de saúde: vocabulário, estrutura dos artigos e dicas de leitura. Confira o regulamento.",
+  "status": "aprovado",
+  "motivo": "A descrição atual tem cerca de 160 caracteres e seria cortada. A nova tem cerca de 150. O título passa a começar por 'Proficiência em inglês', que é o termo de busca principal, e segue o padrão dos gu",
+  "at": "2026-12-03",
+  "decisao": "Título com 58 e descrição com cerca de 150 caracteres. Está dentro dos limites. Confirmar se a página trata só de saúde, dado o slug 'medicina'."
+ },
+ "simulado-caseiro-prova-proficiencia-ingles": {
+  "title": "Simulado caseiro de proficiência em inglês: passo a passo",
+  "description": "Monte um simulado caseiro da prova de proficiência em inglês, com escolha de textos, perguntas, tempo e correção. Veja o passo a passo.",
+  "status": "aprovado",
+  "motivo": "O título atual tem 66 caracteres e ultrapassa o limite. O novo tem 57 e mantém 'simulado' e 'proficiência em inglês'. A descrição reaproveita só o que a página já informa.",
+  "at": "2026-12-03",
+  "decisao": "Título com 56 e descrição com cerca de 135 caracteres. Descreve o conteúdo da página sem exagero."
+ },
+ "travar-na-prova-proficiencia-ansiedade": {
+  "title": "Ansiedade na prova de proficiência em inglês: como lidar",
+  "description": "Estratégias para lidar com ansiedade, branco e falta de tempo na prova de proficiência em inglês: preparação, ordem de leitura e controle do tempo.",
+  "status": "aprovado",
+  "motivo": "O título atual tem cerca de 74 caracteres. O novo tem 56 e traz a palavra-chave 'proficiência em inglês', que antes não aparecia. A descrição passa de cerca de 156 para cerca de 147 caracteres e não p",
+  "at": "2026-12-03",
+  "decisao": "Título com 56 e descrição com cerca de 147 caracteres. Inclui a palavra-chave e não promete resultado."
+ },
+ "vocabulario-academico-ingles-artigos-cientificos": {
+  "title": "Vocabulário acadêmico em inglês para artigos científicos",
+  "description": "Lista de palavras e expressões frequentes em artigos científicos em inglês, com tradução e exemplos, para estudar para a prova de proficiência.",
+  "status": "aprovado",
+  "motivo": "O título atual tem 65 caracteres. O novo tem 56 e começa pelo assunto principal. A descrição já estava no tamanho certo e foi mantida.",
+  "at": "2026-12-03",
+  "decisao": "Título com 56 e descrição com cerca de 143 caracteres. É claro e fiel ao conteúdo."
  }
 }

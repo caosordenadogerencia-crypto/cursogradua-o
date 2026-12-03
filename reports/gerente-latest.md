@@ -1,29 +1,16 @@
-# Gerente Editorial — 2026-12-02
+# Gerente Editorial — 2026-12-03
 
-Aprovadas: 12 · Rejeitadas: 0
+Aprovadas: 9 · Rejeitadas: 0
 
-## Avaliação da rodada
+## Avaliação do dia
 
-### Especialista em SEO — nota 8,5
-**Pontos fortes:**
-- Todas as 12 propostas respeitam os limites de 60 e 155 caracteres.
-- Nenhuma promete aprovação nem recorre a clickbait.
-- Cada título tem foco próprio nos guias de proficiência, o que reduz o risco de canibalização.
-- Identificou as aspas literais nos títulos e descrições dos guias, um problema de template que vale corrigir.
-- Deixou claro que não há métricas reais.
+**Especialista em SEO — nota 8,5**
+- **Bom:** as 9 propostas respeitam os limites (títulos de 53 a 58 e descrições de até 150 caracteres). Nenhuma promete aprovação nem recorre a clickbait. Os títulos começam pela palavra-chave e os guias de proficiência seguem um padrão consistente.
+- **Bom:** as observações são úteis. Apontou aspas literais no front matter, risco de canibalização entre os guias, o prazo de 14/12 na descrição da UFG e a editoria errada da notícia da UFG.
+- **Melhorar:** os guias por área ainda têm títulos e descrições muito parecidos. Diferenciar o texto de cada um e resolver as aspas antes de publicar. Marcar uma data para revisar a descrição da UFG depois de 14/12.
 
-**Melhorar:**
-- Vários campos 'motivo' chegaram truncados, o que dificulta a conferência.
-- O 'antibióticos' do título da USP deveria ser justificado no motivo ou aparecer na descrição.
-- Sugerir links internos concretos entre os guias, em vez de apenas citar o risco.
+**Analista de Dados — nota 7**
+- **Bom:** deixou claro que não há GA4 e separou fato de hipótese. Não inventou métricas. Achou a classificação errada da seleção de Zoologia (UFPR).
+- **Melhorar:** a análise cobre só 27 de 58 páginas e ficou no inventário, sem apoio em dados de tráfego. Falta cruzar com os guias de proficiência, que são o foco do dia. A sugestão de reduzir homenagens se apoia só em hipótese e deve esperar dados. Pedir a conexão do GA4 e o inventário completo.
 
-### Analista de Dados — nota 7,5
-**Pontos fortes:**
-- Separou fato de hipótese e avisou que o GA4 não está conectado.
-- Apontou o erro de categoria da seleção de Zoologia, que é um edital.
-- As ações propostas são práticas: conectar o GA4, cobrir mais editais e reduzir notícias de prêmios e títulos honoríficos.
-
-**Melhorar:**
-- A análise cobre só 26 notícias e 1 guia, por causa do inventário truncado. Pedir o inventário completo antes de concluir.
-- Várias conclusões são hipóteses sem número. Priorizar a conexão do GA4 para embasar cortes.
-- Quantificar melhor a dependência de releases institucionais.
+**Próximos passos:** corrigir as aspas dos guias, reclassificar as notícias da UFG e da UFPR e planejar o guia-pilar de proficiência em inglês.

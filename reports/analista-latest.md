@@ -1,35 +1,34 @@
-# Analista de Dados — 2026-12-02
+# Analista de Dados — 2026-12-03
 
-# Radar Pós: análise de 02/12/2026
+# Radar Pós: análise de 03/12/2026
 
-**Aviso: não há métricas reais.** O GA4 não está conectado, então não tenho dados de cliques em afiliados, banners, tráfego ou quedas. Abaixo, só o que o inventário mostra. Ele lista 56 páginas, mas o texto chegou truncado: vejo 26 notícias e apenas 1 guia completo.
+**⚠️ Sem métricas reais.** O GA4 não está conectado, então não há dados de tráfego, cliques em afiliados/banners nem queda por página. Não dá para dizer o que está "em alta" ou "em queda". A análise abaixo se limita ao **inventário**, e o trecho recebido veio truncado (27 de 58 páginas, de 09/11 a 01/12).
 
-## FATO (inventário visível)
+## FATO (o que o inventário mostra)
 
-- **Distribuição por editoria (26 notícias, 9 a 1/12):**
-  - pesquisa-ciencia: 16 (~62%)
-  - doutorado: 3
-  - editais-selecoes: 3
-  - carreira: 2
-  - politica-avaliacao: 2
-- **Fontes:** UFSC (7) e Agência Bori (6) lideram, seguidas por UFRJ, USP/Jornal da USP, UFG, UFPR e UFSM.
-- **Temas recorrentes:** inteligência artificial (3 textos), títulos de professor emérito (3), prêmios e reconhecimentos (5 ou mais), inscrições de mestrado e doutorado (4).
-- **Guia visível:** "Certificado de proficiência: como saber se o seu programa aceita".
-- **Classificação:** a notícia da seleção de Zoologia (UFPR) está em "doutorado", mas é um edital.
+- **Distribuição por editoria (27 páginas lidas):** pesquisa-ciência 16, doutorado 4, editais-seleções 3, carreira 2, política-avaliação 2.
+- **Fontes:** UFSC lidera (7), seguida da Agência Bori (5), UFRJ (3) e USP/Jornal da USP/Agência FAPESP (4).
+- **Editais abertos aparecem pouco:** UFSC (Eng. de Alimentos e Recursos Genéticos Vegetais), USP (Nutrição em Saúde Pública) e UFPR (Zoologia, classificada em "doutorado").
+- **Há recorrência temática:** títulos de professor emérito (UFRJ ×2, UnB), prêmios e reconhecimentos (UFSC, USP/iGEM, PIBID/UFF), IA (3 itens) e avaliação da Capes (2).
+- **Classificação inconsistente:** a seleção de Zoologia (UFPR) está em "doutorado" e não em "editais-seleções".
 
 ## HIPÓTESE (a validar com GA4)
 
-- Editais e seleções tendem a ter mais intenção de ação, e portanto mais cliques em afiliados, como cursos de proficiência, revisão de texto e ferramentas. Hoje são só 3 a 4 de 26 notícias.
-- Os textos de emérito e de prêmios institucionais provavelmente rendem pouco tráfego e nenhuma monetização.
-- Os temas de IA na pesquisa e de acesso e permanência (cotas, racismo) devem render bom tráfego orgânico. Não há dado que confirme.
-- O inventário depende demais de releases de universidades, o que pode gerar pouca diferenciação.
+- Editais e seleções tendem a ter mais intenção de busca e mais potencial de clique em afiliados e banners (cursos, preparatórios, bolsas) do que notícias institucionais de homenagem.
+- Notícias de "professor emérito" e premiações provavelmente têm audiência baixa e pouca monetização.
+- Temas de IA, cotas/racismo no ensino superior e Capes/avaliação podem render tráfego orgânico, mas não há dado que confirme.
+- A concentração em pesquisa-ciência (≈60% da amostra) pode estar diluindo as editorias de maior valor comercial.
+
+## O que cobrir mais ou cortar (condicionado a validação)
+
+- **Cobrir mais:** editais com prazo, calendário de seleções 2027, bolsas, avaliação Capes/quadrienal.
+- **Reduzir:** homenagens e cerimônias institucionais sem utilidade prática para o candidato.
+- **Guias a escrever primeiro:** "como se inscrever em mestrado/doutorado 2027" e "calendário de seleções por área", com links internos para os editais já publicados.
 
 ## Ações para a redação
 
-1. **Conectar o GA4 e os eventos de clique em afiliado e banner** antes de decidir cortes. Sem isso, qualquer priorização é palpite.
-2. **Cobrir mais editais e seleções** (prazos, requisitos, calendário de ingresso 2027) e ligá-los ao guia de proficiência com links internos.
-3. **Reduzir notícias de título honorífico e prêmio institucional.** Agrupar em um único "resumo semanal" em vez de um texto por caso.
-4. **Priorizar guias de intenção prática primeiro:** como escolher programa, preparar projeto de pesquisa, bolsas, proficiência. Cada guia deve apontar para os editais abertos.
-5. **Corrigir a categorização** (Zoologia em "editais-selecoes") e dar mais peso a carreira, que hoje tem só 2 textos e é um tema forte para o público de pós.
-
-Se enviar o restante do inventário (guias) ou um export do GA4, refaço a análise com números.
+1. **Conectar o GA4** e reenviar. Sem isso, qualquer priorização é palpite.
+2. **Reclassificar** a seleção de Zoologia (UFPR) para editais-seleções e revisar as demais editorias.
+3. **Publicar mais editais** com prazo, requisitos e link oficial, e testar banners/afiliados nessas páginas.
+4. **Criar um guia-pilar** de seleções 2027 que reúna os editais já publicados (UFSC, USP, UFPR).
+5. **Reduzir a pauta de homenagens** (emérito, cerimônias) até que os dados mostrem desempenho.
