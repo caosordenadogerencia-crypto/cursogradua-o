@@ -454,5 +454,101 @@
   "motivo": "O título atual tem 65 caracteres. O novo tem 56 e começa pelo assunto principal. A descrição já estava no tamanho certo e foi mantida.",
   "at": "2026-12-03",
   "decisao": "Título com 56 e descrição com cerca de 143 caracteres. É claro e fiel ao conteúdo."
+ },
+ "professores-da-usp-podem-submeter-projetos-ao-programa-unificado-de-bo-a39c49": {
+  "title": "Programa Unificado de Bolsas USP: projetos até 3 de janeiro",
+  "description": "Professores da USP podem submeter projetos ao Programa Unificado de Bolsas até 3 de janeiro, segundo o Jornal da USP. Veja as áreas contempladas.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 60 caracteres e seria cortado. A nova versão começa pelo assunto principal (Programa Unificado de Bolsas), mantém o prazo e inclui a palavra-chave 'bolsas'. Esta é a página ",
+  "at": "2026-12-04",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 144. Prazo e fonte coerentes, sem promessa nem clickbait."
+ },
+ "premio-reconhece-melhores-teses-da-usp-defendidas-em-2025-8c2ea1": {
+  "title": "Prêmio Tese Destaque USP: melhores teses defendidas em 2025",
+  "description": "A USP premia as melhores teses defendidas em 2025 pelo Prêmio Tese Destaque, promovido anualmente pela Pró-Reitoria de Pós-Graduação.",
+  "status": "aprovado",
+  "motivo": "Inclui o nome oficial do prêmio, que é o termo de busca provável, e 'teses' e 'USP' ficam no início. A descrição usa apenas dados do resumo e tem extensão adequada.",
+  "at": "2026-12-04",
+  "decisao": "Título com 59 caracteres e descrição curta. Traz o nome oficial do prêmio e só dados do resumo."
+ },
+ "campus-de-ribeirao-preto-conquista-premio-e-duas-mencoes-honrosas-por-a627ae": {
+  "title": "Teses de doutorado de Ribeirão Preto (USP) recebem prêmio",
+  "description": "O campus de Ribeirão Preto da USP recebeu prêmio e duas menções honrosas por teses de doutorado, segundo o Jornal da USP.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 80 caracteres. A versão nova começa por 'teses de doutorado', o termo de busca, e deixa a fonte e a instituição na descrição.",
+  "at": "2026-12-04",
+  "decisao": "Título com cerca de 58 caracteres, informativo e sem exagero. Descrição dentro do limite e com a fonte citada."
+ },
+ "pesquisa-desenvolve-arquitetura-para-integrar-inteligencia-artificial-b1661d": {
+  "title": "Tese da USP propõe arquitetura de IA para a indústria",
+  "description": "Pesquisa de doutorado na USP propõe arquitetura para integrar inteligência artificial à rotina industrial, avaliada em três estudos de caso.",
+  "status": "aprovado",
+  "motivo": "O título original não cita a instituição nem o fato de ser tese. O novo traz 'tese', 'USP' e 'IA' (tema recorrente e com chance de Discover) e cabe em 54 caracteres.",
+  "at": "2026-12-04",
+  "decisao": "Título com cerca de 52 caracteres. A descrição cita os três estudos de caso, que constam no resumo. Sem promessa."
+ },
+ "proficiencia-ingles-humanas-educacao": {
+  "title": "Prova de proficiência em inglês para Humanas e Educação",
+  "description": "Dicas para a prova de proficiência em inglês em programas de humanas e educação: textos teóricos, argumentos longos e conectivos. Confira o regulamento.",
+  "status": "aprovado",
+  "motivo": "O título e a descrição atuais chegaram com aspas literais dentro do texto, que aparecem na SERP e devem ser removidas. A palavra-chave 'prova de proficiência em inglês' já está no início. A descrição ",
+  "at": "2026-12-04",
+  "decisao": "Título com 55 caracteres e descrição com cerca de 153, dentro do limite. As aspas literais foram removidas. A chamada 'Confira o regulamento' deve ser conferida na página."
+ },
+ "simposio-discutira-os-desafios-e-perspectivas-contemporaneas-da-integr-2cc8e3": {
+  "title": "Simpósio de integração latino-americana: 7 a 11 de dezembro",
+  "description": "Simpósio reunirá pesquisadores de 7 a 11 de dezembro para discutir desafios e perspectivas da integração latino-americana, segundo o Jornal da USP.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 90 caracteres e não mostra a data. A nova versão traz o assunto e as datas, que dão urgência real sem clickbait.",
+  "at": "2026-12-04",
+  "decisao": "Título com 58 caracteres e descrição com cerca de 148. As datas dão urgência real, sem clickbait."
+ },
+ "encontro-de-gemeos-na-usp-discute-a-genetica-do-sono-e-apresenta-novid-8a34ad": {
+  "title": "Genética do sono: encontro on-line do Painel USP de Gêmeos",
+  "description": "O Painel USP de Gêmeos promove, no dia 11 de dezembro, a partir das 14h, um encontro on-line sobre a genética do sono, segundo o Jornal da USP.",
+  "status": "aprovado",
+  "motivo": "Coloca o tema ('genética do sono') no começo, o que ajuda no Discover, e reduz o título original. A descrição traz data e horário, que constam no resumo.",
+  "at": "2026-12-04",
+  "decisao": "Título com 58 caracteres e descrição com cerca de 143. Data e horário constam no resumo."
+ },
+ "unb-destaca-se-entre-os-vencedores-da-quinta-edicao-do-premio-fapdf-f47112": {
+  "title": "UnB tem sete pesquisadores premiados no Prêmio FAPDF",
+  "description": "Segundo a UnB, sete pesquisadores foram premiados na quinta edição do Prêmio FAPDF, e outros cinco integraram o grupo de finalistas.",
+  "status": "aprovado",
+  "motivo": "O título é mais específico, com o número de premiados, e cita o prêmio e a instituição. A descrição passa de 110 caracteres e usa só dados do resumo.",
+  "at": "2026-12-04",
+  "decisao": "Título com cerca de 52 caracteres, específico, e descrição dentro do limite. Os números vêm do resumo e a fonte é atribuída."
+ },
+ "estudo-mostra-avancos-da-influencia-do-crime-organizado-na-amazonia-a3adf8": {
+  "title": "Crime organizado amplia influência na Amazônia, diz estudo",
+  "description": "Quinta edição do Cartografias da Violência na Amazônia 2026, do Fórum Brasileiro de Segurança Pública, mostra o avanço do crime organizado.",
+  "status": "aprovado",
+  "motivo": "O assunto principal fica no início e o título identifica a fonte do estudo ('diz estudo'). A descrição cita o nome do relatório e o Fórum Brasileiro de Segurança Pública, bom para busca e Discover.",
+  "at": "2026-12-04",
+  "decisao": "Título com 59 caracteres, com atribuição ('diz estudo'). Descrição com cerca de 139, com nome do relatório e da instituição."
+ },
+ "ufsc-entrega-premiacao-a-jovens-pesquisadores-de-iniciacao-cientifica-629ed5": {
+  "title": "UFSC premia jovens pesquisadores de Iniciação Científica",
+  "description": "A Propesq da UFSC realizou a cerimônia de premiação de jovens pesquisadores de Iniciação Científica, com participantes do 36º Seminário.",
+  "status": "aprovado",
+  "motivo": "Título mais curto e direto, com a palavra-chave 'Iniciação Científica'. A descrição usa só o que está no resumo. Pelo critério do analista, essa pauta de cerimônia tem baixo valor prático para quem bu",
+  "at": "2026-12-04",
+  "decisao": "Título curto e direto, descrição dentro do limite e fiel ao resumo. Pauta de baixo valor prático, mas isso não impede a meta."
+ },
+ "podcast-dossie-tabaco-como-a-industria-e-a-publicidade-transformaram-u-76d1aa": {
+  "title": "Podcast Dossiê Tabaco: de ritual ameríndio a epidemia",
+  "description": "Série do Jornal da USP estreia com episódio sobre como o fumo deixou de ser um ritual ameríndio e virou epidemia global, com pesquisadores da USP.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 100 caracteres e seria cortado. A nova versão mantém o nome do podcast no início e o tema central, sem exagero.",
+  "at": "2026-12-04",
+  "decisao": "Título com cerca de 53 caracteres e descrição com cerca de 146. Tema fiel ao conteúdo, sem exagero."
+ },
+ "encontro-na-usp-reuniu-pesquisadores-do-brasil-e-da-franca-para-discut-bbdd61": {
+  "title": "Brasil e França discutem resíduos agrícolas na USP",
+  "description": "Pesquisadores do Brasil e da França se reuniram em Ribeirão Preto, na USP, no primeiro encontro do Laboratório Internacional Associado AgriWalue.",
+  "status": "aprovado",
+  "motivo": "O título original é longo (mais de 100 caracteres). O novo vai a 50 e põe o tema e as instituições no começo. A descrição acrescenta o nome do laboratório e o local.",
+  "at": "2026-12-04",
+  "decisao": "Título com cerca de 50 caracteres e descrição com cerca de 144. Só dados do resumo: local, laboratório e instituições."
  }
 }

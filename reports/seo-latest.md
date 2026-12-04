@@ -1,12 +1,11 @@
-# Especialista em SEO — 2026-12-03
+# Especialista em SEO — 2026-12-04
 
-9 proposta(s) válida(s) registrada(s).
+12 proposta(s) válida(s) registrada(s).
 
 ## Observações
-- Nos guias, os campos título e descrição trazem aspas literais dentro do texto (por exemplo "\"Prova de proficiência...\""). Se isso for gravado assim no <title> e na meta description, as aspas aparecem na busca. Convém revisar o template ou o front matter.
-- Os guias de proficiência em inglês por área (Direito, engenharia/exatas, humanas/educação e saúde) têm títulos e descrições muito parecidos. Os padrões 'Proficiência em inglês para [área]' e 'Prepare-se/Confira o regulamento' ficam consistentes, mas vale diferenciar mais o texto das páginas para evitar canibalização.
-- O guia 'proficiencia-ingles-humanas-educacao' ficou sem proposta: título de 55 caracteres e descrição de cerca de 152 estão dentro dos limites.
-- O guia de saúde tem o slug 'saude-medicina', mas o título fala só em 'área da saúde'. Se a página não trata de medicina especificamente, o slug pode gerar expectativa diferente do conteúdo.
-- A notícia da UFG está em 'doutorado', mas é uma pesquisa com questionário aberto à comunidade, não uma seleção. Vale revisar a editoria, em linha com o alerta do analista sobre classificação inconsistente.
-- A notícia da UFG tem prazo (14/12). Se o prazo passar, a descrição com 'pode participar até 14 de dezembro' deve ser atualizada ou revisada.
-- Os guias de proficiência formam um bom conjunto de links internos. Um guia-pilar sobre prova de proficiência em inglês, ligado a estes, pode reforçar a autoridade temática. Esta análise cobriu só as páginas listadas; não há dados do GA4 ou do Search Console para priorizar.
+- Estão sem proposta nesta rodada as notícias da obra do professor da UFSC (Academia Riograndense de Letras) e das uvas PIWI Felicia (UFSC na mídia). São pautas de baixo valor para candidatos à pós e podem ser tratadas depois.
+- Vários títulos atuais passam de 60 caracteres (simpósio, podcast, resíduos agrícolas, teses de Ribeirão Preto). Vale revisar o padrão de geração de <title> a partir do H1 para as próximas notícias.
+- O guia de proficiência chegou com aspas literais no título e na descrição. Convém verificar se isso ocorre em outros guias e corrigir no template.
+- Só um guia apareceu neste lote. Notícias de bolsas e editais, como a do Programa Unificado de Bolsas, poderiam apontar para guias com links internos. Isso é sugestão editorial e não altera a meta.
+- O Programa Unificado de Bolsas é voltado a professores da USP, embora estudantes possam inscrever projetos. Se o público do portal for candidato à pós, a página pode ter menos intenção de busca do que parece.
+- Sem dados do GA4 e do Search Console, as propostas são baseadas só em boas práticas de SEO e nos resumos recebidos. Não é possível medir CTR nem priorizar por tráfego.

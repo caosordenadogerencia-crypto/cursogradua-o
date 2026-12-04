@@ -1,16 +1,33 @@
-# Gerente Editorial — 2026-12-03
+# Gerente Editorial — 2026-12-04
 
-Aprovadas: 9 · Rejeitadas: 0
+Aprovadas: 12 · Rejeitadas: 0
 
-## Avaliação do dia
+## Avaliação da rodada
 
-**Especialista em SEO — nota 8,5**
-- **Bom:** as 9 propostas respeitam os limites (títulos de 53 a 58 e descrições de até 150 caracteres). Nenhuma promete aprovação nem recorre a clickbait. Os títulos começam pela palavra-chave e os guias de proficiência seguem um padrão consistente.
-- **Bom:** as observações são úteis. Apontou aspas literais no front matter, risco de canibalização entre os guias, o prazo de 14/12 na descrição da UFG e a editoria errada da notícia da UFG.
-- **Melhorar:** os guias por área ainda têm títulos e descrições muito parecidos. Diferenciar o texto de cada um e resolver as aspas antes de publicar. Marcar uma data para revisar a descrição da UFG depois de 14/12.
+### Especialista em SEO — nota 8,5
+**Bom:**
+- As 12 propostas respeitam os limites (título até 60, descrição até 155) e não prometem resultado.
+- Os títulos antigos longos foram encurtados e o assunto principal ficou no início.
+- Detectou as aspas literais no guia de proficiência e sugeriu corrigir o template.
+- Avisou que o Programa Unificado de Bolsas tem público mais restrito.
+- Declarou que trabalha sem GA4 e sem Search Console.
 
-**Analista de Dados — nota 7**
-- **Bom:** deixou claro que não há GA4 e separou fato de hipótese. Não inventou métricas. Achou a classificação errada da seleção de Zoologia (UFPR).
-- **Melhorar:** a análise cobre só 27 de 58 páginas e ficou no inventário, sem apoio em dados de tráfego. Falta cruzar com os guias de proficiência, que são o foco do dia. A sugestão de reduzir homenagens se apoia só em hipótese e deve esperar dados. Pedir a conexão do GA4 e o inventário completo.
+**Melhorar:**
+- Os campos de motivo chegam truncados e, em alguns casos, sem a justificativa completa.
+- Os argumentos sobre Discover são especulativos e sem dados.
+- Os títulos de teses e prêmios da USP ficaram parecidos entre si, o que pede atenção a canibalização.
+- Duas pautas ficaram sem proposta. Registrar o motivo é bom, mas o ideal é entregar uma meta mínima.
 
-**Próximos passos:** corrigir as aspas dos guias, reclassificar as notícias da UFG e da UFPR e planejar o guia-pilar de proficiência em inglês.
+### Analista de Dados — nota 7,5
+**Bom:**
+- Separou fato de hipótese e alertou que o GA4 não está conectado e que o JSON veio truncado.
+- Não inventou tendência de audiência.
+- As ações são práticas: conectar o GA4, reforçar editais e guias, diversificar fontes.
+
+**Melhorar:**
+- A análise cobre só cerca de 26 das 71 páginas, então é pouco conclusiva.
+- As hipóteses comerciais (editais convertem mais) continuam sem teste.
+- A mistura de fontes e editorias poderia vir em tabela.
+- Falta cruzar o inventário com as propostas de SEO, como a concentração de USP no lote.
+
+**Próximo passo:** reconectar o GA4 e reenviar o inventário completo.
