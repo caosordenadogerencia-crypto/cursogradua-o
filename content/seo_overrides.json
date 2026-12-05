@@ -550,5 +550,21 @@
   "motivo": "O título original é longo (mais de 100 caracteres). O novo vai a 50 e põe o tema e as instituições no começo. A descrição acrescenta o nome do laboratório e o local.",
   "at": "2026-12-04",
   "decisao": "Título com cerca de 50 caracteres e descrição com cerca de 144. Só dados do resumo: local, laboratório e instituições."
+ },
+ "obra-de-professor-da-ufsc-e-finalista-da-academia-riograndense-de-lite-78681e": {
+  "title": "Paulo Berton, da UFSC, é finalista de prêmio literário",
+  "description": "Professor de Artes Cênicas e do PPGLIT da UFSC, Paulo Ricardo Berton foi finalista de premiação da Academia Riograndense de Letras para obras literárias.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 60 caracteres e fica cortado na busca, e o nome do professor não aparece. A nova versão põe o assunto e o nome no início, o que ajuda na busca por nome e no Discover. A d",
+  "at": "2026-12-05",
+  "decisao": "Título com 54 caracteres e descrição com 152, dentro dos limites. Traz o nome e a instituição no início, sem promessa, clickbait ou dado fora do resumo."
+ },
+ "ufsc-na-midia-uvas-alemas-adaptadas-com-participacao-de-pesquisadores-4c87bd": {
+  "title": "Uva PIWI Felicia: pesquisadores da UFSC e o vinho premiado",
+  "description": "Segundo a UFSC, pesquisadores da universidade participaram de estudos com a uva branca PIWI Felicia, destaque em coluna de Estela Benetti no NSC Total.",
+  "status": "rejeitado",
+  "motivo": "O título original é longo e começa com o rótulo 'UFSC na mídia', que não é o assunto principal. A nova versão começa pelo termo específico (uva PIWI Felicia) e cabe em 60 caracteres. A descrição atrib",
+  "at": "2026-12-05",
+  "decisao": "O título afirma 'vinho premiado', mas a descrição e o resumo só falam da uva PIWI Felicia e de uma coluna no NSC Total. Nada confirma vinho nem prêmio, então é dado não sustentado. Refazer sem 'premia"
  }
 }

@@ -1,33 +1,31 @@
-# Gerente Editorial — 2026-12-04
+# Gerente Editorial — 2026-12-05
 
-Aprovadas: 12 · Rejeitadas: 0
+Aprovadas: 1 · Rejeitadas: 1
 
-## Avaliação da rodada
+## Avaliação dos agentes
 
-### Especialista em SEO — nota 8,5
+### Especialista em SEO — nota 7
 **Bom:**
-- As 12 propostas respeitam os limites (título até 60, descrição até 155) e não prometem resultado.
-- Os títulos antigos longos foram encurtados e o assunto principal ficou no início.
-- Detectou as aspas literais no guia de proficiência e sugeriu corrigir o template.
-- Avisou que o Programa Unificado de Bolsas tem público mais restrito.
-- Declarou que trabalha sem GA4 e sem Search Console.
+- Respeitou os limites de caracteres nas duas propostas (54 e 58 no título; 152 e 150 na descrição).
+- Deslocou o assunto principal para o começo do título.
+- Atribuiu a informação à fonte na descrição da uva ("Segundo a UFSC").
+- Avisou que o inventário estava truncado e que os resumos estavam cortados no meio da frase.
 
 **Melhorar:**
-- Os campos de motivo chegam truncados e, em alguns casos, sem a justificativa completa.
-- Os argumentos sobre Discover são especulativos e sem dados.
-- Os títulos de teses e prêmios da USP ficaram parecidos entre si, o que pede atenção a canibalização.
-- Duas pautas ficaram sem proposta. Registrar o motivo é bom, mas o ideal é entregar uma meta mínima.
+- O título da uva diz "vinho premiado", que não aparece no resumo nem na própria descrição. É exatamente o tipo de dado inventado que não pode ir ao ar.
+- Conferir cada afirmação do título contra o resumo antes de enviar.
+- O campo de motivo chegou cortado. Justificativas completas facilitam a revisão.
+- A avaliação de Discover ("moderada") é palpite sem dados. Deve ser marcada como tal.
 
-### Analista de Dados — nota 7,5
+### Analista de Dados — nota 8
 **Bom:**
-- Separou fato de hipótese e alertou que o GA4 não está conectado e que o JSON veio truncado.
-- Não inventou tendência de audiência.
-- As ações são práticas: conectar o GA4, reforçar editais e guias, diversificar fontes.
+- Foi transparente: avisou que não há GA4 e que o inventário estava truncado (27 de 71 páginas).
+- Separou fato de hipótese.
+- Apontou inconsistências úteis de editoria, como a seleção de Zoologia da UFPR.
+- Deu ações práticas, como conectar o GA4 e padronizar as editorias.
 
 **Melhorar:**
-- A análise cobre só cerca de 26 das 71 páginas, então é pouco conclusiva.
-- As hipóteses comerciais (editais convertem mais) continuam sem teste.
-- A mistura de fontes e editorias poderia vir em tabela.
-- Falta cruzar o inventário com as propostas de SEO, como a concentração de USP no lote.
+- Recomendou reduzir notícias de homenagem com base só em hipótese. Convém esperar os dados de tráfego antes de decidir pauta.
+- Sem métricas, os guias a priorizar são só lógica editorial. Isso deve ficar claro nas recomendações.
 
-**Próximo passo:** reconectar o GA4 e reenviar o inventário completo.
+**Próximo passo:** reenviar o inventário completo com o GA4 conectado.

@@ -1,11 +1,12 @@
-# Especialista em SEO — 2026-12-04
+# Especialista em SEO — 2026-12-05
 
-12 proposta(s) válida(s) registrada(s).
+2 proposta(s) válida(s) registrada(s).
 
 ## Observações
-- Estão sem proposta nesta rodada as notícias da obra do professor da UFSC (Academia Riograndense de Letras) e das uvas PIWI Felicia (UFSC na mídia). São pautas de baixo valor para candidatos à pós e podem ser tratadas depois.
-- Vários títulos atuais passam de 60 caracteres (simpósio, podcast, resíduos agrícolas, teses de Ribeirão Preto). Vale revisar o padrão de geração de <title> a partir do H1 para as próximas notícias.
-- O guia de proficiência chegou com aspas literais no título e na descrição. Convém verificar se isso ocorre em outros guias e corrigir no template.
-- Só um guia apareceu neste lote. Notícias de bolsas e editais, como a do Programa Unificado de Bolsas, poderiam apontar para guias com links internos. Isso é sugestão editorial e não altera a meta.
-- O Programa Unificado de Bolsas é voltado a professores da USP, embora estudantes possam inscrever projetos. Se o público do portal for candidato à pós, a página pode ter menos intenção de busca do que parece.
-- Sem dados do GA4 e do Search Console, as propostas são baseadas só em boas práticas de SEO e nos resumos recebidos. Não é possível medir CTR nem priorizar por tráfego.
+- Só havia duas páginas sem proposta, então só há duas propostas. O inventário recebido estava truncado (cerca de 27 de 71 páginas), e a checagem de títulos duplicados e descrições curtas vale apenas para essa amostra.
+- Não há dados de GA4, então nenhuma proposta se apoia em desempenho real. Os ajustes são de clareza, tamanho e palavra-chave.
+- Os dois resumos recebidos estão cortados no meio da frase. Vale conferir se as descrições atuais não foram geradas a partir desse texto truncado, pois isso gera meta descrições incompletas.
+- Padrão a evitar: o prefixo 'UFSC na mídia:' abre títulos e tira o assunto do começo. Se for padrão da série, convém deslocá-lo para o fim ou removê-lo do <title>, sem mexer no H1.
+- Chance de Discover: moderada para a notícia da uva (tema curioso e visual) e baixa para a da premiação literária, pois o público é restrito e o apelo para o leitor de pós é indireto. Ambas têm pouco valor prático para o leitor de pós, o que reforça a sugestão do analista de reduzir notícias de homenagem.
+- Sugestão de estrutura: padronizar o formato de título 'assunto principal + instituição' nas notícias da UFSC, que representam a maior fonte do site, para evitar títulos parecidos entre si.
+- Recomenda-se reenviar o inventário completo para identificar duplicidades de título e descrições abaixo de 110 caracteres nas demais páginas, incluindo a seleção de Zoologia da UFPR, que está em editoria errada.
