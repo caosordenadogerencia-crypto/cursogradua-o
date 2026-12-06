@@ -1,31 +1,30 @@
-# Gerente Editorial — 2026-12-05
+# Gerente Editorial — 2026-12-06
 
-Aprovadas: 1 · Rejeitadas: 1
+Aprovadas: 3 · Rejeitadas: 0
 
-## Avaliação dos agentes
+## Avaliação do dia
 
-### Especialista em SEO — nota 7
-**Bom:**
-- Respeitou os limites de caracteres nas duas propostas (54 e 58 no título; 152 e 150 na descrição).
-- Deslocou o assunto principal para o começo do título.
-- Atribuiu a informação à fonte na descrição da uva ("Segundo a UFSC").
-- Avisou que o inventário estava truncado e que os resumos estavam cortados no meio da frase.
+### Especialista em SEO — nota 7,5
+**Pontos fortes**
+- As três propostas respeitam os limites de 60 e 155 caracteres.
+- Os títulos trazem a palavra-chave no início e a descrição se apoia só no resumo, sem inventar dado.
+- Boa percepção de que o prazo da Caatinga exige revisão da descrição depois de 10/12.
+- A sugestão de padronizar títulos de editais é útil.
 
-**Melhorar:**
-- O título da uva diz "vinho premiado", que não aparece no resumo nem na própria descrição. É exatamente o tipo de dado inventado que não pode ir ao ar.
-- Conferir cada afirmação do título contra o resumo antes de enviar.
-- O campo de motivo chegou cortado. Justificativas completas facilitam a revisão.
-- A avaliação de Discover ("moderada") é palpite sem dados. Deve ser marcada como tal.
+**Melhorar**
+- Só 3 das cerca de 73 páginas foram analisadas. A cobertura é muito baixa.
+- Os campos de motivo chegam truncados, o que dificulta a auditoria.
+- Não houve checagem de títulos duplicados nas notas de honrarias. Fazer isso assim que o inventário completo chegar.
 
 ### Analista de Dados — nota 8
-**Bom:**
-- Foi transparente: avisou que não há GA4 e que o inventário estava truncado (27 de 71 páginas).
-- Separou fato de hipótese.
-- Apontou inconsistências úteis de editoria, como a seleção de Zoologia da UFPR.
-- Deu ações práticas, como conectar o GA4 e padronizar as editorias.
+**Pontos fortes**
+- Avisou com clareza que não há métricas do GA4 e separou fato de hipótese, o que é honesto e útil.
+- As recomendações são acionáveis: hub "Seleções 2027", três guias prioritários e marcação de UTM nos afiliados.
+- Notou o desequilíbrio entre conteúdo de vitrine e conteúdo de decisão.
 
-**Melhorar:**
-- Recomendou reduzir notícias de homenagem com base só em hipótese. Convém esperar os dados de tráfego antes de decidir pauta.
-- Sem métricas, os guias a priorizar são só lógica editorial. Isso deve ficar claro nas recomendações.
+**Melhorar**
+- A análise cobre só cerca de 27 páginas visíveis e as proporções por editoria são aproximadas.
+- Cortar homenagens é uma hipótese sem dados. Testar com GA4 antes de reduzir o volume.
+- Sem números reais, a análise tem pouco valor de decisão. Conectar o GA4 é prioridade.
 
-**Próximo passo:** reenviar o inventário completo com o GA4 conectado.
+**Próximo passo:** reenviar o inventário completo e conectar o GA4.

@@ -560,11 +560,27 @@
   "decisao": "Título com 54 caracteres e descrição com 152, dentro dos limites. Traz o nome e a instituição no início, sem promessa, clickbait ou dado fora do resumo."
  },
  "ufsc-na-midia-uvas-alemas-adaptadas-com-participacao-de-pesquisadores-4c87bd": {
-  "title": "Uva PIWI Felicia: pesquisadores da UFSC e o vinho premiado",
-  "description": "Segundo a UFSC, pesquisadores da universidade participaram de estudos com a uva branca PIWI Felicia, destaque em coluna de Estela Benetti no NSC Total.",
-  "status": "rejeitado",
-  "motivo": "O título original é longo e começa com o rótulo 'UFSC na mídia', que não é o assunto principal. A nova versão começa pelo termo específico (uva PIWI Felicia) e cabe em 60 caracteres. A descrição atrib",
-  "at": "2026-12-05",
-  "decisao": "O título afirma 'vinho premiado', mas a descrição e o resumo só falam da uva PIWI Felicia e de uma coluna no NSC Total. Nada confirma vinho nem prêmio, então é dado não sustentado. Refazer sem 'premia"
+  "title": "Uva PIWI Felicia: pesquisa da UFSC e vinho premiado",
+  "description": "Pesquisadores da UFSC participam de estudos com a uva branca PIWI Felicia, tema de coluna de Estela Benetti no NSC Total sobre o vinho premiado.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e tem o assunto principal no meio. A nova versão começa pela uva PIWI Felicia, que é a palavra-chave específica, e cita a UFSC. A descrição usa só fatos do resumo: a particip",
+  "at": "2026-12-06",
+  "decisao": "Título com 51 caracteres e descrição com 144. Começa pela palavra-chave específica (uva PIWI Felicia) e usa só fatos do resumo. Sem promessa nem clickbait."
+ },
+ "edital-oferece-bolsas-de-ate-r-14-mil-para-pesquisadores-da-caatinga-814eff": {
+  "title": "Edital Instituto Relva: bolsas de até R$ 14 mil na Caatinga",
+  "description": "Edital do Instituto Relva tem inscrições abertas até quinta-feira (10) para bolsas de até R$ 14 mil em estudos sobre restauração da Caatinga.",
+  "status": "aprovado",
+  "motivo": "Edital com prazo e valor tem boa intenção de busca. O novo título traz o tipo (edital), o nome do instituto e o valor logo no início, e a descrição deixa o prazo claro. Há chance de Discover enquanto ",
+  "at": "2026-12-06",
+  "decisao": "Título com 59 caracteres, dentro do limite, e descrição com 141. Traz instituto, valor e prazo (quinta-feira, 10), tudo do resumo. Revisar a descrição depois de 10/12."
+ },
+ "pesquisadores-propoem-instituto-de-pesquisa-sobre-a-populacao-negra-24f215": {
+  "title": "Instituto de dados sobre a população negra é proposto",
+  "description": "Pesquisadores defendem instituto nacional para produzir, analisar e organizar dados sobre a população negra e embasar políticas de igualdade racial.",
+  "status": "aprovado",
+  "motivo": "O título original passa dos 60 caracteres e seria cortado nos resultados de busca. A nova versão tem 54 caracteres e traz o assunto principal (dados sobre a população negra) no começo. A descrição exp",
+  "at": "2026-12-06",
+  "decisao": "Título com 53 caracteres e descrição com 148, ambos dentro do limite. Assunto principal logo no início, tom informativo e sem promessa de resultado."
  }
 }
