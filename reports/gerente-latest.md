@@ -1,30 +1,33 @@
-# Gerente Editorial — 2026-12-06
+# Gerente Editorial — 2026-12-07
 
-Aprovadas: 3 · Rejeitadas: 0
+Aprovadas: 2 · Rejeitadas: 0
 
-## Avaliação do dia
+## Avaliação do dia (07/12/2026)
 
-### Especialista em SEO — nota 7,5
-**Pontos fortes**
-- As três propostas respeitam os limites de 60 e 155 caracteres.
-- Os títulos trazem a palavra-chave no início e a descrição se apoia só no resumo, sem inventar dado.
-- Boa percepção de que o prazo da Caatinga exige revisão da descrição depois de 10/12.
-- A sugestão de padronizar títulos de editais é útil.
-
-**Melhorar**
-- Só 3 das cerca de 73 páginas foram analisadas. A cobertura é muito baixa.
-- Os campos de motivo chegam truncados, o que dificulta a auditoria.
-- Não houve checagem de títulos duplicados nas notas de honrarias. Fazer isso assim que o inventário completo chegar.
-
-### Analista de Dados — nota 8
-**Pontos fortes**
-- Avisou com clareza que não há métricas do GA4 e separou fato de hipótese, o que é honesto e útil.
-- As recomendações são acionáveis: hub "Seleções 2027", três guias prioritários e marcação de UTM nos afiliados.
-- Notou o desequilíbrio entre conteúdo de vitrine e conteúdo de decisão.
+### Especialista em SEO: nota 8
+**Pontos bons**
+- Os dois títulos (50 e 53 caracteres) e as duas descrições (139 e 147) estão dentro dos limites.
+- Cada título traz a instituição e o assunto, o que melhora a leitura na busca.
+- Não há promessa de resultado, dado inventado ou clickbait.
+- Avisou que o resumo da Rede Gaia chegou truncado e evitou usar essa parte. Isso é boa prática.
+- A ideia de um guia sobre internacionalização e proficiência, ligado à matéria por link interno, é útil.
 
 **Melhorar**
-- A análise cobre só cerca de 27 páginas visíveis e as proporções por editoria são aproximadas.
-- Cortar homenagens é uma hipótese sem dados. Testar com GA4 antes de reduzir o volume.
-- Sem números reais, a análise tem pouco valor de decisão. Conectar o GA4 é prioridade.
+- O motivo do registro aparece cortado. Padronize um motivo completo.
+- Informou 54 caracteres para o título da Rede Gaia, mas a contagem real é 53. Confira as contagens.
+- A frase "Redes colaborativas fortalecem o ensino superior" é genérica. Confirme que ela vem do resumo.
+- A conversa sobre Discover ficou um pouco fora do escopo.
 
-**Próximo passo:** reenviar o inventário completo e conectar o GA4.
+### Analista de Dados: nota 7
+**Pontos bons**
+- Deixou claro que o GA4 não está conectado e separou fatos de hipóteses.
+- Não inventou métricas.
+- As ações são práticas: conectar o GA4, ampliar editais e escrever os primeiros guias.
+
+**Melhorar**
+- A amostra truncada (cerca de 25 de 75 páginas) limita as conclusões. Peça o inventário completo.
+- A sugestão de reduzir matérias cerimoniais se apoia em hipótese, e o próprio relatório admite que um corte hoje seria no escuro. Evite recomendar cortes antes de ter dados.
+- Falta priorizar as ações por impacto e esforço.
+
+### Próximo passo
+Resolver a conexão com o GA4 e rodar a checagem de títulos duplicados com o inventário completo.

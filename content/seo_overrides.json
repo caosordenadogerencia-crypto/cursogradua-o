@@ -582,5 +582,21 @@
   "motivo": "O título original passa dos 60 caracteres e seria cortado nos resultados de busca. A nova versão tem 54 caracteres e traz o assunto principal (dados sobre a população negra) no começo. A descrição exp",
   "at": "2026-12-06",
   "decisao": "Título com 53 caracteres e descrição com 148, ambos dentro do limite. Assunto principal logo no início, tom informativo e sem promessa de resultado."
+ },
+ "pesquisa-da-ufsm-destaca-tecnica-que-pode-contribuir-para-o-desenvolvi-17d6aa": {
+  "title": "UFSM: técnica com hidrogênio analisa catalisadores",
+  "description": "UFSM: uso de hidrogênio permite analisar metais e suportes em catalisadores, técnica que pode contribuir para tecnologias de energia limpa.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e seria cortado na busca. A nova versão tem 50 caracteres e começa pela instituição e pelo assunto (técnica com hidrogênio, catalisadores). A descrição tem 139 caracteres, in",
+  "at": "2026-12-07",
+  "decisao": "Título com 50 caracteres e descrição com 139, dentro dos limites. Começa pela instituição e pelo assunto, sem clickbait. O \"pode contribuir\" mantém o tom cauteloso do original e não promete resultado."
+ },
+ "rede-gaia-inova-a-internacionalizacao-academica-b63012": {
+  "title": "Rede Gaia: UFG lança iniciativa de internacionalização",
+  "description": "UFG lança a Rede Gaia, iniciativa de internacionalização acadêmica, na I Semana da Pós-graduação. Redes colaborativas fortalecem o ensino superior.",
+  "status": "aprovado",
+  "motivo": "O título original (47 caracteres) não diz quem lançou nem o que é a Rede Gaia, e 'inova' é vago. A nova versão (54 caracteres) traz o nome da iniciativa, a UFG e o tema. A descrição (147 caracteres) c",
+  "at": "2026-12-07",
+  "decisao": "Título com 53 caracteres e descrição com 147, dentro dos limites. Informa o nome da iniciativa, quem a lançou e o evento, sem clickbait e sem repetir o título da outra proposta. A conferência do resum"
  }
 }
