@@ -1,10 +1,12 @@
-# Especialista em SEO — 2026-12-07
+# Especialista em SEO — 2026-12-08
 
-2 proposta(s) válida(s) registrada(s).
+8 proposta(s) válida(s) registrada(s).
 
 ## Observações
-- Só havia duas páginas pendentes. As duas receberam proposta, e nenhuma ultrapassa os limites de título (60) e descrição (110 a 155).
-- O resumo da página da Rede Gaia chega truncado ('abre um nov...'). Por isso a descrição não usa essa parte da frase. Convém conferir o resumo completo antes de publicar.
-- Sem dados de GA4 ou Search Console, não dá para checar títulos duplicados nem CTR atual. A análise de duplicidade vale só para as duas páginas recebidas.
-- Chance de Discover: moderada para a matéria da UFSM (tema de ciência e energia limpa, assunto no início do título) e baixa para a da UFG, que é institucional. Uma imagem grande e de boa qualidade nas duas páginas ajudaria, mas isso está fora do escopo de título e descrição.
-- Há espaço para um guia que se ligue à matéria da Rede Gaia, por exemplo sobre internacionalização na pós-graduação e provas de proficiência. Basta fazer a ligação por link interno, sem alterar a notícia.
+- Todas as 8 páginas são notícias; nenhuma é guia. O inventário continua incompleto, então não foi possível checar títulos duplicados em todo o site.
+- Sem GA4, não há dados de cliques ou impressões. As propostas se baseiam apenas em título e resumo, e o ganho de CTR precisa ser medido depois.
+- Os resumos de USP/Direito, grupo de estudos e pré-sal chegaram truncados. Usei só o texto visível. Convém conferir a página antes de publicar para não omitir ou contradizer algum detalhe.
+- O texto sobre Alckmin e o Ministério da Segurança está em pesquisa-ciencia, mas tem pouca ligação com pós-graduação. Vale reclassificar ou deixar de priorizá-lo. O mesmo vale para o debate do pré-sal, que tem pouca utilidade para quem quer ingressar na pós.
+- Os três editais (Fisiologia UFPR, mestrado profissional UFPR e grupo de estudos da USP) têm prazo ou vagas na página. São bons candidatos a links internos para um guia de seleção 2027, que ainda precisa ser escrito.
+- A matéria da Fisiologia UFPR cita o Sistema Integrado de Gestão Acadêmica. A descrição não o inclui por limite de caracteres, mas o dado pode entrar no corpo do texto ou em um guia relacionado.
+- Para o Discover, as melhores candidatas são o PL 928/2026 (financiamento científico) e o caso de Gregory Ferreira. Elas precisam de boa imagem de destaque, com pelo menos 1200 px de largura.

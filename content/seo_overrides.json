@@ -598,5 +598,69 @@
   "motivo": "O título original (47 caracteres) não diz quem lançou nem o que é a Rede Gaia, e 'inova' é vago. A nova versão (54 caracteres) traz o nome da iniciativa, a UFG e o tema. A descrição (147 caracteres) c",
   "at": "2026-12-07",
   "decisao": "Título com 53 caracteres e descrição com 147, dentro dos limites. Informa o nome da iniciativa, quem a lançou e o evento, sem clickbait e sem repetir o título da outra proposta. A conferência do resum"
+ },
+ "programa-de-pos-graduacao-em-fisiologia-abre-inscricoes-para-mestrado-092da6": {
+  "title": "Fisiologia UFPR abre mestrado e doutorado até 14/02/2027",
+  "description": "A UFPR abriu inscrições para mestrado e doutorado em Fisiologia. Candidatos podem se inscrever até 14 de fevereiro de 2027.",
+  "status": "aprovado",
+  "motivo": "Título original sem prazo nem ano. O novo traz a instituição, os níveis e a data-limite no começo, que é o que o candidato busca. A descrição passa de curta para completa, sem inventar dados.",
+  "at": "2026-12-08",
+  "decisao": "Título com 56 caracteres e descrição com 123. Traz instituição, níveis e prazo, sem promessa nem clickbait."
+ },
+ "usp-integra-iniciativa-internacional-que-reune-uma-das-maiores-discipl-0ea809": {
+  "title": "USP integra rede internacional de pós-graduação em Direito",
+  "description": "A USP integra iniciativa internacional que reúne uma das maiores disciplinas em rede de pós-graduação em Direito. O módulo foi realizado em Buenos Aires.",
+  "status": "rejeitado",
+  "motivo": "O título original é longo e passa de 60 caracteres, então seria cortado na busca. O novo mantém o assunto principal e as palavras-chave (pós-graduação, Direito) no começo.",
+  "at": "2026-12-08",
+  "decisao": "O resumo chegou truncado. O título afirma 'rede internacional de pós-graduação em Direito' sem confirmação, e a descrição é uma frase truncada, confusa ('maiores disciplinas em rede'). Conferir a pági"
+ },
+ "grupo-de-estudos-da-usp-em-ribeirao-preto-abre-inscricoes-para-debates-87da12": {
+  "title": "USP em Ribeirão Preto abre 15 vagas: direito e cidades",
+  "description": "Grupo de estudos da USP em Ribeirão Preto abriu inscrições para debates sobre direito e cidades. São 15 vagas para estudantes e público externo.",
+  "status": "aprovado",
+  "motivo": "Título encurtado para até 60 caracteres, com o número de vagas e o local, que são informações específicas e úteis. A descrição indica o público-alvo.",
+  "at": "2026-12-08",
+  "decisao": "Título com 54 caracteres e descrição com 144. Local, vagas e público-alvo são informativos. Conferir o resumo truncado antes de publicar."
+ },
+ "especialistas-debatem-na-usp-papel-estrategico-do-pre-sal-e-politica-e-f66872": {
+  "title": "Pré-sal e política energética em debate na USP dia 11/12",
+  "description": "A USP promove na sexta, 11 de dezembro, às 14h, encontro presencial na Cidade Universitária sobre o papel estratégico do pré-sal e a política energética.",
+  "status": "aprovado",
+  "motivo": "O título original é longo. O novo começa pelo assunto e inclui a data do evento, que é futura em relação a 08/12. A descrição traz dia, hora e local, todos presentes na página.",
+  "at": "2026-12-08",
+  "decisao": "Título com 56 caracteres e descrição com 153. A data (sexta, 11/12) é coerente com o calendário e o evento ainda não aconteceu."
+ },
+ "sp-cientistas-temem-projeto-que-muda-financiamento-de-institucoes-800f4a": {
+  "title": "PL 928/2026 em SP preocupa cientistas sobre financiamento",
+  "description": "O PL 928/2026, na Alesp, mobiliza cientistas e entidades pelo receio de reduzir a autonomia financeira de instituições científicas públicas.",
+  "status": "aprovado",
+  "motivo": "O título original tem erro de grafia (\"instituções\"). O novo corrige isso e traz o número do projeto de lei como termo de busca. Tema com bom potencial para Discover e para a editoria bolsas-fomento.",
+  "at": "2026-12-08",
+  "decisao": "Título com 57 caracteres e descrição com 140. Corrige o erro de grafia, traz o número do PL e não exagera."
+ },
+ "e-uma-questao-de-representacao-diz-gregory-ferreira-apos-viralizar-com-a1faf2": {
+  "title": "Gregory Ferreira e o convite viral da defesa de doutorado",
+  "description": "Gregory Ferreira diz que sua iniciativa é “uma questão de representação”, em declaração à Revista Pesquisa FAPESP após o convite de defesa viralizar.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e começa por uma aspa. O novo põe o nome e o assunto (doutorado) no início, sem clickbait, e atribui a fala à fonte. Há chance de Discover.",
+  "at": "2026-12-08",
+  "decisao": "Título com 58 caracteres e descrição com 150. A fala é atribuída à fonte e não há clickbait."
+ },
+ "mestrado-profissional-em-meio-ambiente-urbano-e-industrial-abre-inscri-ca94d5": {
+  "title": "Mestrado em Meio Ambiente Urbano e Industrial UFPR 2027",
+  "description": "A UFPR abriu inscrições para a turma 2027 do mestrado profissional em Meio Ambiente Urbano e Industrial. São 16 vagas em Curitiba e 6 em Pontal do Paraná.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 60 caracteres. O novo mantém curso, instituição e ano. A descrição acrescenta as vagas por campus, dado que o candidato procura.",
+  "at": "2026-12-08",
+  "decisao": "Título com 55 caracteres e descrição com 154, dentro do limite. Traz curso, ano e vagas por campus."
+ },
+ "alckmin-e-o-desafio-de-organizar-o-novo-ministerio-da-seguranca-f52a6b": {
+  "title": "Alckmin e o desafio de organizar o Ministério da Segurança",
+  "description": "Análise no Jornal da USP, assinada por João Pedro Paro e Renan Theodoro de Oliveira, trata do desafio de organizar o novo Ministério da Segurança.",
+  "status": "aprovado",
+  "motivo": "O título original tem 62 caracteres e seria cortado. O novo cabe no limite, e a descrição, antes só truncada na página, passa a trazer fonte e autoria.",
+  "at": "2026-12-08",
+  "decisao": "Título com 58 caracteres e descrição com 146. Cita fonte e autoria. Tema fora do foco, mas sem problema de SEO."
  }
 }

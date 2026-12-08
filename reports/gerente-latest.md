@@ -1,33 +1,28 @@
-# Gerente Editorial — 2026-12-07
+# Gerente Editorial — 2026-12-08
 
-Aprovadas: 2 · Rejeitadas: 0
+Aprovadas: 7 · Rejeitadas: 1
 
-## Avaliação do dia (07/12/2026)
+## Avaliação do dia (08/12/2026)
 
-### Especialista em SEO: nota 8
-**Pontos bons**
-- Os dois títulos (50 e 53 caracteres) e as duas descrições (139 e 147) estão dentro dos limites.
-- Cada título traz a instituição e o assunto, o que melhora a leitura na busca.
-- Não há promessa de resultado, dado inventado ou clickbait.
-- Avisou que o resumo da Rede Gaia chegou truncado e evitou usar essa parte. Isso é boa prática.
-- A ideia de um guia sobre internacionalização e proficiência, ligado à matéria por link interno, é útil.
+### Especialista em SEO — nota 8
+**Bom:**
+- Sete de oito propostas respeitam os limites (título até 58 caracteres, descrição até 154) e não prometem nada.
+- Corrigiu erro de grafia e atribuiu a fala à fonte.
+- Avisou que três resumos chegaram truncados.
+- Apontou o desalinhamento temático de Alckmin e do pré-sal.
 
-**Melhorar**
-- O motivo do registro aparece cortado. Padronize um motivo completo.
-- Informou 54 caracteres para o título da Rede Gaia, mas a contagem real é 53. Confira as contagens.
-- A frase "Redes colaborativas fortalecem o ensino superior" é genérica. Confirme que ela vem do resumo.
-- A conversa sobre Discover ficou um pouco fora do escopo.
+**Melhorar:**
+- A proposta de USP/Direito foi enviada mesmo com resumo truncado. O título extrapola o que se vê, e a descrição repete a frase confusa da página. Se o resumo está incompleto, a proposta deve esperar a conferência.
+- As previsões de Discover não têm dado que as sustente. Tratar como hipótese.
+- Descrições perto do teto (154 de 155) deixam pouca folga.
 
-### Analista de Dados: nota 7
-**Pontos bons**
-- Deixou claro que o GA4 não está conectado e separou fatos de hipóteses.
-- Não inventou métricas.
-- As ações são práticas: conectar o GA4, ampliar editais e escrever os primeiros guias.
+### Analista de Dados — nota 7
+**Bom:**
+- Avisou com clareza que não há GA4 e separou fato de hipótese.
+- Entregou orientação prática: mais editais, guia de seleção 2027, menos homenagens isoladas.
 
-**Melhorar**
-- A amostra truncada (cerca de 25 de 75 páginas) limita as conclusões. Peça o inventário completo.
-- A sugestão de reduzir matérias cerimoniais se apoia em hipótese, e o próprio relatório admite que um corte hoje seria no escuro. Evite recomendar cortes antes de ter dados.
-- Falta priorizar as ações por impacto e esforço.
-
-### Próximo passo
-Resolver a conexão com o GA4 e rodar a checagem de títulos duplicados com o inventário completo.
+**Melhorar:**
+- A análise depende de um inventário truncado. Sem o inventário completo e sem guias, as conclusões de cobertura são frágeis.
+- As contagens são aproximadas ('cerca de 15').
+- As hipóteses sobre afiliados e audiência precisam de dados antes de orientar a pauta.
+- Priorizar a conexão do GA4 e o reenvio do inventário completo.
