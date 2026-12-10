@@ -1,0 +1,26 @@
+{
+  "id": "11bac021d15d",
+  "slug": "estudo-da-usp-reduz-respostas-prejudiciais-de-modelos-de-inteligencia-11bac0",
+  "title": "Estudo da USP reduz respostas prejudiciais de modelos de inteligência artificial",
+  "url": "https://jornal.usp.br/ciencias/estudo-da-usp-reduz-respostas-prejudiciais-de-modelos-de-inteligencia-artificial/",
+  "source": "Jornal da USP",
+  "published": "2026-12-09T13:23:52+00:00",
+  "fetched": "2026-12-10T03:07:14.389686+00:00",
+  "category": "pesquisa-ciencia",
+  "summary": "Pesquisadores desenvolveram método que diminui respostas inventadas e tendência dos sistemas de concordar excessivamente com os usuários, sem exigir novo treinamento",
+  "image": {
+    "url": "/photos/pixabay-4892048.jpg",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page": "https://pixabay.com/photos/vaccine-chemist-injection-ampoule-4892048/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
+  "license": "",
+  "body": [
+    "Pesquisadores da USP desenvolveram um método que reduz respostas prejudiciais em modelos de inteligência artificial, segundo o Jornal da USP. A técnica atua sobre dois problemas: as respostas inventadas e a tendência dos sistemas de concordar demais com os usuários.",
+    "De acordo com a informação divulgada, a abordagem funciona sem a necessidade de um novo treinamento dos modelos."
+  ],
+  "bridge_lead": "Quem pensa em ingressar em um mestrado ou doutorado deve verificar no edital se o programa exige comprovação de proficiência em língua estrangeira e de que maneira ela precisa ser apresentada.",
+  "enrich_v": 3
+}
