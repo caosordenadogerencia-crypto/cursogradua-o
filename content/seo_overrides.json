@@ -609,11 +609,11 @@
  },
  "usp-integra-iniciativa-internacional-que-reune-uma-das-maiores-discipl-0ea809": {
   "title": "USP integra rede internacional de pós-graduação em Direito",
-  "description": "A USP integra iniciativa internacional que reúne uma das maiores disciplinas em rede de pós-graduação em Direito. O módulo foi realizado em Buenos Aires.",
-  "status": "rejeitado",
-  "motivo": "O título original é longo e passa de 60 caracteres, então seria cortado na busca. O novo mantém o assunto principal e as palavras-chave (pós-graduação, Direito) no começo.",
-  "at": "2026-12-08",
-  "decisao": "O resumo chegou truncado. O título afirma 'rede internacional de pós-graduação em Direito' sem confirmação, e a descrição é uma frase truncada, confusa ('maiores disciplinas em rede'). Conferir a pági"
+  "description": "A USP integra iniciativa internacional de pós-graduação em Direito. O módulo Direito Privado e Direitos Fundamentais foi realizado em Buenos Aires.",
+  "status": "aprovado",
+  "motivo": "O slug e o título atual são longos e truncam na busca. A proposta coloca no início o assunto principal (USP, rede internacional, pós-graduação em Direito) e a descrição traz o módulo e a cidade, que c",
+  "at": "2026-12-09",
+  "decisao": "Título com 58 caracteres e descrição com cerca de 147, dentro dos limites. Sem promessa, clickbait ou número inventado. Módulo e cidade constam no resumo. Único ponto de atenção: 'rede' no título é si"
  },
  "grupo-de-estudos-da-usp-em-ribeirao-preto-abre-inscricoes-para-debates-87da12": {
   "title": "USP em Ribeirão Preto abre 15 vagas: direito e cidades",

@@ -1,28 +1,30 @@
-# Gerente Editorial — 2026-12-08
+# Gerente Editorial — 2026-12-09
 
-Aprovadas: 7 · Rejeitadas: 1
+Aprovadas: 1 · Rejeitadas: 0
 
-## Avaliação do dia (08/12/2026)
+## Avaliação da rodada
 
-### Especialista em SEO — nota 8
-**Bom:**
-- Sete de oito propostas respeitam os limites (título até 58 caracteres, descrição até 154) e não prometem nada.
-- Corrigiu erro de grafia e atribuiu a fala à fonte.
-- Avisou que três resumos chegaram truncados.
-- Apontou o desalinhamento temático de Alckmin e do pré-sal.
+### Especialista em SEO — nota 7,5
+**Pontos fortes**
+- Título e descrição dentro dos limites, com o assunto principal no início.
+- Não inventou dados. Ao perceber que o resumo vinha cortado, evitou citar participantes e números.
+- Foi transparente sobre a falta de métricas e sugeriu link interno.
 
-**Melhorar:**
-- A proposta de USP/Direito foi enviada mesmo com resumo truncado. O título extrapola o que se vê, e a descrição repete a frase confusa da página. Se o resumo está incompleto, a proposta deve esperar a conferência.
-- As previsões de Discover não têm dado que as sustente. Tratar como hipótese.
-- Descrições perto do teto (154 de 155) deixam pouca folga.
+**A melhorar**
+- O motivo da proposta aparece truncado no registro. Deve ser enviado completo.
+- 'Rede' no título é uma leve reformulação de 'iniciativa'. Convém manter o termo da fonte ou confirmar no texto completo.
+- Só houve uma proposta. Se o resumo estava cortado, vale pedir o texto completo e ampliar a cobertura.
 
 ### Analista de Dados — nota 7
-**Bom:**
-- Avisou com clareza que não há GA4 e separou fato de hipótese.
-- Entregou orientação prática: mais editais, guia de seleção 2027, menos homenagens isoladas.
+**Pontos fortes**
+- Avisou logo de início que não há métricas reais (GA4 desconectado) e que o inventário estava truncado.
+- Separou bem fato de hipótese, o que evita decisões sem base.
+- As ações são práticas: conectar o GA4, reenviar o inventário completo e priorizar editais e guias.
 
-**Melhorar:**
-- A análise depende de um inventário truncado. Sem o inventário completo e sem guias, as conclusões de cobertura são frágeis.
-- As contagens são aproximadas ('cerca de 15').
-- As hipóteses sobre afiliados e audiência precisam de dados antes de orientar a pauta.
-- Priorizar a conexão do GA4 e o reenvio do inventário completo.
+**A melhorar**
+- A orientação editorial (cortar homenagens, cobrir mais editais) se apoia em hipóteses. Deveria ser tratada como teste, não como diretriz.
+- Faltou ligar a análise às páginas da rodada, como a nota da USP.
+- Contagens aproximadas ('cerca de') reduzem a utilidade. Com o inventário completo, trazer números exatos.
+
+### Próximos passos
+Resolver a conexão com o GA4 e o envio do inventário completo. Sem isso, a priorização continua baseada só em boas práticas.
