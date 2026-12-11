@@ -240,7 +240,7 @@ def pixabay_photo(category: str, seed: str, queries: dict, cache: dict, key: str
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=25) as r:
                 data = json.loads(r.read().decode("utf-8"))
             entry = {"at": time.time(), "photos": [{
-                "id": h["id"], "image": h["largeImageURL"], "credit": h.get("user", ""),
+                "id": h["id"], "image": h["webformatURL"], "credit": h.get("user", ""),
                 "credit_url": f"https://pixabay.com/users/{h.get('user', '')}-{h.get('user_id', '')}/",
                 "page": h.get("pageURL", "")} for h in data.get("hits", [])[:12]]}
             cache[ck] = entry
