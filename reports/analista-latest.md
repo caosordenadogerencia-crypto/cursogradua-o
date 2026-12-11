@@ -1,38 +1,32 @@
-# Analista de Dados — 2026-12-09
+# Analista de Dados — 2026-12-10
 
-# Radar Pós: análise de 09/12/2026
+# Radar Pós: leitura do inventário (10/12/2026)
 
-**Aviso: não há métricas reais.** O GA4 não está conectado. Não consigo dizer o que gera cliques em afiliados e banners, nem onde há queda de tráfego. O que segue vem só do inventário, e a lista recebida está truncada (aparecem cerca de 27 das 83 páginas, de 09/11 a 01/12).
+**⚠️ Sem métricas reais:** o GA4 não está conectado. Não há dados de cliques em afiliados, banners, tráfego ou queda. O que segue vem só do inventário, e a amostra recebida mostra 27 das 91 páginas (9/11 a 1/12), com o último item cortado.
 
 ## FATO (o que o inventário mostra)
 
-- **Editorias na amostra:** `pesquisa-ciencia` domina (cerca de 15 itens). Depois vêm `editais-selecoes` (4), `doutorado` (4), `carreira` (2) e `politica-avaliacao` (2).
-- **Fontes:** UFSC é a mais frequente (cerca de 8 itens), seguida de Agência Bori (6), UFRJ, UFG e USP/Jornal da USP.
-- **Temas recorrentes:**
-  - seleções de mestrado e doutorado (UFSC, UFPR, USP);
-  - títulos de professor emérito (UFRJ ×2, UnB);
-  - inteligência artificial (UFSC, Bori);
-  - cotas e permanência estudantil (Bori ×2);
-  - avaliação da Capes (PIBID/UFF, visita à USP).
-- Na amostra, `editais-selecoes` e `doutorado` têm só 8 itens somados, contra cerca de 15 de ciência.
+- **Distribuição por editoria (amostra de 27):** pesquisa-ciencia 16, doutorado 4, editais-selecoes 3, carreira 2, politica-avaliacao 2.
+- **Fontes mais frequentes:** UFSC (6), Agência Bori (5), UFRJ (3), UFG (3).
+- **Temas recorrentes:** IA (3 pautas), títulos e prêmios (emérito UFRJ/UnB, melhor artigo UFSC, iGEM-USP, Mercosul) e acesso/permanência no ensino superior (racismo, cotistas).
+- **Editais abertos:** UFSC (Eng. de Alimentos e Recursos Genéticos Vegetais), USP (Nutrição em Saúde Pública) e UFPR (Zoologia, ingresso em 2027).
+- **Sem datas após 1/12** na amostra, apesar de hoje ser 10/12.
 
-## HIPÓTESES (sem dado para confirmar)
+## HIPÓTESE (não confirmada por dados)
 
-- Editais de seleção tendem a ter intenção de busca alta e boa aderência a links de afiliado (cursos, preparatórios, revisão de textos), mas isso precisa de teste.
-- Notícias de prêmios e homenagens institucionais (emérito, menção honrosa) provavelmente têm pouco potencial de busca e de conversão.
-- Cotas, racismo e permanência podem render tráfego orgânico e compartilhamento, mas não há evidência aqui.
-- A cobertura parece depender de releases de poucas fontes. Isso pode limitar a diferenciação.
+- Os editais de mestrado/doutorado são provavelmente as páginas com maior potencial de clique em afiliado (cursos, preparatórios, bolsas), mas só 3 a 4 aparecem na amostra.
+- A editoria *pesquisa-ciencia* concentra volume, mas pode ter baixa intenção comercial.
+- Parte da classificação parece inconsistente: o prêmio Mercosul, o concurso 3MT e a pesquisa sobre Política de Comunicação estão em "doutorado". Isso pode distorcer qualquer análise por editoria.
+- Há risco de dependência de poucas fontes (UFSC e Bori) e de pautas institucionais, que têm pouco diferencial.
 
-## Orientação editorial
+## O que não dá para afirmar
 
-- **Cobrir mais:** editais de mestrado e doutorado com ingresso em 2027, avaliação Capes e IA na pós.
-- **Cortar ou condensar:** homenagens e prêmios institucionais sem utilidade prática para o candidato.
-- **Guias a escrever primeiro:** "Como escolher um programa de mestrado/doutorado" e "Como se preparar para seleções 2027", ligados aos editais já publicados.
+Quais páginas estão em alta, quais caíram e quais geram cliques. Qualquer ranking seria invenção.
 
 ## Ações para a redação
 
-1. Conectar o GA4 e configurar eventos de clique em afiliados e banners. Sem isso, qualquer priorização é palpite.
-2. Reenviar o inventário completo (83 páginas) para uma análise sem viés de amostra.
-3. Aumentar a cobertura de editais de seleção, com prazos e requisitos destacados no topo.
-4. Reduzir notícias de homenagens e prêmios a notas curtas.
-5. Produzir o guia de seleções 2027 e linká-lo de cada notícia de edital, para testar o potencial de cliques.
+1. **Conectar o GA4** e marcar eventos de clique em afiliado e banner. Sem isso, a pauta continua no escuro.
+2. **Enviar o inventário completo** (91 páginas, com datas de dezembro) para refazer a leitura.
+3. **Guias primeiro:** priorizar guias evergreen ligados aos editais (como se inscrever em mestrado/doutorado, calendário de seleções 2027, documentos e bolsas), apoiados nos editais já publicados.
+4. **Reforçar editais e carreira**, que têm utilidade prática e potencial de monetização, e reduzir pautas puramente cerimoniais (títulos eméritos, feiras) até haver dados que as justifiquem.
+5. **Revisar a taxonomia**: reclassificar itens de "doutorado" que são prêmios ou eventos e diversificar as fontes além de UFSC e Bori.

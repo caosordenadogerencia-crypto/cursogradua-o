@@ -662,5 +662,69 @@
   "motivo": "O título original tem 62 caracteres e seria cortado. O novo cabe no limite, e a descrição, antes só truncada na página, passa a trazer fonte e autoria.",
   "at": "2026-12-08",
   "decisao": "Título com 58 caracteres e descrição com 146. Cita fonte e autoria. Tema fora do foco, mas sem problema de SEO."
+ },
+ "estudo-da-usp-reduz-respostas-prejudiciais-de-modelos-de-inteligencia-11bac0": {
+  "title": "USP reduz respostas prejudiciais em modelos de IA",
+  "description": "Pesquisadores da USP criaram um método que reduz respostas inventadas e a tendência de a IA concordar demais com usuários, segundo o Jornal da USP.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e pode ser cortado nos resultados. A versão nova abre com o assunto principal (USP e IA), e a descrição explica os dois problemas tratados. IA é um tema recorrente e tem bom ",
+  "at": "2026-12-10",
+  "decisao": "Título com 49 caracteres e descrição com cerca de 147, dentro dos limites. Descreve o estudo sem prometer nada e sem inventar dado."
+ },
+ "cientistas-chineses-discutem-em-ribeirao-preto-os-efeitos-de-contamina-b925da": {
+  "title": "Academia Chinesa de Ciências debate contaminantes na USP",
+  "description": "Academia Chinesa de Ciências visitou a USP em Ribeirão Preto para debater contaminantes na saúde e projetos conjuntos, segundo o Jornal da USP.",
+  "status": "aprovado",
+  "motivo": "O título passa a começar pela instituição e inclui 'contaminantes' e 'USP'. A descrição traz o local e o objetivo do encontro, sem acrescentar dados.",
+  "at": "2026-12-10",
+  "decisao": "Dentro dos limites, assunto no começo e descrição sem dado novo."
+ },
+ "pesquisador-da-usp-e-selecionado-para-um-dos-programas-de-pesquisa-mai-d7ccf8": {
+  "title": "Pesquisador da USP é selecionado em programa do Google",
+  "description": "Jorge Luiz Franco integra lista de 148 pesquisadores de 38 países em programa do Google, com US$ 15 mil anuais, segundo o Jornal da USP.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 90 caracteres e seria cortado. A descrição passa a trazer os números do resumo (148 pesquisadores, 38 países, US$ 15 mil anuais). Está na editoria bolsas-fomento, que tem",
+  "at": "2026-12-10",
+  "decisao": "Os números (148 pesquisadores, 38 países, US$ 15 mil) vêm do resumo, segundo o SEO. Título com 54 caracteres e descrição com cerca de 137."
+ },
+ "ciencias-indigenas-sao-sistemas-autonomos-de-conhecimento-propoe-estud-377d80": {
+  "title": "Ciências indígenas são sistemas autônomos, propõe estudo",
+  "description": "Estudo com coautoria de pesquisadora da UFSC propõe reconhecer as ciências indígenas como sistemas autônomos de conhecimento, segundo a universidade.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 100 caracteres. A versão nova mantém o assunto no começo e cabe no limite. O tema é específico e tem boa chance no Discover. Não citei a revista porque o nome aparece trunca",
+  "at": "2026-12-10",
+  "decisao": "Título com 56 caracteres e descrição com cerca de 147. Atribui a tese ao estudo ('propõe') e não cita a revista, cujo nome estava truncado."
+ },
+ "pesquisadores-da-usp-discutem-nova-emenda-da-seguranca-publica-com-aut-6b6a20": {
+  "title": "Nova emenda da segurança pública é debatida na USP",
+  "description": "Debate na Faculdade de Direito da USP reuniu parlamentares, pesquisadores e especialistas sobre a emenda da segurança pública, diz o Jornal da USP.",
+  "status": "aprovado",
+  "motivo": "O assunto principal (emenda da segurança pública) vai para o começo do título. A descrição identifica o local e quem participou. O tema tem apelo de busca, mas pouca ligação com pós-graduação.",
+  "at": "2026-12-10",
+  "decisao": "Dentro dos limites e sem promessa nem clickbait. Os termos 'parlamentares' e 'Faculdade de Direito' devem ser conferidos no resumo completo antes de publicar. A ligação com pós-graduação é fraca."
+ },
+ "ufsc-oferece-curso-online-gratuito-de-divulgacao-cientifica-no-linkedi-951b29": {
+  "title": "Curso gratuito de divulgação científica no LinkedIn, UFSC",
+  "description": "UFSC tem inscrições abertas até 31 de dezembro para o curso online gratuito Ciência no Feed, de divulgação científica no LinkedIn para pesquisadores.",
+  "status": "aprovado",
+  "motivo": "O prazo de 31/12 está no resumo e é o principal gancho de clique, então entrou na descrição. 'Curso gratuito' e 'divulgação científica' ficam no título como termos de busca. Tem utilidade prática para",
+  "at": "2026-12-10",
+  "decisao": "O prazo de 31/12 está no resumo e ainda é válido. Título com 57 caracteres e descrição com cerca de 149, ambos no limite."
+ },
+ "do-ciberespaco-ao-espaco-publico-praticas-socioespaciais-em-uma-geraca-a3e150": {
+  "title": "Do ciberespaço ao espaço público: práticas socioespaciais",
+  "description": "Texto publicado no Jornal da USP por Alex Mora López, doutorando no Instituto de Arquitetura e Urbanismo da USP, e José Miguel Fuentes, doutorando.",
+  "status": "rejeitado",
+  "motivo": "O título original é cortado no fim. A versão nova mantém o tema principal e cabe no limite. A descrição destaca os autores doutorandos, o que justifica a editoria. O resumo recebido está truncado, ent",
+  "at": "2026-12-10",
+  "decisao": "A descrição é só uma linha de autoria, sem dizer do que trata o texto, e termina com 'doutorando' sem vínculo, sinal de resumo truncado. O título também cortou parte do original. Reenviar com o resumo"
+ },
+ "monografia-de-pesquisador-da-ufsc-conquista-primeiro-lugar-em-premio-n-ed6c71": {
+  "title": "Monografia de pesquisador da UFSC vence prêmio nacional",
+  "description": "George Jolkesky, egresso de Relações Internacionais da UFSC, conquistou o primeiro lugar na categoria Graduação de um prêmio nacional, segundo a UFSC.",
+  "status": "aprovado",
+  "motivo": "O título fica mais curto e direto, com 'monografia', 'UFSC' e 'prêmio nacional' como termos de busca. A descrição traz o nome, o curso e a categoria, que estão no resumo. O nome do prêmio não aparece ",
+  "at": "2026-12-10",
+  "decisao": "Título com 54 caracteres e descrição com cerca de 150. Nome, curso e categoria vêm do resumo, e o prêmio não é citado porque o nome não aparece."
  }
 }
