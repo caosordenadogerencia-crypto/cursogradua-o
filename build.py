@@ -671,7 +671,9 @@ def build(preview: bool):
         if edit:
             side_html += "<div class='side-box'><h3>Editais e seleções</h3><div class='rows'>" + "".join(story_row(n) for n in edit) + "</div></div>"
         side_html += "</aside>"
-        home = f"<div class='portal'><div class='portal-main'>{lead}{guides_band}{grid_html}{more_html}</div>{side_html}</div>"
+        h1 = ("<h1 style='position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap'>"
+              "Notícias de pós-graduação, mestrado e doutorado</h1>")
+        home = f"<div class='portal'>{h1}<div class='portal-main'>{lead}{guides_band}{grid_html}{more_html}</div>{side_html}</div>"
     else:
         home = home_guides
     page("/", f"{site['name']} — {site['home_title_suffix']}", site["tagline"], home, home_ld)
