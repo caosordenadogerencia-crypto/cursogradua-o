@@ -712,12 +712,12 @@
   "decisao": "O prazo de 31/12 está no resumo e ainda é válido. Título com 57 caracteres e descrição com cerca de 149, ambos no limite."
  },
  "do-ciberespaco-ao-espaco-publico-praticas-socioespaciais-em-uma-geraca-a3e150": {
-  "title": "Do ciberespaço ao espaço público: práticas socioespaciais",
-  "description": "Texto publicado no Jornal da USP por Alex Mora López, doutorando no Instituto de Arquitetura e Urbanismo da USP, e José Miguel Fuentes, doutorando.",
-  "status": "rejeitado",
-  "motivo": "O título original é cortado no fim. A versão nova mantém o tema principal e cabe no limite. A descrição destaca os autores doutorandos, o que justifica a editoria. O resumo recebido está truncado, ent",
-  "at": "2026-12-10",
-  "decisao": "A descrição é só uma linha de autoria, sem dizer do que trata o texto, e termina com 'doutorando' sem vínculo, sinal de resumo truncado. O título também cortou parte do original. Reenviar com o resumo"
+  "title": "Do ciberespaço ao espaço público: geração jovem",
+  "description": "Texto no Jornal da USP, assinado por doutorandos, trata de práticas socioespaciais de uma geração jovem entre o ciberespaço e o espaço público.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 60 caracteres e seria cortado. A versão mantém o tema e a descrição deixa claro que é texto de doutorandos. Baixa chance de Discover, por ser um texto de opinião acadêmic",
+  "at": "2026-12-11",
+  "decisao": "Título com 47 caracteres e descrição com cerca de 143, sem promessa nem clickbait. O título é um pouco vago. Conferir o texto completo, pois o resumo veio truncado."
  },
  "monografia-de-pesquisador-da-ufsc-conquista-primeiro-lugar-em-premio-n-ed6c71": {
   "title": "Monografia de pesquisador da UFSC vence prêmio nacional",
@@ -726,5 +726,37 @@
   "motivo": "O título fica mais curto e direto, com 'monografia', 'UFSC' e 'prêmio nacional' como termos de busca. A descrição traz o nome, o curso e a categoria, que estão no resumo. O nome do prêmio não aparece ",
   "at": "2026-12-10",
   "decisao": "Título com 54 caracteres e descrição com cerca de 150. Nome, curso e categoria vêm do resumo, e o prêmio não é citado porque o nome não aparece."
+ },
+ "enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso-dd0f23": {
+  "title": "Enade: 81% em EAD e tecnológicos são 1º da família no curso",
+  "description": "Segundo o Enade, 81% dos concluintes de cursos tecnológicos e EAD em 2025 são os primeiros da família no ensino superior; no presencial, 57%.",
+  "status": "aprovado",
+  "motivo": "Assunto principal e dado no começo do título, sem clickbait. Os 57% do presencial entram na descrição para dar contexto e aumentar a chance de Discover.",
+  "at": "2026-12-11",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 141, ambos dentro do limite. Dado e fonte claros, sem clickbait nem promessa."
+ },
+ "censo-54-dos-alunos-na-pos-graduacao-sao-mulheres-079849": {
+  "title": "Pós-graduação: 54% dos alunos são mulheres, aponta Censo",
+  "description": "Segundo a Agência Brasil, o Censo mostra que 54% dos alunos da pós-graduação são mulheres. Reportagem traz a geógrafa potiguar Larissa Queiroz.",
+  "status": "aprovado",
+  "motivo": "Põe a palavra-chave \"pós-graduação\" no início do título, o que ajuda a busca e o Discover. A descrição cita a fonte e o dado central, e o resumo original estava truncado.",
+  "at": "2026-12-11",
+  "decisao": "Título com 56 caracteres e descrição com cerca de 143. Palavra-chave no início, fonte citada e dado central informativo. Conferir o texto completo, pois o resumo veio truncado."
+ },
+ "ufsc-sedia-seminario-interdisciplinar-de-pesquisa-em-saude-coletiva-em-8228b6": {
+  "title": "Seminário de Saúde Coletiva na UFSC: 16 e 17 de fevereiro",
+  "description": "Programas de Nutrição e Saúde Coletiva da UFSC promovem seminário de pesquisa nos dias 16 e 17 de fevereiro de 2027, voltado a professores e estudantes.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e foi cortado para caber em 60 caracteres. A descrição inclui o ano de 2027, a data completa e o público do evento, o que ajuda quem busca eventos acadêmicos.",
+  "at": "2026-12-11",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 152, dentro do limite. Data, ano e público informados, sem promessa."
+ },
+ "a-trincheira-tropical-de-ruy-castro-e05b6b": {
+  "title": "A trincheira tropical de Ruy Castro, por pesquisador da USP",
+  "description": "Jornal da USP publica texto de Daniel Afonso da Silva, pesquisador do Núcleo de Pesquisas em Relações Internacionais da USP, sobre Ruy Castro.",
+  "status": "aprovado",
+  "motivo": "O título original era curto e sem contexto. Incluir a autoria institucional dá credibilidade, e a descrição fica acima de 110 caracteres. Baixa utilidade para o candidato à pós.",
+  "at": "2026-12-11",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 142. Autoria e instituição constam no resumo, sem clickbait. Pauta de baixa prioridade para o público de pós."
  }
 }
