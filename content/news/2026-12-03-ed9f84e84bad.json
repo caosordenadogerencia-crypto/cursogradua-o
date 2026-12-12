@@ -8,7 +8,14 @@
   "fetched": "2026-12-03T10:17:09.815544+00:00",
   "category": "pesquisa-ciencia",
   "summary": "",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-563425.jpg",
+    "credit": "DarkoStojanovic",
+    "credit_url": "https://pixabay.com/users/DarkoStojanovic-638422/",
+    "page": "https://pixabay.com/photos/medic-hospital-laboratory-medical-563425/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Um estudo identificou uma nova espécie de morcego-cara-de-cachorro na Mata Atlântica, segundo a Agência Bori."

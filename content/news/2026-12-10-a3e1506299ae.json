@@ -8,7 +8,14 @@
   "fetched": "2026-12-10T19:44:15.639090+00:00",
   "category": "doutorado",
   "summary": "Por Alex Mora López, doutorando no Instituto de Arquitetura e Urbanismo da USP, e José Miguel Fuentes, doutorando na Pontificia Universidad Católica de Chile",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-217043.jpg",
+    "credit": "PublicDomainPictures",
+    "credit_url": "https://pixabay.com/users/PublicDomainPictures-14/",
+    "page": "https://pixabay.com/photos/lab-research-chemistry-test-217043/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "O Jornal da USP publicou o texto \"Do ciberespaço ao espaço público: práticas socioespaciais em uma geração jovem\", assinado por Alex Mora López, doutorando no Instituto de Arquitetura e Urbanismo da USP, e por José Miguel Fuentes, doutorando na Pontificia Universidad Católica de Chile."

@@ -8,7 +8,14 @@
   "fetched": "2026-12-04T07:57:53.319873+00:00",
   "category": "pesquisa-ciencia",
   "summary": "A contribuição de pesquisadores da Universidade Federal de Santa Catarina (UFSC) nas pesquisas com a uva branca PIWI Felicia foi destaque na coluna da jornalista Estela Benetti, publicada no portal NSC Total. O vinho produzido com essa variedade de uva…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-563425.jpg",
+    "credit": "DarkoStojanovic",
+    "credit_url": "https://pixabay.com/users/DarkoStojanovic-638422/",
+    "page": "https://pixabay.com/photos/medic-hospital-laboratory-medical-563425/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Segundo a UFSC, a participação de pesquisadores da universidade nos estudos com a uva branca PIWI Felicia foi destaque na coluna da jornalista Estela Benetti, publicada no portal NSC Total.",

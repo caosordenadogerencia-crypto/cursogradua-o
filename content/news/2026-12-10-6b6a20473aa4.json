@@ -8,7 +8,14 @@
   "fetched": "2026-12-10T19:44:15.639090+00:00",
   "category": "pesquisa-ciencia",
   "summary": "Debate na Faculdade de Direito da USP reuniu parlamentares, pesquisadores e especialistas para discutir as mudanças na segurança pública, o enfrentamento ao crime organizado e os novos papéis das instituições policiais",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-7582098.jpg",
+    "credit": "u_ys074yedl6",
+    "credit_url": "https://pixabay.com/users/u_ys074yedl6-31137874/",
+    "page": "https://pixabay.com/photos/test-tubes-laboratory-medical-7582098/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Um debate realizado na Faculdade de Direito da USP reuniu parlamentares, pesquisadores e especialistas para discutir a nova emenda da segurança pública, segundo o Jornal da USP.",

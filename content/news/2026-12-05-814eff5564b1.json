@@ -8,7 +8,14 @@
   "fetched": "2026-12-05T22:42:42.218116+00:00",
   "category": "editais-selecoes",
   "summary": "Um edital do Instituto Relva oferece, até a próxima quinta-feira (10), inscrições para concorrer a bolsas para pesquisadores que queiram integrar uma equipe multidisciplinar de estudos de restauração e desenvolvimento sustentável da Caatinga. O apoio…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-4118058.jpg",
+    "credit": "silviarita",
+    "credit_url": "https://pixabay.com/users/silviarita-3142410/",
+    "page": "https://pixabay.com/photos/woman-books-teen-to-study-to-learn-4118058/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "CC BY 3.0 BR (atribuição)",
   "body": [
     "Um edital do Instituto Relva está com inscrições abertas até a próxima quinta-feira (10) para bolsas destinadas a pesquisadores. Os selecionados integrarão uma equipe multidisciplinar dedicada a estudos de restauração e desenvolvimento sustentável da Caatinga.",

@@ -8,7 +8,14 @@
   "fetched": "2026-12-01T06:55:03.858759+00:00",
   "category": "pesquisa-ciencia",
   "summary": "Entenda o que é ciência cidadã e como registros feitos pela população ajudam pesquisadores a mapear espécies, acompanhar […]",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2815641.jpg",
+    "credit": "jarmoluk",
+    "credit_url": "https://pixabay.com/users/jarmoluk-143740/",
+    "page": "https://pixabay.com/photos/laboratory-analysis-chemistry-2815641/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Segundo a UFPR, uma foto tirada no quintal de casa pode ajudar em descobertas científicas. A universidade explica o que é ciência cidadã e como os registros feitos pela população ajudam pesquisadores a mapear espécies e acompanhar processos da natureza."

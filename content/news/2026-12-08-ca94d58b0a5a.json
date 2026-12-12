@@ -8,7 +8,14 @@
   "fetched": "2026-12-08T20:29:20.274895+00:00",
   "category": "editais-selecoes",
   "summary": "São ofertadas 16 vagas para Curitiba e 6 para Pontal do Paraná, com previsão de início para o […]",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-4118058.jpg",
+    "credit": "silviarita",
+    "credit_url": "https://pixabay.com/users/silviarita-3142410/",
+    "page": "https://pixabay.com/photos/woman-books-teen-to-study-to-learn-4118058/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "A UFPR abriu inscrições para a turma 2027 do mestrado profissional em Meio Ambiente Urbano e Industrial. Ao todo, são ofertadas 16 vagas para Curitiba e 6 para Pontal do Paraná."

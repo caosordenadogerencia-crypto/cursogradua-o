@@ -8,7 +8,14 @@
   "fetched": "2026-12-08T05:04:06.226587+00:00",
   "category": "pesquisa-ciencia",
   "summary": "Mais de 80 professores e estudantes participaram do módulo \"Direito Privado e Direitos Fundamentais\", em evento realizado no final de novembro em Buenos Aires",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-7582098.jpg",
+    "credit": "u_ys074yedl6",
+    "credit_url": "https://pixabay.com/users/u_ys074yedl6-31137874/",
+    "page": "https://pixabay.com/photos/test-tubes-laboratory-medical-7582098/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "A USP integra uma iniciativa internacional que reúne uma das maiores disciplinas em rede de pós-graduação em Direito, segundo o Jornal da USP.",

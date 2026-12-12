@@ -8,7 +8,14 @@
   "fetched": "2026-12-03T10:17:09.815544+00:00",
   "category": "doutorado",
   "summary": "Comunidade acadêmica pode participar até 14/12, respondendo ao questionário eletrônico Texto: Versanna Carvalho Sete anos depois da aprovação da Política de Comunicação da Universidade Federal de Goiás em maio de 2019, uma pesquisa de doutorado do Programa de…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-6257392.jpg",
+    "credit": "supratimdas054",
+    "credit_url": "https://pixabay.com/users/supratimdas054-21638892/",
+    "page": "https://pixabay.com/photos/plant-seedling-researcher-hands-6257392/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Uma pesquisa de doutorado quer avaliar os impactos da Política de Comunicação da Universidade Federal de Goiás, aprovada em maio de 2019, sete anos após sua aprovação, segundo a UFG.",

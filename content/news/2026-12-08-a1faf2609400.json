@@ -8,7 +8,14 @@
   "fetched": "2026-12-08T20:29:20.274895+00:00",
   "category": "doutorado",
   "summary": "",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-6257392.jpg",
+    "credit": "supratimdas054",
+    "credit_url": "https://pixabay.com/users/supratimdas054-21638892/",
+    "page": "https://pixabay.com/photos/plant-seedling-researcher-hands-6257392/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Gregory Ferreira afirma que sua iniciativa é \"uma questão de representação\", em declaração publicada pela Revista Pesquisa FAPESP. A fala veio depois de o convite para a defesa de seu doutorado viralizar."

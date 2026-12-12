@@ -8,7 +8,14 @@
   "fetched": "2026-12-04T17:02:11.343596+00:00",
   "category": "doutorado",
   "summary": "Realizada durante tese de doutorado na USP, proposta foi avaliada em três estudos de caso com aplicações voltadas à indústria",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2815641.jpg",
+    "credit": "jarmoluk",
+    "credit_url": "https://pixabay.com/users/jarmoluk-143740/",
+    "page": "https://pixabay.com/photos/laboratory-analysis-chemistry-2815641/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Uma pesquisa desenvolvida durante tese de doutorado na USP propõe uma arquitetura para integrar inteligência artificial à rotina industrial, segundo o Jornal da USP.",

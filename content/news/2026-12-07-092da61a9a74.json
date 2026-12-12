@@ -8,7 +8,14 @@
   "fetched": "2026-12-08T05:04:06.226587+00:00",
   "category": "editais-selecoes",
   "summary": "Candidatos podem se inscrever até o dia 14 de fevereiro de 2027, diretamente no Sistema Integrado de Gestão Acadêmica […]",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-10544994.jpg",
+    "credit": "Feygrace",
+    "credit_url": "https://pixabay.com/users/Feygrace-51357910/",
+    "page": "https://pixabay.com/photos/student-young-woman-headphones-10544994/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "O Programa de Pós-Graduação em Fisiologia da UFPR abriu inscrições para mestrado e doutorado. Segundo a universidade, os candidatos podem se inscrever até 14 de fevereiro de 2027, diretamente no Sistema Integrado de Gestão Acadêmica."

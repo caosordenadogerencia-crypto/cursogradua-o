@@ -8,7 +8,14 @@
   "fetched": "2026-12-10T19:44:15.639090+00:00",
   "category": "pesquisa-ciencia",
   "summary": "A resposta à crise climática e à perda de biodiversidade pode ser mais eficaz se diferentes tradições científicas participarem das decisões. É o que propõe um estudo liderado por pesquisadores brasileiros e publicado na Proceedings of the National Academy of…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-6257392.jpg",
+    "credit": "supratimdas054",
+    "credit_url": "https://pixabay.com/users/supratimdas054-21638892/",
+    "page": "https://pixabay.com/photos/plant-seedling-researcher-hands-6257392/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Segundo a UFSC, um estudo com coautoria de uma pesquisadora da universidade propõe que as ciências indígenas sejam reconhecidas como sistemas autônomos de conhecimento.",

@@ -8,7 +8,14 @@
   "fetched": "2026-12-04T17:02:11.343596+00:00",
   "category": "doutorado",
   "summary": "Pesquisa da Faculdade de Medicina de Ribeirão Preto sobre câncer de pênis venceu na área de inclusão social e cultural e redução das desigualdades. A unidade também recebeu as duas menções em Ciências Biológicas",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2815641.jpg",
+    "credit": "jarmoluk",
+    "credit_url": "https://pixabay.com/users/jarmoluk-143740/",
+    "page": "https://pixabay.com/photos/laboratory-analysis-chemistry-2815641/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Segundo o Jornal da USP, o campus de Ribeirão Preto foi premiado e recebeu duas menções honrosas por teses de doutorado. A pesquisa da Faculdade de Medicina de Ribeirão Preto sobre câncer de pênis venceu na área de inclusão social e cultural e redução das desigualdades.",

@@ -8,7 +8,14 @@
   "fetched": "2026-12-11T15:38:29.604221+00:00",
   "category": "pesquisa-ciencia",
   "summary": "Os programas de pós-graduação em Nutrição e em Saúde Coletiva da Universidade Federal de Santa Catarina (UFSC) promovem, em 16 e 17 de fevereiro de 2027, o Seminário Interdisciplinar de Pesquisa em Saúde Coletiva, voltado a professores e estudantes de…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-563425.jpg",
+    "credit": "DarkoStojanovic",
+    "credit_url": "https://pixabay.com/users/DarkoStojanovic-638422/",
+    "page": "https://pixabay.com/photos/medic-hospital-laboratory-medical-563425/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Os programas de pós-graduação em Nutrição e em Saúde Coletiva da UFSC vão promover o Seminário Interdisciplinar de Pesquisa em Saúde Coletiva nos dias 16 e 17 de fevereiro de 2027, segundo a universidade.",

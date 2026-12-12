@@ -8,7 +8,14 @@
   "fetched": "2026-12-08T05:04:06.226587+00:00",
   "category": "editais-selecoes",
   "summary": "São 15 vagas para estudantes de graduação e pós-graduação e para o público externo, com prioridade para integrantes de movimentos sociais entre os candidatos da comunidade",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2557396.jpg",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page": "https://pixabay.com/photos/people-girls-women-students-2557396/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Um grupo de estudos da USP em Ribeirão Preto abriu inscrições para debates sobre direito e cidades, segundo o Jornal da USP.",

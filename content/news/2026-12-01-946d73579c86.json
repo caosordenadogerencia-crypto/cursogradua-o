@@ -8,7 +8,14 @@
   "fetched": "2026-12-02T05:49:41.614644+00:00",
   "category": "politica-avaliacao",
   "summary": "Antonio Gomes de Souza Filho foi um dos palestrantes do seminário “A Universidade Imortal”, que marcou o início das atividades da Cátedra Eunice Durham, do Instituto de Estudos Avançados",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-7692052.jpg",
+    "credit": "NguyenHoangThach",
+    "credit_url": "https://pixabay.com/users/NguyenHoangThach-28935668/",
+    "page": "https://pixabay.com/photos/architect-building-palace-saigon-7692052/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "O presidente da Capes, Antonio Gomes de Souza Filho, visitou a Reitoria da USP e participou de um seminário sobre avaliação institucional, segundo o Jornal da USP.",
