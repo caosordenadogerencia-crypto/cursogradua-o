@@ -1,10 +1,10 @@
-# Especialista em SEO — 2026-12-11
+# Especialista em SEO — 2026-12-12
 
-5 proposta(s) válida(s) registrada(s).
+2 proposta(s) válida(s) registrada(s).
 
 ## Observações
-- As 5 páginas recebidas são notícias. O inventário visível não traz guias, então não há como checar títulos duplicados entre guias e notícias.
-- Enade e Censo são as melhores candidatas ao Discover: dado numérico claro, tema de educação superior e relevância ampla. Vale reforçar o link interno delas para guias de pós-graduação.
-- O resumo do Censo e o da página sobre ciberespaço chegaram truncados. Convém conferir o texto completo antes de publicar as descrições.
-- 'A trincheira tropical de Ruy Castro' e o seminário da UFSC têm pouca utilidade para quem busca ingresso na pós. O ganho de SEO é pequeno, então vale priorizar editais e guias.
-- Sem GA4 conectado, não há CTR, impressões nem consultas de busca. As propostas seguem apenas boas práticas editoriais e precisam ser validadas depois com dados reais do Search Console.
+- Só duas páginas vieram sem proposta, ambas de 11/12/2026. As demais do inventário (cerca de 97) não foram enviadas, então não há como checar títulos duplicados nem descrições curtas no restante do site.
+- O resumo da página do Censo está truncado ('seis e...'). Por isso a descrição não cita a proporção de brancos, nem números além dos 35%. Convém completar o resumo para enriquecer a descrição depois.
+- O resumo diz que os 35% incluem alunos e professores. A descrição usa 'comunidade do mestrado e doutorado' para não afirmar nada além disso.
+- Pelo relatório do analista, não há guias na amostra. Os guias sobre editais, escolha de programa e avaliação da Capes (ver relatório) poderiam receber links internos a partir da notícia do Censo e de outras notícias de pós.
+- Sem dados do GA4, as prioridades de SEO acima são hipóteses editoriais, não resultado medido.

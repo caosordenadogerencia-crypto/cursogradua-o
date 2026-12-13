@@ -758,5 +758,21 @@
   "motivo": "O título original era curto e sem contexto. Incluir a autoria institucional dá credibilidade, e a descrição fica acima de 110 caracteres. Baixa utilidade para o candidato à pós.",
   "at": "2026-12-11",
   "decisao": "Título com 59 caracteres e descrição com cerca de 142. Autoria e instituição constam no resumo, sem clickbait. Pauta de baixa prioridade para o público de pós."
+ },
+ "presenca-de-negros-na-pos-graduacao-chega-a-35-brancos-sao-maioria-bba46a": {
+  "title": "Censo da Pós-Graduação: pretos e pardos são 35%",
+  "description": "Primeiro Censo da Pós-Graduação mostra que pessoas pretas e pardas são 35% da comunidade do mestrado e doutorado, mas brancos seguem como maioria.",
+  "status": "aprovado",
+  "motivo": "O título atual passa de 60 caracteres e seria cortado na busca. A nova versão põe o assunto principal (Censo da Pós-Graduação) no começo e usa 'pretos e pardos', termos da própria página. A descrição ",
+  "at": "2026-12-12",
+  "decisao": "Título com cerca de 47 caracteres e descrição com cerca de 149, ambos dentro do limite. Usa os termos da página, não promete nada e não é clickbait. 'Brancos seguem como maioria' consta no slug e no t"
+ },
+ "boas-praticas-editoriais-e-os-desafios-da-comunicacao-e-divulgacao-cie-729a1b": {
+  "title": "Boas práticas editoriais na divulgação científica",
+  "description": "Jornal da USP publica texto do doutorando Jeferson (Evan) Bastos de Souza, da FFLCH, sobre boas práticas editoriais e desafios da divulgação científica.",
+  "status": "aprovado",
+  "motivo": "O título atual é longo e provavelmente passa de 60 caracteres. A nova versão começa pelo assunto e fica com 49 caracteres. A descrição cita a fonte, o autor e a faculdade, todos presentes no resumo, e",
+  "at": "2026-12-12",
+  "decisao": "Título com 49 caracteres e descrição com cerca de 152, ambos dentro do limite. Fonte, autor e faculdade constam no resumo. Não há promessa, clickbait nem título repetido."
  }
 }

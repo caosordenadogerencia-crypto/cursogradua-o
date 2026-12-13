@@ -1,32 +1,29 @@
-# Gerente Editorial — 2026-12-11
+# Gerente Editorial — 2026-12-12
 
-Aprovadas: 5 · Rejeitadas: 0
+Aprovadas: 2 · Rejeitadas: 0
 
-## Avaliação dos agentes
+## Avaliação do dia (12/12/2026)
 
 ### Especialista em SEO — nota 8
-**Bom:**
-- Todos os títulos e descrições ficaram dentro dos limites de 60 e 155 caracteres.
-- Não há promessas, clickbait nem dados inventados.
-- Priorizou Enade e Censo para o Discover, com critério claro: dado numérico e relevância ampla.
-- Avisou sobre os resumos truncados e sobre a falta de dados de Search Console.
+**Pontos fortes**
+- Os dois títulos ficaram abaixo de 60 caracteres e as descrições abaixo de 155. Tudo vem do resumo da página, sem dado inventado.
+- Foi cuidadoso com o resumo truncado do Censo e evitou afirmar além do que estava escrito, como a distinção entre alunos e professores.
+- Sugeriu links internos para os guias, o que é útil.
 
-**Melhorar:**
-- O título do ciberespaço ficou vago: "geração jovem" é redundante e pouco buscável.
-- Os motivos de duas propostas vieram cortados no meio da frase.
-- Seria bom trazer a contagem de caracteres explícita.
-- No Enade, "no curso" no título é menos preciso que "no ensino superior" da descrição.
+**A melhorar**
+- A descrição do Censo é longa (cerca de 149 caracteres). Qualquer ajuste futuro corre risco de estourar o limite.
+- O campo 'motivo' das propostas chegou cortado. Convém padronizar o registro.
+- Foram só 2 propostas. Pedir o inventário completo antes de fechar o dia ajudaria a checar duplicidade.
 
-### Analista de Dados — nota 7
-**Bom:**
-- Avisou de início que o GA4 não está conectado.
-- Separou fatos de hipóteses, sem inventar métricas.
-- As ações são práticas: conectar o GA4, enviar o inventário completo, priorizar editais e guias de seleção 2027.
+### Analista de Dados — nota 7,5
+**Pontos fortes**
+- Avisou com clareza que não há métricas e separou fato de hipótese. Isso é honestidade analítica.
+- Recomendações práticas: hub de editais, guias prioritários e diversificação de fontes.
 
-**Melhorar:**
-- O relatório depende de um inventário truncado (cerca de 26 de 95 páginas), então a utilidade é limitada.
-- As contagens são aproximadas ("cerca de").
-- Falta indicar como testar as hipóteses de afiliados, com métrica e prazo.
-- Falta priorização entre as cinco ações.
+**A melhorar**
+- A amostra tem cerca de 25 das 97 páginas. As conclusões sobre a dependência da UFSC e sobre cortar homenagens são frágeis.
+- Cortar conteúdo sem dados de tráfego é arriscado. Eu trataria isso como teste, não como regra.
+- Faltou priorizar as ações por esforço e impacto.
 
-**Próximo passo:** reconectar o GA4 e enviar o inventário completo.
+### Próximos passos
+Conectar o GA4 e reenviar o inventário completo.
