@@ -1,44 +1,39 @@
-# Analista de Dados — 2026-12-12
+# Analista de Dados — 2026-12-13
 
-# Radar Pós: análise de 12/12/2026
+# Análise Radar Pós — 13/12/2026
 
-**Aviso: não há métricas reais.** O GA4 não está conectado, então não tenho dados de cliques em afiliados, banners, tráfego ou queda. Só consigo descrever o que o inventário mostra. A lista recebida veio truncada (apareceram cerca de 25 das 97 páginas, todas de 09/11 a 01/12), e as conclusões abaixo valem só para essa amostra.
+**⚠️ Sem métricas reais:** o GA4 não está conectado. Não há dados de cliques em afiliados, banners, tráfego ou queda. Abaixo, apenas o que o inventário mostra. A lista recebida veio truncada (aparecem cerca de 26 das 97 páginas, de 09/11 a 01/12), então a leitura é parcial.
 
 ## FATO (inventário)
 
-- **Editorias na amostra:** pesquisa-ciencia domina (cerca de 15 itens). Depois vêm doutorado (4), editais-selecoes (4), carreira (2) e politica-avaliacao (2).
-- **Fontes:** UFSC (cerca de 8) e UFRJ, USP, UFG e Agência Bori (3 a 4 cada) concentram a maior parte. A dependência de poucas fontes é alta.
+- **Volume por editoria (amostra visível):** pesquisa-ciencia domina (cerca de 15 itens). Seguem editais-selecoes (3), doutorado (4), carreira (2) e politica-avaliacao (2).
+- **Fontes:** predominam UFSC (muitas), UFRJ, Agência Bori, UFG, USP, UFPR e UFSM. Há forte dependência de releases institucionais.
 - **Temas recorrentes:**
-  - Títulos de professor emérito (UFRJ ×2, UnB).
-  - Prêmios e reconhecimentos de pesquisa (UFSC, USP/iGEM).
-  - Editais de mestrado e doutorado (UFSC ×2, UFPR, USP).
-  - Inteligência artificial (UFSC, Bori).
-  - Cotas, racismo e permanência estudantil (Bori).
-  - Avaliação da Capes (PIBID/UFF, visita à USP).
-- **Lacuna:** nenhuma página de guia aparece na amostra, só notícias.
+  - Títulos de professor emérito (UFRJ ×2, UnB)
+  - Premiações de pesquisadores (UFSC, USP/iGEM, Mercosul)
+  - Seleções de mestrado e doutorado (UFSC ×2, UFPR, USP)
+  - Avaliação Capes (PIBID/UFF, visita do presidente da Capes à USP)
+  - IA na pesquisa e na educação
+  - Ações afirmativas e racismo no ensino superior (Bori)
+- **Editais** aparecem em editais-selecoes e também em doutorado (ex.: Zoologia/UFPR), o que indica classificação inconsistente.
 
-## HIPÓTESES (sem dado que as comprove)
+## HIPÓTESE (a validar com GA4)
 
-- Editais de seleção tendem a ter mais intenção de ação e, por isso, mais potencial de cliques em afiliados (cursos, preparatórios, ferramentas). Essa hipótese precisa de teste.
-- IA aplicada à pesquisa e ao ensino é um tema com demanda provável, dada a recorrência.
-- Notícias de homenagem institucional (emérito) têm baixo potencial de busca e de conversão.
-- Editais com ingresso em 2027 devem ganhar relevância nas próximas semanas.
+- Páginas de **editais e seleções** tendem a ter maior intenção de ação e, portanto, maior potencial de clique em afiliados (cursos, preparatórios, ferramentas de escrita acadêmica). Isso não está comprovado.
+- Notícias de **homenagens e títulos honoríficos** têm provável baixa conversão e público restrito.
+- Pautas de **cotas, racismo e IA** podem render mais compartilhamento e tráfego orgânico.
+- Não há base para apontar queda em nenhuma editoria.
 
-## Recomendações
+## Orientação à redação
 
-**Cobrir mais:** editais de mestrado e doutorado, avaliação Capes e políticas de pós, IA na pesquisa e permanência estudantil.
-
-**Cortar ou reduzir:** homenagens e títulos honoríficos, e eventos internos sem utilidade prática para o candidato à pós.
-
-**Guias para escrever primeiro:**
-1. Como escolher programa de mestrado/doutorado e se preparar para seleções com ingresso em 2027.
-2. Guia de editais abertos, atualizado com frequência.
-3. Como a avaliação da Capes funciona e o que significa para quem escolhe um programa.
+- **Cobrir mais:** editais de mestrado e doutorado com prazos, requisitos e links; avaliação Capes; bolsas.
+- **Cortar ou condensar:** homenagens institucionais e eventos locais sem utilidade prática para o pós-graduando.
+- **Guias a escrever primeiro:** (1) como se preparar para seleções de mestrado/doutorado 2027; (2) como funciona a avaliação Capes e o que significa para o programa; (3) como escolher orientador e programa.
 
 ## Ações para a redação
 
-1. Conectar o GA4 para obter cliques em afiliados e banners, e queda por página.
-2. Reenviar o inventário completo (97 páginas) para uma análise confiável.
-3. Criar um hub fixo de editais abertos, com links internos a partir de cada notícia de seleção.
-4. Reduzir notícias de títulos honoríficos e priorizar pautas com utilidade prática.
-5. Diversificar fontes além da UFSC e testar posicionamento de links de afiliado nos guias de seleção.
+1. **Conectar o GA4** e configurar eventos de clique em links de afiliado e banners antes de qualquer decisão editorial.
+2. Padronizar a classificação: todo edital de seleção deve ir para **editais-selecoes**.
+3. Criar um hub ou calendário de editais abertos, com atualização semanal.
+4. Reduzir pautas de homenagens e cerimônias; priorizar utilidade prática.
+5. Publicar o guia de preparação para seleções 2027 e incluir nele os pontos de monetização (afiliados e banners), para testar a hipótese.
