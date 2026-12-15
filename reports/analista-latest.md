@@ -1,39 +1,34 @@
-# Analista de Dados — 2026-12-13
+# Analista de Dados — 2026-12-15
 
-# Análise Radar Pós — 13/12/2026
+# Radar Pós: leitura do inventário (15/12/2026)
 
-**⚠️ Sem métricas reais:** o GA4 não está conectado. Não há dados de cliques em afiliados, banners, tráfego ou queda. Abaixo, apenas o que o inventário mostra. A lista recebida veio truncada (aparecem cerca de 26 das 97 páginas, de 09/11 a 01/12), então a leitura é parcial.
+**⚠️ Sem métricas reais.** O GA4 não está conectado. Não há dados de tráfego, cliques em links de afiliado, cliques em banners ou queda por página. Tudo abaixo vem só do inventário. Ele traz 102 páginas, mas só vi cerca de 27 (9/11 a 1/12), e a última está cortada. As contagens valem para essa amostra.
 
 ## FATO (inventário)
 
-- **Volume por editoria (amostra visível):** pesquisa-ciencia domina (cerca de 15 itens). Seguem editais-selecoes (3), doutorado (4), carreira (2) e politica-avaliacao (2).
-- **Fontes:** predominam UFSC (muitas), UFRJ, Agência Bori, UFG, USP, UFPR e UFSM. Há forte dependência de releases institucionais.
-- **Temas recorrentes:**
-  - Títulos de professor emérito (UFRJ ×2, UnB)
-  - Premiações de pesquisadores (UFSC, USP/iGEM, Mercosul)
-  - Seleções de mestrado e doutorado (UFSC ×2, UFPR, USP)
-  - Avaliação Capes (PIBID/UFF, visita do presidente da Capes à USP)
-  - IA na pesquisa e na educação
-  - Ações afirmativas e racismo no ensino superior (Bori)
-- **Editais** aparecem em editais-selecoes e também em doutorado (ex.: Zoologia/UFPR), o que indica classificação inconsistente.
+- **Concentração:** 16 de 27 páginas (~60%) estão em `pesquisa-ciencia`. Depois vêm `doutorado` (4), `editais-selecoes` (3), `carreira` (2) e `politica-avaliacao` (2).
+- **Fontes recorrentes:** UFSC (8 páginas) e Agência Bori (5) lideram. Também aparecem UFRJ, UFG, USP, UFPR e UFSM.
+- **Temas repetidos:**
+  - títulos de professor emérito (UFRJ ×2, UnB);
+  - inscrições de mestrado e doutorado (UFSC ×2, USP, UFPR);
+  - IA (UFSC ×2, Bori);
+  - estudos da Bori sobre acesso e permanência no ensino superior (cotistas, racismo).
+- **Classificação inconsistente:** a seleção de Zoologia da UFPR está em `doutorado`, não em `editais-selecoes`. Os "emérito" de UFRJ estão em `pesquisa-ciencia`, e o da UnB em `carreira`.
+- **Sem data posterior a 1/12** na parte visível, o que pode indicar queda de ritmo. Preciso do inventário completo para confirmar.
 
-## HIPÓTESE (a validar com GA4)
+## HIPÓTESE (não verificada)
 
-- Páginas de **editais e seleções** tendem a ter maior intenção de ação e, portanto, maior potencial de clique em afiliados (cursos, preparatórios, ferramentas de escrita acadêmica). Isso não está comprovado.
-- Notícias de **homenagens e títulos honoríficos** têm provável baixa conversão e público restrito.
-- Pautas de **cotas, racismo e IA** podem render mais compartilhamento e tráfego orgânico.
-- Não há base para apontar queda em nenhuma editoria.
+- Editais de pós com prazo aberto tendem a ter a maior intenção de clique em afiliados e banners (cursos, preparatórios, bolsas). Hoje são só 3 a 4 páginas.
+- Notícias de prêmio e título honorífico provavelmente geram pouca ação comercial, embora tenham volume.
+- Temas de IA e políticas de acesso (cotas, racismo) podem ter bom alcance orgânico. Só o GA4 confirma.
 
-## Orientação à redação
-
-- **Cobrir mais:** editais de mestrado e doutorado com prazos, requisitos e links; avaliação Capes; bolsas.
-- **Cortar ou condensar:** homenagens institucionais e eventos locais sem utilidade prática para o pós-graduando.
-- **Guias a escrever primeiro:** (1) como se preparar para seleções de mestrado/doutorado 2027; (2) como funciona a avaliação Capes e o que significa para o programa; (3) como escolher orientador e programa.
+## O que não dá para dizer
+Quais assuntos estão em alta, quais páginas convertem em afiliado/banner e onde há queda.
 
 ## Ações para a redação
 
-1. **Conectar o GA4** e configurar eventos de clique em links de afiliado e banners antes de qualquer decisão editorial.
-2. Padronizar a classificação: todo edital de seleção deve ir para **editais-selecoes**.
-3. Criar um hub ou calendário de editais abertos, com atualização semanal.
-4. Reduzir pautas de homenagens e cerimônias; priorizar utilidade prática.
-5. Publicar o guia de preparação para seleções 2027 e incluir nele os pontos de monetização (afiliados e banners), para testar a hipótese.
+1. **Conectar o GA4** e configurar eventos de clique em links de afiliado e banners antes da próxima análise.
+2. **Cobrir mais editais**, com prazos, vagas e requisitos, e pedir os dados de CTA por página. É a editoria com maior potencial comercial e hoje está subrepresentada.
+3. **Reduzir notícias de título honorífico e prêmio**, agrupando-as em uma nota semanal em vez de uma página cada, até haver dado de desempenho.
+4. **Corrigir a classificação** de editoria (Zoologia → `editais-selecoes`) para que as métricas por editoria sejam confiáveis.
+5. **Guias a escrever primeiro:** "Como se inscrever em mestrado e doutorado" e "Como usar IA na pesquisa". Ambos têm base no que já foi publicado e são testes baratos para medir cliques.

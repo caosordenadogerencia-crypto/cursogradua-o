@@ -774,5 +774,45 @@
   "motivo": "O título atual é longo e provavelmente passa de 60 caracteres. A nova versão começa pelo assunto e fica com 49 caracteres. A descrição cita a fonte, o autor e a faculdade, todos presentes no resumo, e",
   "at": "2026-12-12",
   "decisao": "Título com 49 caracteres e descrição com cerca de 152, ambos dentro do limite. Fonte, autor e faculdade constam no resumo. Não há promessa, clickbait nem título repetido."
+ },
+ "ufsc-e-universidad-de-magallanes-celebram-formatura-no-chile-e-discute-0d6f69": {
+  "title": "UFSC e Universidad de Magallanes celebram formatura no Chile",
+  "description": "Comitiva da UFSC esteve em Punta Arenas, de 9 a 12 de dezembro, no encerramento da turma do Doutorado Interinstitucional (Dinter) com a UMAG.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 60 caracteres e fica cortado na busca. A nova versão mantém as instituições no começo e traz a descrição com local, datas e o termo Doutorado Interinstitucional (Dinter), qu",
+  "at": "2026-12-15",
+  "decisao": "Título com exatamente 60 caracteres e descrição com cerca de 140. Sem promessa nem clickbait, e local e datas vêm do resumo. Conferir com o texto completo, pois o resumo está cortado."
+ },
+ "governanca-da-inteligencia-artificial-na-ciencia-portaria-do-cnpq-e-um-3d2b71": {
+  "title": "Governança da IA na ciência: portaria do CNPq é um marco",
+  "description": "José Luiz Esteves, do Instituto de Estudos Avançados da USP, trata no Jornal da USP da governança da IA na ciência e vê a portaria do CNPq como marco.",
+  "status": "aprovado",
+  "motivo": "Põe o assunto principal (governança da IA na ciência) no começo e inclui CNPq e Jornal da USP. Usa a sigla IA, que costuma ser mais buscada. Dá contexto sobre o autor, o que ajuda no Discover.",
+  "at": "2026-12-15",
+  "decisao": "Título com 56 caracteres e descrição com cerca de 151, dentro dos limites. Informativo, com autor e veículo vindos do resumo e sem dado inventado."
+ },
+ "reforma-tributaria-pode-elevar-em-1-7-emissoes-de-gases-de-efeito-estu-acc052": {
+  "title": "Reforma Tributária pode elevar emissões de gases em 1,7%",
+  "description": "Pesquisadores da USP apontam que a isenção de impostos sobre alimentos de origem animal pode aumentar em 1,7% as emissões de gases de efeito estufa.",
+  "status": "aprovado",
+  "motivo": "O título original tem cerca de 72 caracteres e seria truncado. A versão nova cabe em 56, mantém o tema e o número no começo e deixa a causa (isenção sobre alimentos de origem animal) para a descrição.",
+  "at": "2026-12-15",
+  "decisao": "Título com 56 caracteres e descrição com cerca de 148. O número e a causa constam do resumo, e o verbo \"pode\" evita afirmação categórica."
+ },
+ "celso-grebogi-recebe-o-titulo-de-professor-honoris-causa-da-ufpr-c6aea4": {
+  "title": "Celso Grebogi é Professor Honoris Causa da UFPR",
+  "description": "A UFPR concedeu o título de Professor Honoris Causa a Celso Grebogi, curitibano formado em Engenharia Química pela própria UFPR.",
+  "status": "aprovado",
+  "motivo": "O título original tem 62 caracteres, acima do limite. A nova versão cabe em 47, com o nome e a instituição à frente. A descrição usa só dados do resumo e evita o trecho cortado.",
+  "at": "2026-12-15",
+  "decisao": "Título com 47 caracteres e descrição curta. Usa só dados do resumo e identifica nome, título e instituição, o que evita duplicidade com outros títulos honoríficos."
+ },
+ "professor-da-ufsm-ministra-palestra-de-abertura-em-congresso-internaci-e3bdac": {
+  "title": "Érico Flores, da UFSM, faz palestra de abertura na China",
+  "description": "Érico Flores, da UFSM, ministrou a palestra de abertura de congresso internacional na China, como um dos dois latino-americanos convidados.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e tem o nome do pesquisador só no resumo. A nova versão traz o nome e a instituição no começo, e a descrição acrescenta o destaque de ser um dos dois latino-americanos convid",
+  "at": "2026-12-15",
+  "decisao": "Título com 56 caracteres e descrição com cerca de 140. Nome, instituição e o destaque dos dois latino-americanos vêm do resumo. Sem clickbait."
  }
 }
