@@ -2,32 +2,31 @@
 
 # Radar Pós: análise de 16/12/2026
 
-**Aviso: não há métricas reais.** O GA4 não está conectado. Não consigo dizer o que está em alta, quais páginas geram cliques em afiliados ou banners, nem onde há queda. O que segue vem só do inventário (105 páginas; o que recebi cobre notícias de 09/11 a 01/12, e a lista veio truncada).
+**⚠️ Sem métricas reais:** o GA4 não está conectado. Não há dados de cliques em afiliados, banners, tráfego ou queda. Abaixo, só o que o inventário mostra. Ele traz 108 páginas, mas recebi apenas uma amostra de 27 notícias (9/11 a 1/12), então qualquer leitura é parcial.
 
-## FATO (o que o inventário mostra)
+## FATO (inventário)
 
-- **Editorias mais frequentes na amostra:** `pesquisa-ciencia` domina (cerca de 15 das ~26 notícias visíveis). Seguem `editais-selecoes` (4), `doutorado` (4), `carreira` (2) e `politica-avaliacao` (2).
-- **Fontes mais recorrentes:** UFSC (muito presente), Agência Bori, UFRJ, UFG, USP/Jornal da USP.
-- **Temas repetidos:** títulos de professor emérito (UFRJ ×2, UnB), inscrições de mestrado/doutorado (UFSC ×2, UFPR, USP), IA (UFSC, Bori), cotas e permanência estudantil (Bori ×2), prêmios internacionais.
-- **Lacuna de datas:** o recorte visível termina em 01/12, ou seja, 15 dias antes de hoje. Não sei se o restante do inventário cobre esse período.
+- **Concentração por editoria (27 itens):** pesquisa-ciência 16, doutorado 4, editais-seleções 3, carreira 2, política-avaliação 2.
+- **Fontes mais frequentes:** UFSC (7), Agência Bori (5), UFRJ (3), UFG (3), USP/Jornal da USP/Agência FAPESP (3).
+- **Editais:** 3 itens, todos de abertura de inscrições (UFSC ×2, USP).
+- **Recorrência de temas:** títulos de professor emérito (UFRJ ×2, UnB), IA e pesquisa (UFSC, Bori), prêmios e reconhecimentos (UFSC, USP), cotas e permanência estudantil (Bori).
+- **Cobertura mais antiga:** nada posterior a 1/12 na amostra, então há um intervalo de cerca de duas semanas sem itens visíveis.
 
-## HIPÓTESES (a validar com dados)
+## HIPÓTESES (não comprovadas)
 
-- Notícias de **editais e seleções** tendem a ter maior intenção de ação (inscrição, preparação), então podem ser as melhores candidatas a cliques em afiliados (cursos, revisão de texto, preparatórios). Não há dado que confirme isso.
-- **Títulos de professor emérito** são institucionais e provavelmente têm baixo apelo de busca e monetização.
-- **IA na educação** e **cotas/permanência** podem render bem em tráfego, mas é suposição.
-- A concentração em `pesquisa-ciencia` pode indicar pouca diversificação para o público que mais converte (candidatos a pós).
+- Editais e seleções tendem a ter maior intenção de conversão (afiliados de cursos, preparatórios, banners), mas hoje são só ~11% da amostra.
+- Notícias institucionais de homenagem (emérito, prêmios) provavelmente geram pouco clique comercial e podem estar ocupando espaço demais.
+- IA na pesquisa e acesso/permanência no ensino superior podem ser bons temas de busca, mas sem dados isso é palpite.
+- A editoria "doutorado" parece receber itens heterogêneos (3MT, prêmio, seleção, política de comunicação), o que sugere classificação inconsistente.
 
-## Orientação provisória
+## O que não dá para afirmar
 
-- **Cobrir mais:** editais com prazo aberto (ingresso 2027), bolsas, avaliação Capes.
-- **Cortar ou reduzir:** homenagens institucionais isoladas, sem ângulo de utilidade.
-- **Guias a priorizar:** "Como escolher e se candidatar a um mestrado/doutorado em 2027" e "Como funcionam as notas da Capes", ambos apoiados nas notícias de edital e avaliação já publicadas.
+Quais páginas geram cliques, onde há queda e quais assuntos estão realmente em alta.
 
 ## Ações para a redação
 
-1. **Conectar o GA4** e reenviar a análise; sem isso, qualquer priorização é palpite.
-2. Marcar nos links de afiliado e banners eventos de clique por página (UTM ou evento GA4).
-3. Publicar com prioridade um **guia de seleção de pós 2027**, com links internos para os editais.
-4. Criar um **calendário de editais** atualizável e linkar nas notícias de seleção.
-5. Confirmar se há notícias de 02 a 16/12 no inventário e retomar a rotina de publicação, se houver buraco.
+1. **Conectar o GA4** e configurar eventos de clique em afiliado e banner. Sem isso, a análise segue às cegas.
+2. **Equilibrar a pauta:** aumentar editais e seleções (prazos, ingresso em 2027) e reduzir homenagens institucionais repetitivas.
+3. **Revisar a taxonomia:** padronizar o que entra em "doutorado" versus "editais-seleções" e "carreira".
+4. **Guias a priorizar (hipótese):** "Como se preparar para seleção de mestrado/doutorado 2027" e "Bolsas e financiamento na pós", que combinam com os editais já cobertos.
+5. **Reenviar o inventário completo** (108 páginas) e conferir a lacuna após 1/12, para a próxima análise cobrir tudo.

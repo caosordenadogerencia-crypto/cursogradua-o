@@ -4,27 +4,29 @@ Aprovadas: 3 · Rejeitadas: 0
 
 ## Avaliação da rodada
 
-### Especialista em SEO: nota 8,5
-**Bom:**
-- Os três títulos e as três descrições respeitam os limites de 60 e 155 caracteres.
-- Mantém o tom de possibilidade da madeira ("pode ajudar") e não inventa dados.
-- Avisa que os resumos chegaram truncados e recomenda conferir o texto completo antes de publicar.
-- Reconhece que o ganho aqui é de clareza, não de monetização.
+### Especialista em SEO — nota 8,5
+**Pontos fortes:**
+- Os três títulos e descrições respeitam os limites de caracteres.
+- O termo principal fica no início de cada título.
+- Não há clickbait nem promessa de resultado.
+- Cita as fontes e usa só dados do resumo.
+- Sinalizou com honestidade que dois resumos estavam truncados e pediu conferência antes de publicar.
 
 **Melhorar:**
-- O motivo da UFSC diz 59 caracteres, mas o título tem 60. Contar com mais rigor, porque está no limite.
-- Os motivos foram cortados no meio da frase. Entregar justificativas completas.
-- O lote foi de só 3 páginas, todas de pesquisa-ciencia. Sugerir quais páginas de edital revisar em seguida.
+- A descrição do roça-office fala em "saúde mental" com base num resumo cortado. Deve ser confirmada na fonte.
+- O campo de motivo vem cortado em uma proposta.
+- No Censo, "primeiros resultados" no título pede confirmação no texto completo.
 
-### Analista de Dados: nota 7,5
-**Bom:**
-- Avisa logo que não há métricas reais porque o GA4 está desconectado.
-- Separa fato de hipótese e não inventa números.
-- Aponta a lacuna de datas (02 a 16/12) e propõe ações práticas: conectar o GA4, marcar eventos de clique e criar um calendário de editais.
+### Analista de Dados — nota 7
+**Pontos fortes:**
+- Deixou claro que o GA4 não está conectado e que não há métricas reais.
+- Separou fato de hipótese e listou o que não dá para afirmar.
+- As ações são práticas: conectar o GA4, revisar a taxonomia e reenviar o inventário completo.
 
 **Melhorar:**
-- Sem dados, a orientação de cortar homenagens institucionais é cedo demais. Tratar como teste, não como decisão.
-- Quantificar melhor a amostra ("cerca de 15 das ~26") e dizer se a lista truncada enviesa a leitura.
-- Priorizar as ações por esforço e impacto.
+- A análise cobre só 27 das 108 páginas, então o valor é limitado.
+- Sugerir menos homenagens e mais editais é só hipótese, sem dados que a sustentem.
+- Faltou checar se a lacuna depois de 1/12 é falha de dados ou de pauta.
+- Poderia cruzar os temas do inventário com as propostas de SEO do dia.
 
-**Prioridade:** conectar o GA4 antes da próxima rodada.
+**Próximo passo:** resolver o GA4 e o inventário completo para a análise sair do campo das hipóteses.

@@ -838,5 +838,29 @@
   "motivo": "O título mantém o tom de possibilidade (\"pode ajudar\"), como na reportagem, e deixa claro o assunto. A descrição acrescenta o fato concreto do resumo, o material de referência certificado de ipê. Isso",
   "at": "2026-12-16",
   "decisao": "Título com 56 caracteres que mantém o tom de possibilidade da reportagem. Descrição com cerca de 146, fiel ao resumo (material de referência certificado de ipê). Sem clickbait."
+ },
+ "roca-office-une-rotina-rural-e-trabalho-a-distancia-em-busca-de-bem-es-2c6d03": {
+  "title": "Roça-office: trabalho a distância no campo e bem-estar",
+  "description": "Segundo o Jornal da USP, a roça-office une rotina do campo e trabalho a distância. Pesquisadores analisam efeitos na saúde mental dos trabalhadores.",
+  "status": "aprovado",
+  "motivo": "O termo principal fica no início do título, com o tema (trabalho a distância e bem-estar) explícito. A descrição cita a fonte e os fatos do resumo, sem exagero. Não há dado novo.",
+  "at": "2026-12-16",
+  "decisao": "Título com 54 caracteres e descrição com cerca de 147, dentro dos limites. Sem promessa nem clickbait, e a fonte é citada. A menção à saúde mental deve ser conferida contra o texto completo, pois o re"
+ },
+ "ciencia-ufpr-pesquisa-analisa-acesso-de-gestantes-ao-pre-natal-odontol-5f25b8": {
+  "title": "Acesso de gestantes ao pré-natal odontológico: estudo UFPR",
+  "description": "Segundo a UFPR, pesquisa do Programa de Pós-Graduação em Saúde Coletiva analisou o acesso de gestantes ao pré-natal odontológico em 29 municípios.",
+  "status": "aprovado",
+  "motivo": "O título atual perde espaço com o prefixo 'Ciência UFPR:'. A nova versão abre com o assunto e mantém a instituição. A descrição acrescenta o programa de pós e o número de municípios, que constam no re",
+  "at": "2026-12-16",
+  "decisao": "Título com 58 caracteres e descrição com cerca de 147. Abre com o assunto, cita a instituição e usa só dados do resumo (programa e 29 municípios). Sem exagero."
+ },
+ "censo-da-pos-graduacao-evidencia-democratizacao-das-universidades-e-mo-a63e93": {
+  "title": "Censo da Pós-Graduação: Capes divulga primeiros resultados",
+  "description": "A Capes divulgou o primeiro Censo da Pós-Graduação stricto sensu, ano-base 2025, com mais de 431 mil pessoas e 4.892 programas, segundo a UFSC.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e seria cortado no Google. A nova versão cabe em 60 caracteres e traz a palavra-chave 'Censo da Pós-Graduação' no início. É um tema central para o público do portal e tem bom",
+  "at": "2026-12-16",
+  "decisao": "Título com 58 caracteres e descrição com cerca de 144, ambos dentro dos limites. Os números (431 mil pessoas, 4.892 programas) estão na parte visível do resumo e a fonte é citada. Conferir o texto com"
  }
 }
