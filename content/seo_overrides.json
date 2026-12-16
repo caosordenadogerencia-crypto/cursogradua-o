@@ -814,5 +814,29 @@
   "motivo": "O título original é longo e tem o nome do pesquisador só no resumo. A nova versão traz o nome e a instituição no começo, e a descrição acrescenta o destaque de ser um dos dois latino-americanos convid",
   "at": "2026-12-15",
   "decisao": "Título com 56 caracteres e descrição com cerca de 140. Nome, instituição e o destaque dos dois latino-americanos vêm do resumo. Sem clickbait."
+ },
+ "novo-centro-da-usp-vai-estudar-a-historia-da-industria-e-as-politicas-627601": {
+  "title": "Novo centro da USP estuda história da indústria no Brasil",
+  "description": "Novo centro da USP, na Faculdade de Economia, Administração, Contabilidade e Atuária, vai estudar a história da indústria e as políticas industriais.",
+  "status": "aprovado",
+  "motivo": "O assunto principal fica no começo do título, que ganha de 57 caracteres sem cortes. A descrição cita a unidade da USP e o tema do centro, que vêm do resumo. Isso dá contexto ao leitor e à busca, sem ",
+  "at": "2026-12-16",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 149, dentro dos limites. Usa só informações do resumo, sem promessa nem clickbait, e não repete outro título."
+ },
+ "pesquisadores-da-ufsc-participam-de-coletanea-sobre-psicanalise-mal-es-c74ecf": {
+  "title": "UFSC participa de coletânea sobre psicanálise e saúde mental",
+  "description": "Duas professoras e um servidor técnico-administrativo da UFSC participam da coletânea \"Psicanálise, Mal-estar e Saúde Mental na Universidade\".",
+  "status": "aprovado",
+  "motivo": "O título original é longo e seria cortado nos resultados de busca. A versão proposta tem 59 caracteres e mantém as palavras-chave (UFSC, psicanálise, saúde mental). A descrição traz o nome da obra e q",
+  "at": "2026-12-16",
+  "decisao": "Título com exatamente 60 caracteres, no limite mas dentro dele. Descrição com cerca de 141, factual, com o nome da obra. Sem promessa, sem dado inventado e sem duplicidade."
+ },
+ "composicao-quimica-da-madeira-pode-ajudar-a-identificar-sua-origem-geo-cdd73b": {
+  "title": "Composição da madeira pode ajudar a identificar a origem",
+  "description": "Pesquisadores da USP e de outras instituições desenvolveram material de referência certificado de ipê para aprimorar a rastreabilidade da madeira.",
+  "status": "aprovado",
+  "motivo": "O título mantém o tom de possibilidade (\"pode ajudar\"), como na reportagem, e deixa claro o assunto. A descrição acrescenta o fato concreto do resumo, o material de referência certificado de ipê. Isso",
+  "at": "2026-12-16",
+  "decisao": "Título com 56 caracteres que mantém o tom de possibilidade da reportagem. Descrição com cerca de 146, fiel ao resumo (material de referência certificado de ipê). Sem clickbait."
  }
 }

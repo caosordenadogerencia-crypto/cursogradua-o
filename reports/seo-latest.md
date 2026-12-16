@@ -1,10 +1,11 @@
-# Especialista em SEO — 2026-12-15
+# Especialista em SEO — 2026-12-16
 
-5 proposta(s) válida(s) registrada(s).
+3 proposta(s) válida(s) registrada(s).
 
 ## Observações
-- Sem dados do GA4: as propostas se baseiam apenas em título e resumo das páginas. Não é possível medir queda de CTR nem desempenho no Discover.
-- O resumo da Magallanes e o do Grebogi estão cortados no inventário. Evitei completar as frases truncadas. Convém conferir se a descrição de cada um bate com o texto completo da página.
-- A matéria da UFSC com a Universidad de Magallanes está em 'doutorado', mas é uma notícia de cooperação internacional. A de governança da IA está em 'bolsas-fomento', embora seja um texto de opinião sobre política científica. Vale revisar a editoria para que as métricas por editoria sejam confiáveis.
-- Há vários títulos honoríficos e prêmios na amostra (Grebogi, emérito UFRJ e UnB). Os títulos desse tipo ficam parecidos entre si. Incluir sempre nome, título e instituição, como feito aqui, evita duplicidade entre páginas.
-- O potencial de Discover é maior em Reforma Tributária e emissões e em governança da IA, por serem temas de interesse geral. A matéria do Grebogi e a da UFSM têm público mais restrito.
+- Só recebi 3 páginas sem proposta. As três são notícias de 15/12/2026 da editoria pesquisa-ciencia. Não há guias nesta rodada.
+- Os resumos chegaram truncados. Usei só o que estava legível, então vale conferir o texto completo antes de publicar as descrições, principalmente a da madeira e a da USP.
+- Não há métricas (GA4 desconectado). Não dá para priorizar por desempenho nem estimar potencial real de Discover. Pelo conteúdo, a notícia da madeira tem o ângulo mais curioso, mas isso é só suposição editorial.
+- Estas notícias são institucionais e de pesquisa, com baixa intenção de busca transacional. O ganho de SEO aqui é de clareza e de não ter título cortado, não de monetização.
+- Sugestão estrutural: linkar estas notícias a páginas de editais e de pós-graduação das mesmas instituições (USP, UFSC), se existirem no portal, para distribuir autoridade interna.
+- Os títulos originais passam de 60 caracteres. Convém checar se há outras páginas com título longo ou duplicado, principalmente nos temas repetidos (professor emérito, inscrições de mestrado/doutorado), onde o risco de duplicidade é maior.
