@@ -862,5 +862,69 @@
   "motivo": "O título original é longo e seria cortado no Google. A nova versão cabe em 60 caracteres e traz a palavra-chave 'Censo da Pós-Graduação' no início. É um tema central para o público do portal e tem bom",
   "at": "2026-12-16",
   "decisao": "Título com 58 caracteres e descrição com cerca de 144, ambos dentro dos limites. Os números (431 mil pessoas, 4.892 programas) estão na parte visível do resumo e a fonte é citada. Conferir o texto com"
+ },
+ "pesquisadores-da-usp-recebem-a-medalha-de-merito-oswaldo-cruz-24267a": {
+  "title": "Medalha Oswaldo Cruz: seis pesquisadores da USP",
+  "description": "Seis pesquisadores da USP recebem a Medalha de Mérito Oswaldo Cruz, segundo o Jornal da USP. Entrega em 17 de dezembro, no Palácio do Planalto.",
+  "status": "rejeitado",
+  "motivo": "O nome da honraria vem no início do título, o que ajuda na busca e no Discover. O número de premiados é um fato da página. A descrição inclui a data da entrega, que está no resumo.",
+  "at": "2026-12-17",
+  "decisao": "A descrição cita o Palácio do Planalto, mas o próprio SEO diz que o resumo está truncado e que evitou citar o local. O motivo só confirma número e data. Refazer sem o local, ou confirmar na página."
+ },
+ "ufsm-lanca-programa-para-aproximar-teses-de-doutorado-das-demandas-da-2da922": {
+  "title": "UFSM: programa aproxima teses de doutorado da sociedade",
+  "description": "A UFSM lançou programa que aproxima teses de doutorado das demandas da sociedade, com capacitação em inovação, propriedade intelectual e empreendedorismo.",
+  "status": "aprovado",
+  "motivo": "Começa pela instituição e traz a palavra-chave 'teses de doutorado'. A descrição lista os temas da capacitação, que aparecem no resumo. Tem apelo para quem pesquisa doutorado.",
+  "at": "2026-12-17",
+  "decisao": "Título com 55 caracteres e descrição com 154. Os temas citados estão no resumo e não há promessa nem clickbait."
+ },
+ "cop31-energia-limpa-e-clima-extremo-os-desafios-do-setor-eletroenerget-46eb7e": {
+  "title": "COP31: desafios do setor eletroenergético brasileiro",
+  "description": "Artigo no Jornal da USP discute COP31, energia limpa e clima extremo e os desafios do setor eletroenergético brasileiro no próximo mandato presidencial.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 60 caracteres e seria cortado na busca. A nova versão mantém o assunto principal no começo. A descrição deixa claro que é um artigo de opinião e cita a fonte.",
+  "at": "2026-12-17",
+  "decisao": "Título com 53 caracteres e descrição com 154. Informa a fonte e deixa claro que é artigo, sem inventar dado."
+ },
+ "ppgmtsp-ufg-abre-inscricoes-para-selecao-de-mestrado-e-doutorado-com-i-473620": {
+  "title": "PPGMTSP/UFG abre seleção de mestrado e doutorado 2027",
+  "description": "O PPGMTSP, da UFG, está com inscrições abertas para mestrado e doutorado em Medicina Tropical e Saúde Pública, com ingresso em 2027. Veja detalhes.",
+  "status": "aprovado",
+  "motivo": "Edital com intenção de busca clara. O título usa 'seleção', 'mestrado', 'doutorado' e '2027'. A descrição traz a área do programa, Medicina Tropical e Saúde Pública. Não cita prazo nem número de vagas",
+  "at": "2026-12-17",
+  "decisao": "Título com 54 caracteres e descrição com 147. Tem intenção de busca clara e não cita prazo nem vagas, evitando inventar dado."
+ },
+ "if-inaugura-laboratorio-multiusuario-de-difracao-e-espectroscopia-de-r-f134ca": {
+  "title": "UFG inaugura laboratório multiusuário de raios X",
+  "description": "O Instituto de Física da UFG inaugurou o Laboratório Multiusuário de Difração e Espectroscopia de Raios X, com equipamentos de ponta.",
+  "status": "aprovado",
+  "motivo": "O título original começa por 'IF', sigla pouco clara fora da universidade. A nova versão destaca a UFG e o tipo de laboratório. O nome completo do laboratório fica na descrição.",
+  "at": "2026-12-17",
+  "decisao": "Dentro dos limites e fiel ao nome do laboratório. O trecho 'equipamentos de ponta' deve ser conferido contra o texto da página."
+ },
+ "parceria-entre-usp-e-comissao-fulbright-amplia-cooperacao-academica-en-f8fde2": {
+  "title": "USP e Fulbright ampliam cooperação acadêmica Brasil-EUA",
+  "description": "Parceria entre USP e Comissão Fulbright reúne seis universidades públicas brasileiras e prevê bolsas para pesquisadores estadunidenses.",
+  "status": "aprovado",
+  "motivo": "Fica dentro do limite de 60 caracteres e inclui 'Fulbright', termo muito buscado em bolsas. A descrição destaca as bolsas e o número de universidades, ambos presentes no resumo. Não promete benefício ",
+  "at": "2026-12-17",
+  "decisao": "Título com 56 caracteres, descrição dentro do limite, dados presentes no resumo e sem promessa de resultado."
+ },
+ "da-saude-publica-as-cidades-oito-podcasts-de-2026-para-entender-os-des-8062a2": {
+  "title": "Oito podcasts de 2026 sobre os desafios do Brasil",
+  "description": "Jornal da USP reúne oito podcasts de 2026 sobre desafios do Brasil, da saúde pública às cidades, com análises de pesquisadores da universidade.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e começa por um recorte genérico. A nova versão é curta e específica, com o número no começo, o que favorece o Discover. A descrição cita a fonte e o escopo.",
+  "at": "2026-12-17",
+  "decisao": "Título curto e específico, descrição dentro do limite, sem clickbait e sem repetir outro título."
+ },
+ "premio-jovem-cientista-mulheres-vencem-nas-tres-categorias-ad7c69": {
+  "title": "Prêmio Jovem Cientista: mulheres vencem na 32ª edição",
+  "description": "Mulheres conquistaram o primeiro lugar nas três categorias da 32ª edição do Prêmio Jovem Cientista. Amanda Ambriola venceu na categoria doutorado.",
+  "status": "aprovado",
+  "motivo": "O título inclui a edição, o que ajuda a diferenciar de outros anos. A descrição cita a vencedora da categoria doutorado, coerente com a editoria da página e com o interesse de quem busca pós-graduação",
+  "at": "2026-12-17",
+  "decisao": "Título com 53 caracteres e descrição com 146. Os fatos são coerentes com o slug e não há promessa."
  }
 }

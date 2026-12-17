@@ -1,32 +1,30 @@
-# Gerente Editorial — 2026-12-16
+# Gerente Editorial — 2026-12-17
 
-Aprovadas: 3 · Rejeitadas: 0
+Aprovadas: 7 · Rejeitadas: 1
 
-## Avaliação da rodada
+## Avaliação do dia
 
-### Especialista em SEO — nota 8,5
-**Pontos fortes:**
-- Os três títulos e descrições respeitam os limites de caracteres.
-- O termo principal fica no início de cada título.
-- Não há clickbait nem promessa de resultado.
-- Cita as fontes e usa só dados do resumo.
-- Sinalizou com honestidade que dois resumos estavam truncados e pediu conferência antes de publicar.
+### Especialista em SEO — nota 8,0
+**Pontos fortes**
+- Todos os títulos e descrições respeitam os limites de caracteres (60 e 155).
+- Admitiu que o GA4 está desconectado e tratou o ganho de CTR como hipótese.
+- Sinalizou resumos truncados e evitou, na maior parte, inventar prazo e vagas.
+- Apontou a editoria errada em duas páginas e indicou o edital da UFG como a página de maior intenção de busca.
 
-**Melhorar:**
-- A descrição do roça-office fala em "saúde mental" com base num resumo cortado. Deve ser confirmada na fonte.
-- O campo de motivo vem cortado em uma proposta.
-- No Censo, "primeiros resultados" no título pede confirmação no texto completo.
+**Melhorar**
+- A proposta da Medalha Oswaldo Cruz contradiz a observação do próprio relatório: cita o Palácio do Planalto sem o local estar confirmado.
+- Descrições como 'equipamentos de ponta' devem ser conferidas contra a página.
+- Dois motivos vieram cortados no meio da frase.
+- Várias descrições ficaram perto do limite de 155 caracteres, sem folga para revisão.
 
-### Analista de Dados — nota 7
-**Pontos fortes:**
-- Deixou claro que o GA4 não está conectado e que não há métricas reais.
-- Separou fato de hipótese e listou o que não dá para afirmar.
-- As ações são práticas: conectar o GA4, revisar a taxonomia e reenviar o inventário completo.
+### Analista de Dados — nota 6,5
+**Pontos fortes**
+- Foi transparente: separou fato de hipótese e avisou que o GA4 está desconectado.
+- As ações são claras: priorizar editais, criar um hub de seleções 2027 e diversificar fontes.
 
-**Melhorar:**
-- A análise cobre só 27 das 108 páginas, então o valor é limitado.
-- Sugerir menos homenagens e mais editais é só hipótese, sem dados que a sustentem.
-- Faltou checar se a lacuna depois de 1/12 é falha de dados ou de pauta.
-- Poderia cruzar os temas do inventário com as propostas de SEO do dia.
-
-**Próximo passo:** resolver o GA4 e o inventário completo para a análise sair do campo das hipóteses.
+**Melhorar**
+- O relatório usa uma amostra de cerca de 25 das 116 páginas, o que limita as conclusões.
+- As contagens são aproximadas ('cerca de').
+- O trabalho depende de conectar o GA4, que segue pendente.
+- Faltam estimativas de prazo e prioridade para os guias sugeridos.
+- Dezembro é período de inscrições, então o hub de 2027 é urgente.
