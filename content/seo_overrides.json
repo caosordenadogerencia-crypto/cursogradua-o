@@ -864,12 +864,12 @@
   "decisao": "Título com 58 caracteres e descrição com cerca de 144, ambos dentro dos limites. Os números (431 mil pessoas, 4.892 programas) estão na parte visível do resumo e a fonte é citada. Conferir o texto com"
  },
  "pesquisadores-da-usp-recebem-a-medalha-de-merito-oswaldo-cruz-24267a": {
-  "title": "Medalha Oswaldo Cruz: seis pesquisadores da USP",
-  "description": "Seis pesquisadores da USP recebem a Medalha de Mérito Oswaldo Cruz, segundo o Jornal da USP. Entrega em 17 de dezembro, no Palácio do Planalto.",
-  "status": "rejeitado",
-  "motivo": "O nome da honraria vem no início do título, o que ajuda na busca e no Discover. O número de premiados é um fato da página. A descrição inclui a data da entrega, que está no resumo.",
-  "at": "2026-12-17",
-  "decisao": "A descrição cita o Palácio do Planalto, mas o próprio SEO diz que o resumo está truncado e que evitou citar o local. O motivo só confirma número e data. Refazer sem o local, ou confirmar na página."
+  "title": "USP: 6 pesquisadores recebem Medalha de Mérito Oswaldo Cruz",
+  "description": "Seis pesquisadores da USP foram contemplados com a Medalha de Mérito Oswaldo Cruz; entrega no Salão Nobre do Palácio do Planalto, em Brasília.",
+  "status": "aprovado",
+  "motivo": "A proposta inclui o número de pesquisadores e o nome completo da honraria, que são as palavras-chave da busca. A descrição evita \"esta quinta-feira\", porque a cerimônia (17/12) já passou.",
+  "at": "2026-12-18",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 142. Traz a honraria e o número, sem usar 'esta quinta-feira'."
  },
  "ufsm-lanca-programa-para-aproximar-teses-de-doutorado-das-demandas-da-2da922": {
   "title": "UFSM: programa aproxima teses de doutorado da sociedade",
@@ -926,5 +926,93 @@
   "motivo": "O título inclui a edição, o que ajuda a diferenciar de outros anos. A descrição cita a vencedora da categoria doutorado, coerente com a editoria da página e com o interesse de quem busca pós-graduação",
   "at": "2026-12-17",
   "decisao": "Título com 53 caracteres e descrição com 146. Os fatos são coerentes com o slug e não há promessa."
+ },
+ "a-ciencia-como-ponte-cooperacao-internacional-e-o-compromisso-com-o-co-187ad3": {
+  "title": "Professor da UFRGS relata experiência visitante no Texas",
+  "description": "Marcos Santos, do Instituto de Química da UFRGS, relata a experiência como docente e pesquisador visitante na Universidade do Texas em Austin.",
+  "status": "aprovado",
+  "motivo": "O título original não traz o nome da instituição nem o contexto. A proposta põe UFRGS e Texas logo no início e descreve o relato com fatos do resumo.",
+  "at": "2026-12-18",
+  "decisao": "Dentro dos limites (56 e cerca de 141 caracteres). Instituição e local ficam no início e não há promessa nem clickbait."
+ },
+ "jin-qian-o-sistema-de-jornalismo-chines-nunca-foi-pensado-a-partir-da-1e671a": {
+  "title": "Jin Qian: jornalismo chinês e o modelo americano",
+  "description": "Entrevista da UFRGS com Jin Qian, pesquisador com passagens por Hong Kong e Heidelberg, sobre as bases do sistema de jornalismo da China.",
+  "status": "aprovado",
+  "motivo": "O título original é uma citação longa e seria cortado nos resultados de busca. A versão curta mantém o nome e o assunto no início, e a descrição acrescenta a fonte e o perfil do entrevistado.",
+  "at": "2026-12-18",
+  "decisao": "Dentro dos limites. Título curto com nome e assunto. Conferir se 'modelo americano' reflete o fim da citação original."
+ },
+ "contaminantes-e-aerogeradores-estudos-avaliam-efeitos-da-acao-humana-n-8a85e8": {
+  "title": "Aves marinhas: UFRGS estuda contaminantes e aerogeradores",
+  "description": "Projeto Tabasco, da UFRGS, estuda efeitos da ação humana sobre aves marinhas, com foco em contaminantes e aerogeradores, na área de Biologia Marinha.",
+  "status": "aprovado",
+  "motivo": "O assunto principal (aves marinhas) passa para o início do título. Há bom potencial de Discover por ser um tema claro e específico. A descrição cita o nome do projeto e a área.",
+  "at": "2026-12-18",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 149. O assunto vem primeiro e a descrição cita projeto e área."
+ },
+ "egresso-da-ufsc-vence-premio-de-inovacao-tecnologica-da-anp-4da66a": {
+  "title": "Egresso da UFSC vence Prêmio ANP de Inovação Tecnológica",
+  "description": "Lucas Kuhnen Costa, egresso do PPGEAS da UFSC, venceu o Prêmio ANP de Inovação Tecnológica 2026, segundo a universidade. Veja detalhes da conquista.",
+  "status": "aprovado",
+  "motivo": "O título original estava bom, mas ficaria longo com o \"2026\". Esse ano foi para a descrição, que também ganhou o nome do pesquisador e do programa.",
+  "at": "2026-12-18",
+  "decisao": "Título com 56 caracteres e descrição com cerca de 147. 'Veja detalhes da conquista' é só enchimento, mas não chega a ser clickbait."
+ },
+ "doutorando-da-uff-e-selecionado-para-programa-internacional-de-bolsas-50b7c7": {
+  "title": "UFF: doutorando é selecionado para o Google PhD Fellowship",
+  "description": "Thiago Augusto Fernandes de Carvalho, doutorando em Computação na UFF, foi selecionado para o Google PhD Fellowship 2026, programa de bolsas.",
+  "status": "aprovado",
+  "motivo": "O título original tinha mais de 60 caracteres. A versão nova mantém o termo buscável \"Google PhD Fellowship\" e a instituição. A descrição traz o nome completo e o programa de origem.",
+  "at": "2026-12-18",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 141. Mantém o termo buscável Google PhD Fellowship e não promete nada."
+ },
+ "labtime-oferta-quatro-cursos-gratuitos-e-a-distancia-pela-capes-6071a2": {
+  "title": "Quatro cursos gratuitos a distância na plataforma Avacapes",
+  "description": "O Labtime/UFG desenvolveu quatro cursos gratuitos a distância, ofertados no ambiente virtual da Capes. Inscrições abertas no Avacapes.",
+  "status": "aprovado",
+  "motivo": "O título original passava de 60 caracteres. A proposta destaca \"cursos gratuitos a distância\" e \"Avacapes\", que são termos de busca com interesse prático. A descrição traz a informação sobre as inscri",
+  "at": "2026-12-18",
+  "decisao": "Dentro dos limites (58 e cerca de 134). Confirmar na página que as inscrições seguem abertas antes de publicar."
+ },
+ "governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas-70c048": {
+  "title": "Lula sanciona lei que incorpora a Força Nacional ao SUS",
+  "description": "O presidente Lula sancionou a lei que incorpora oficialmente a Força Nacional do SUS ao Sistema Único de Saúde, segundo a Agência Brasil.",
+  "status": "rejeitado",
+  "motivo": "\"Institucionaliza\" é pouco usado na busca. O título passa a dizer o fato de forma direta, com SUS e Força Nacional. É um tema com potencial de Discover e a descrição cita a fonte.",
+  "at": "2026-12-18",
+  "decisao": "Troca 'institucionaliza' por 'Lula sanciona lei', um ato jurídico específico que o resumo não confirma (pode ser decreto). Além disso, 'incorpora ao SUS' é impreciso e some a parte da premiação de cie"
+ },
+ "iniciativa-de-pos-graduandos-da-ufpr-leva-curso-de-extensao-ao-interio-8521fd": {
+  "title": "Pós-graduandos da UFPR levam extensão à Guiné-Bissau",
+  "description": "Pós-graduandos da UFPR levaram curso de extensão ao interior da Guiné-Bissau, aproximando a UFPR da Universidade Ciências e Tecnologia Reino Bassarel.",
+  "status": "aprovado",
+  "motivo": "O título original tinha 87 caracteres e seria cortado. A versão curta mantém o sujeito e o destino. A descrição traz a universidade parceira, que aparece no resumo.",
+  "at": "2026-12-18",
+  "decisao": "Título com 52 caracteres e descrição com cerca de 150, dentro dos limites. Os fatos estão no resumo."
+ },
+ "expedicao-identifica-especies-potencialmente-novas-na-amazonia-93c14d": {
+  "title": "Amazônia: expedição identifica espécies potencialmente novas",
+  "description": "Expedição de 19 dias na Serra do Aracá, na Amazônia, reuniu 16 cientistas e identificou espécies potencialmente novas, segundo o Jornal da USP.",
+  "status": "aprovado",
+  "motivo": "O assunto principal (Amazônia) vai para o começo do título. A descrição traz os dados do resumo: local, duração, número de cientistas e fonte. É um bom candidato a Discover.",
+  "at": "2026-12-18",
+  "decisao": "Título com exatamente 60 caracteres, no limite. A descrição, com cerca de 142, traz dados concretos e a fonte, e o 'potencialmente' evita exagero."
+ },
+ "pesquisadores-da-usp-sao-condecorados-com-a-ordem-nacional-do-merito-c-cc801e": {
+  "title": "Ordem Nacional do Mérito Científico: pesquisadores da USP",
+  "description": "Pesquisadores da USP foram condecorados com a Ordem Nacional do Mérito Científico. Dez dos homenageados têm vínculos com a USP.",
+  "status": "aprovado",
+  "motivo": "O título original passava de 60 caracteres. A proposta coloca o nome da honraria, que é o termo buscável, no começo. A descrição inclui o dado dos dez homenageados.",
+  "at": "2026-12-18",
+  "decisao": "Título com 56 caracteres e descrição curta. Traz o nome da honraria e o dado dos dez homenageados, sem repetir outro título."
+ },
+ "finep-premia-pesquisadores-das-empresas-e-da-academia-f5b3b4": {
+  "title": "Prêmio Finep de Inovação premia empresas e academia",
+  "description": "Sistema portátil antidrones da Embraer, com inteligência artificial, está entre as 10 iniciativas vencedoras do Prêmio Finep de Inovação.",
+  "status": "aprovado",
+  "motivo": "O título original não tinha o nome do prêmio, que é o termo de busca. A proposta o inclui. A descrição usa o exemplo concreto da Embraer, que está no resumo.",
+  "at": "2026-12-18",
+  "decisao": "Título com 51 caracteres e descrição com cerca de 135. Inclui o nome do prêmio e o exemplo da Embraer, que está no resumo."
  }
 }

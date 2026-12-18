@@ -1,33 +1,35 @@
-# Analista de Dados — 2026-12-17
+# Analista de Dados — 2026-12-18
 
-# Radar Pós: análise de 17/12/2026
+# Análise Radar Pós, 18/12/2026
 
-**⚠️ Aviso:** o GA4 não está conectado. Não há dados de tráfego, cliques em afiliados, banners ou quedas. Abaixo, só o que o inventário mostra (amostra visível, cerca de 25 das 116 páginas, de 09/11 a 01/12). Qualquer leitura de "alta" ou "queda" seria invenção.
+**Aviso:** o GA4 não está conectado, então **não há métricas reais** (tráfego, cliques em afiliados e banners, quedas). Não posso dizer o que está em alta ou em queda. O que segue vem só do inventário, e a lista que recebi está **truncada**: vejo cerca de 25 das 128 páginas, de 09/11 a 01/12.
 
-## FATO (inventário)
+## FATO (o que o inventário mostra)
+- **Volume por editoria (amostra visível):**
+  - `pesquisa-ciencia`: ~14 de 25, a maioria absoluta.
+  - `editais-selecoes`: 4.
+  - `doutorado`: 4 (inclui seleção de Zoologia/UFPR e o 3MT da UFRJ).
+  - `carreira`: 2.
+  - `politica-avaliacao`: 2.
+- **Fontes dominantes:** UFSC (várias pautas), Agência Bori, UFRJ, UFG, USP.
+- **Temas recorrentes:**
+  - títulos de professor emérito (UFRJ ×2, UnB);
+  - premiações e internacionalização;
+  - inteligência artificial (UFSC, Bori);
+  - cotas e permanência estudantil (Bori);
+  - avaliação da Capes (PIBID/UFF, visita à USP).
+- **Cobertura de afiliados e banners:** o inventário não indica quais páginas têm links de afiliado ou banners, então não dá para mapeá-los.
+- **Defasagem:** a última data visível é 01/12, ou seja, 17 dias antes de hoje. Pode ser só o corte da lista.
 
-- **Editorias na amostra:** `pesquisa-ciencia` domina (cerca de 15 itens). Seguem `editais-selecoes` (4), `doutorado` (4), `carreira` (2) e `politica-avaliacao` (2).
-- **Fontes:** UFSC (cerca de 7) lidera, seguida de Agência Bori (5), UFRJ, UFG, USP/Jornal da USP e UFPR. Há forte dependência de releases institucionais.
-- **Temas recorrentes:** títulos de professor emérito (UFRJ ×2, UnB), premiações internacionais (UFSC, USP), IA (pesquisa e direitos), ações afirmativas (cotistas, racismo) e abertura de seleções de mestrado/doutorado (UFSC ×2, USP, UFPR).
-- **Lacuna de cobertura:** a amostra tem poucos itens com utilidade prática direta, como bolsas, prazos e guias. Os itens de `editais-selecoes` são os mais próximos de intenção de busca e conversão.
-
-## HIPÓTESES (a validar com GA4)
-
-- Editais de seleção tendem a ter mais busca orgânica e maior chance de clique em afiliados (cursos preparatórios, revisão de texto, materiais de estudo), por terem prazo e utilidade.
-- Notícias de homenagem (professor emérito) provavelmente têm baixo alcance fora das instituições.
-- Conteúdo da Agência Bori sobre cotas, racismo e IA tem potencial de compartilhamento, mas pouca ligação com monetização.
-- Sem cobertura de prazos, o portal pode estar perdendo tráfego sazonal. Dezembro costuma ser período de inscrições para 2027.
-
-## Guias a escrever primeiro (hipótese baseada nos temas do inventário)
-
-1. Como se preparar para seleção de mestrado/doutorado 2027 (projeto, prova, currículo Lattes).
-2. Calendário consolidado de seleções abertas, atualizado semanalmente.
-3. Cotas na pós-graduação: como funcionam e o que pedir.
+## HIPÓTESES (a validar no GA4)
+- Páginas de **editais e seleções** (mestrado/doutorado abertos) tendem a ter maior intenção de conversão, pois atraem candidatos que buscam cursos, preparatórios e materiais. Faltam dados para confirmar.
+- Notícias institucionais de homenagem (professor emérito) provavelmente têm baixo apelo de busca e baixa monetização.
+- Temas de IA e cotas podem render mais tráfego orgânico e compartilhamento.
+- A concentração em `pesquisa-ciencia` pode indicar excesso de oferta frente à demanda.
 
 ## Ações para a redação
-
-1. **Conectar o GA4** e configurar eventos de clique em links de afiliado e banners antes da próxima análise.
-2. **Priorizar `editais-selecoes`:** padronizar o formato com prazo, vagas, link oficial e CTA.
-3. **Reduzir notícias de homenagem** e premiações pontuais, agrupando-as em uma nota semanal.
-4. **Ampliar fontes além de releases** (CAPES, CNPq, FAPs), para diversificar a pauta.
-5. **Criar uma página "hub" de seleções 2027** e ligá-la a cada notícia de edital (link interno).
+1. **Conectar o GA4** e reenviar o relatório com sessões, cliques em afiliados/banners e comparativo semanal. Sem isso, qualquer priorização é palpite.
+2. **Reforçar editais e seleções** com 2027 em vista: calendário de inscrições, prazos e guias de "como se preparar". Ficam no topo da fila de guias.
+3. **Equilibrar as editorias:** reduzir notícias de homenagem e eventos institucionais de baixo impacto, e abrir espaço para `carreira` e `doutorado`.
+4. **Transformar temas recorrentes em guias:** IA na pesquisa, cotas e permanência, avaliação Capes/PIBID.
+5. **Verificar a defasagem:** confirmar se há publicações depois de 01/12 e se o ritmo caiu. Marcar no inventário quais páginas têm afiliado ou banner.
