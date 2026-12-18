@@ -8,7 +8,14 @@
   "fetched": "2026-12-10T03:07:14.389686+00:00",
   "category": "bolsas-fomento",
   "summary": "Com financiamento de US$ 15 mil anuais, Jorge Luiz Franco integra lista de 148 pesquisadores de 38 países e desenvolve modelos de inteligência artificial baseados em grafos, geometria e topologia",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-3513738.jpg",
+    "credit": "QuinceCreative",
+    "credit_url": "https://pixabay.com/users/QuinceCreative-1031690/",
+    "page": "https://pixabay.com/photos/mentor-school-students-college-3513738/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Jorge Luiz Franco, pesquisador da USP, foi selecionado para um dos programas de pesquisa mais competitivos do Google, segundo o Jornal da USP. Ele integra uma lista de 148 pesquisadores de 38 países.",

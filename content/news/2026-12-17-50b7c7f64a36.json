@@ -8,7 +8,14 @@
   "fetched": "2026-12-17T20:35:42.424335+00:00",
   "category": "bolsas-fomento",
   "summary": "O doutorando Thiago Augusto Fernandes de Carvalho, do Programa de Pós-Graduação em Computação da UFF, foi selecionado para o Google PhD Fellowship 2026, programa internacional voltado ao reconhecimento de pesquisas […]",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-1834222.jpg",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page": "https://pixabay.com/photos/library-books-architecture-interior-1834222/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "O doutorando Thiago Augusto Fernandes de Carvalho, do Programa de Pós-Graduação em Computação da UFF, foi selecionado para o Google PhD Fellowship 2026, programa internacional de bolsas de pesquisa voltado ao reconhecimento de pesquisas, segundo a universidade."

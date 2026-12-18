@@ -8,7 +8,14 @@
   "fetched": "2026-12-08T20:29:20.274895+00:00",
   "category": "bolsas-fomento",
   "summary": "Um projeto em tramitação na Assembleia Legislativa do Estado de São Paulo (Alesp) tem mobilizado cientistas e entidades da área diante da possibilidade de redução da autonomia financeira de instituições públicas científicas do estado. O PL 928/2026 prevê a…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-1842306.jpg",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page": "https://pixabay.com/photos/books-library-shelves-knowledge-1842306/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "CC BY 3.0 BR (atribuição)",
   "body": [
     "Um projeto em tramitação na Assembleia Legislativa de São Paulo (Alesp) tem mobilizado cientistas e entidades da área. O receio é que a proposta reduza a autonomia financeira de instituições científicas públicas do estado.",

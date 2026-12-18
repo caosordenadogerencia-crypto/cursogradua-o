@@ -8,7 +8,14 @@
   "fetched": "2026-12-15T05:13:43.737070+00:00",
   "category": "bolsas-fomento",
   "summary": "Por José Luiz Esteves, pesquisador da Cátedra Otávio Frias Filho do Instituto de Estudos Avançados da USP",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-2606859.jpg",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page": "https://pixabay.com/photos/books-library-reading-education-2606859/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "Em texto publicado no Jornal da USP, o pesquisador José Luiz Esteves, da Cátedra Otávio Frias Filho do Instituto de Estudos Avançados da USP, trata da governança da inteligência artificial na ciência e considera a portaria do CNPq um marco."
