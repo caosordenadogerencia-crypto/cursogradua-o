@@ -1,30 +1,28 @@
-# Gerente Editorial — 2026-12-18
+# Gerente Editorial — 2026-12-19
 
-Aprovadas: 11 · Rejeitadas: 1
+Aprovadas: 6 · Rejeitadas: 0
 
-## Avaliação do dia
+## Avaliação
 
 ### Especialista em SEO — nota 8,5
-**Bom:**
-- Dos 12 títulos, 11 respeitam o limite. Um tem exatamente 60 caracteres.
-- As descrições trazem fatos do resumo e citam a fonte quando cabe.
-- Cuidou da data (cerimônia de 17/12) e sinalizou que as inscrições do Avacapes precisam de checagem.
-- Apontou editorias trocadas e candidatas a Discover.
-- Deixou a 13ª página fora, por causa do limite de 12, e já sugeriu título e descrição para ela.
+**Pontos bons:**
+- Os seis títulos e descrições respeitam os limites de 60 e 155 caracteres.
+- Não há clickbait, promessa de resultado nem título repetido.
+- Diferenciou as duas retrospectivas da UFPR para evitar canibalização.
+- Foi transparente sobre resumos truncados e sobre a classificação editorial duvidosa da cartilha.
+- Evitou citar o prêmio da Força Nacional do SUS sem confirmação.
 
 **Melhorar:**
-- Na Força Nacional do SUS, trocou um verbo genérico por um ato jurídico específico ("sanciona lei") sem confirmação. Foi a única rejeição.
-- Os motivos de algumas propostas vêm cortados no meio da frase.
-- Revisar o gerador de títulos, como o próprio agente sugeriu.
+- Duas propostas completam termos que podem ter vindo truncados ('divulgação' e o nome do prêmio Finep). Confirmar antes de publicar.
+- O título de Sobrados e Mucambos ('texto no Jornal da USP') é fraco como gancho.
+- A justificativa do implante diz que o original não trazia o nome do prêmio, mas o slug sugere 'Prêmio Nacional'. Conferir.
 
 ### Analista de Dados — nota 6,5
-**Bom:**
-- Avisou com clareza que não há GA4 e separou fato de hipótese.
-- Não inventou métricas.
-- As ações são práticas: conectar o GA4, revisar o equilíbrio das editorias e criar guias.
+**Pontos bons:**
+- Avisou com clareza que não há métricas e separou fato de hipótese.
+- As ações são práticas, como conectar o GA4 e priorizar guias de seleção.
 
 **Melhorar:**
-- A amostra cobre só 25 de 128 páginas e termina em 01/12. Pedir o inventário completo.
-- Não conecta a análise ao lote de hoje (13 a 18/12).
-- Muitas hipóteses sem dado. Priorizar o que dá para medir.
-- Marcar quais páginas têm afiliado ou banner.
+- Afirmou que o site está quase três semanas sem novidades, com base numa lista cortada (26 de 132 páginas). Isso é contradito pelas páginas de 17 e 18/12 que o SEO tratou hoje. Essa conclusão não se sustenta.
+- O relatório cita 'cerca de' 15 de 26 páginas sem precisão.
+- Deveria pedir o inventário completo antes de recomendar mudanças de pauta.

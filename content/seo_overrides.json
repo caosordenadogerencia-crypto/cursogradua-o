@@ -976,12 +976,12 @@
   "decisao": "Dentro dos limites (58 e cerca de 134). Confirmar na página que as inscrições seguem abertas antes de publicar."
  },
  "governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas-70c048": {
-  "title": "Lula sanciona lei que incorpora a Força Nacional ao SUS",
-  "description": "O presidente Lula sancionou a lei que incorpora oficialmente a Força Nacional do SUS ao Sistema Único de Saúde, segundo a Agência Brasil.",
-  "status": "rejeitado",
-  "motivo": "\"Institucionaliza\" é pouco usado na busca. O título passa a dizer o fato de forma direta, com SUS e Força Nacional. É um tema com potencial de Discover e a descrição cita a fonte.",
-  "at": "2026-12-18",
-  "decisao": "Troca 'institucionaliza' por 'Lula sanciona lei', um ato jurídico específico que o resumo não confirma (pode ser decreto). Além disso, 'incorpora ao SUS' é impreciso e some a parte da premiação de cie"
+  "title": "Força Nacional do SUS é incorporada ao sistema por lei",
+  "description": "Lula sancionou nesta quinta-feira (17) a lei que incorpora a Força Nacional do SUS ao Sistema Único de Saúde, segundo a Agência Brasil.",
+  "status": "aprovado",
+  "motivo": "O assunto principal passa a abrir o título, o que ajuda no Discover. A descrição traz o fato central e a fonte, e usa só o que está no resumo.",
+  "at": "2026-12-19",
+  "decisao": "Título com 54 caracteres e descrição com cerca de 136. Traz o fato e a fonte sem prometer nada e sem dado extra. Omitir o prêmio é prudente, porque o resumo não o detalha."
  },
  "iniciativa-de-pos-graduandos-da-ufpr-leva-curso-de-extensao-ao-interio-8521fd": {
   "title": "Pós-graduandos da UFPR levam extensão à Guiné-Bissau",
@@ -1014,5 +1014,45 @@
   "motivo": "O título original não tinha o nome do prêmio, que é o termo de busca. A proposta o inclui. A descrição usa o exemplo concreto da Embraer, que está no resumo.",
   "at": "2026-12-18",
   "decisao": "Título com 51 caracteres e descrição com cerca de 135. Inclui o nome do prêmio e o exemplo da Embraer, que está no resumo."
+ },
+ "90-anos-de-sobrados-e-mucambos-e64422": {
+  "title": "90 anos de Sobrados e Mucambos: texto no Jornal da USP",
+  "description": "Daniel Afonso da Silva, do Núcleo de Pesquisas em Relações Internacionais da USP, escreve no Jornal da USP sobre os 90 anos de Sobrados e Mucambos.",
+  "status": "aprovado",
+  "motivo": "O título atual é curto e sem contexto. A proposta mantém o tema no início e acrescenta a fonte e o autor, que dão credibilidade e ajudam na busca.",
+  "at": "2026-12-19",
+  "decisao": "Título com 54 caracteres e descrição com cerca de 147, dentro dos limites. Informativo, sem clickbait e com autor e fonte do resumo."
+ },
+ "em-2026-ufpr-trouxe-novo-formato-de-vestibular-e-fortalecimento-de-pol-270d91": {
+  "title": "Vestibular da UFPR em 2026: novo formato e inclusão",
+  "description": "Retrospectiva da UFPR destaca o novo formato de vestibular, o recorde de inscritos e o fortalecimento das políticas de inclusão em 2026.",
+  "status": "aprovado",
+  "motivo": "O título original é longo e tende a ser cortado na busca. A versão nova põe a palavra-chave 'vestibular da UFPR' no começo e se distingue da outra retrospectiva da UFPR.",
+  "at": "2026-12-19",
+  "decisao": "Título com cerca de 52 caracteres e descrição com cerca de 134. A palavra-chave vem no início e o título é distinto da outra retrospectiva da UFPR. Conferir o 'recorde de inscritos' na página."
+ },
+ "ministerio-do-esporte-publica-cartilha-de-pesquisadora-da-ufsc-sobre-i-6662ba": {
+  "title": "Cartilha da UFSC sobre integridade no esporte eletrônico",
+  "description": "Ministério do Esporte publica a cartilha Jogo limpo no esporte eletrônico, sobre integridade, manipulação de resultados e doping, de doutoranda da UFSC.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 60 caracteres. A versão nova cabe no limite, mantém o assunto no início e cita o nome da cartilha e o vínculo com a pós-graduação.",
+  "at": "2026-12-19",
+  "decisao": "Título com 57 caracteres e descrição com cerca de 151, dentro dos limites mas no teto. Factual e sem promessa."
+ },
+ "implante-para-tratamento-da-toxoplasmose-ocular-conquista-premio-nacio-90d2bf": {
+  "title": "Implante contra toxoplasmose ocular vence Prêmio Finep 2026",
+  "description": "Implante para tratar a toxoplasmose ocular, desenvolvido por pesquisadores da USP em Ribeirão Preto, conquistou o Prêmio Finep de Inovação 2026.",
+  "status": "aprovado",
+  "motivo": "O título cita o nome do prêmio, que o original não trazia e que é um termo de busca. Fica específico e cabe no limite. Tem potencial de Discover pelo tema de saúde e inovação.",
+  "at": "2026-12-19",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 144. Específico e sem promessa. O nome exato do prêmio deve ser conferido na página, porque o slug sugere 'Prêmio Nacional'."
+ },
+ "ufpr-conquista-reconhecimentos-e-fortalece-a-producao-cientifica-em-20-daa36e": {
+  "title": "UFPR em 2026: reconhecimentos e produção científica",
+  "description": "Retrospectiva da UFPR em 2026 destaca premiações, projeção internacional de pesquisadores, parcerias tecnológicas e iniciativas de divulgação.",
+  "status": "aprovado",
+  "motivo": "O título original estava truncado e semelhante ao da outra retrospectiva da UFPR. A nova redação separa os dois focos (ciência e vestibular/inclusão) e reduz o risco de canibalização.",
+  "at": "2026-12-19",
+  "decisao": "Título com cerca de 51 caracteres e descrição com cerca de 141. É distinto da outra retrospectiva. 'Divulgação' completa uma palavra truncada no resumo e deve ser conferida."
  }
 }

@@ -1,11 +1,11 @@
-# Especialista em SEO — 2026-12-18
+# Especialista em SEO — 2026-12-19
 
-12 proposta(s) válida(s) registrada(s).
+6 proposta(s) válida(s) registrada(s).
 
 ## Observações
-- Foram enviadas 13 páginas e o limite é de 12 propostas. A página "90-anos-de-sobrados-e-mucambos-e64422" ficou de fora, por ter menor apelo de busca. Sugestão para ela: título "Sobrados e Mucambos: 90 anos, por Daniel Afonso da Silva" e descrição com o autor, o Núcleo de Pesquisas em Relações Internacionais da USP e o tema dos 90 anos da obra.
-- Os títulos de várias notícias passam de 60 caracteres (Guiné-Bissau, Finep, Labtime, Google PhD). Vale revisar o gerador de títulos para cortar no limite sem perder a palavra-chave.
-- Candidatas a Discover neste lote: Amazônia (espécies novas), Força Nacional do SUS e aves marinhas/aerogeradores. Nelas, é importante ter imagem grande e de boa qualidade, o que não dá para checar pelo inventário.
-- A cerimônia da Medalha Oswaldo Cruz foi em 17/12 e já passou. Convém conferir se o texto da página ainda diz "esta quinta-feira", e a descrição proposta já evita essa expressão. O mesmo vale para as inscrições do Avacapes: confirmar na página se continuam abertas.
-- Editorias possivelmente trocadas: a notícia do egresso da UFSC (prêmio ANP) está em "mestrado" e a dos cursos Labtime/Capes está em "politica-avaliacao". Isso não afeta título ou descrição, mas pode confundir o agrupamento por tema.
-- Não há dados do GA4. As propostas se baseiam só no conteúdo das páginas e em boas práticas de SEO, sem métrica de cliques ou posição.
+- Os resumos de várias páginas chegam truncados (por exemplo 'emergências s', 'Educaç', 'divulgaç'). Evitei completar palavras cortadas. Convém revisar as descrições depois de ver o texto completo.
+- As duas retrospectivas da UFPR (18/12) competem pelas mesmas buscas. Vale linkar uma à outra e manter títulos distintos. Os dois novos títulos já foram diferenciados.
+- A página da Força Nacional do SUS tem 'premia cientistas' no título original, mas o resumo visível não detalha essa parte. Por isso a proposta não menciona o prêmio. Confirme na página se vale incluí-lo.
+- A página da cartilha da UFSC está na editoria 'doutorado', mas o conteúdo é sobre esporte eletrônico. Vale conferir a classificação editorial.
+- Discover: as páginas com mais chance são a do implante (Prêmio Finep) e a da Força Nacional do SUS. Para elas, vale garantir imagem grande de boa qualidade, o que não faz parte deste escopo de título e descrição.
+- As notícias de retrospectiva e de resumo institucional têm baixa intenção de busca. Se houver espaço, conecte-as a guias de seleção de pós-graduação do site.
