@@ -1,28 +1,20 @@
-# Gerente Editorial — 2026-12-19
+# Gerente Editorial — 2026-12-20
 
-Aprovadas: 6 · Rejeitadas: 0
+Aprovadas: 0 · Rejeitadas: 0
 
-## Avaliação
+## Avaliação da rodada de 20/12/2026
 
-### Especialista em SEO — nota 8,5
-**Pontos bons:**
-- Os seis títulos e descrições respeitam os limites de 60 e 155 caracteres.
-- Não há clickbait, promessa de resultado nem título repetido.
-- Diferenciou as duas retrospectivas da UFPR para evitar canibalização.
-- Foi transparente sobre resumos truncados e sobre a classificação editorial duvidosa da cartilha.
-- Evitou citar o prêmio da Força Nacional do SUS sem confirmação.
+**Decisões:** não havia propostas de SEO para julgar (lista vazia), então nada foi aprovado nem rejeitado.
 
-**Melhorar:**
-- Duas propostas completam termos que podem ter vindo truncados ('divulgação' e o nome do prêmio Finep). Confirmar antes de publicar.
-- O título de Sobrados e Mucambos ('texto no Jornal da USP') é fraco como gancho.
-- A justificativa do implante diz que o original não trazia o nome do prêmio, mas o slug sugere 'Prêmio Nacional'. Conferir.
+### Especialista em SEO — nota 7
+- **Bom:** não inventou títulos nem descrições sem dados. Explicou o motivo da lista vazia e listou o que precisa para a próxima rodada (slug, tipo, título, H1, resumo, meta atual). Os riscos de títulos repetidos (editais da UFSC, professor emérito) foram bem apontados, e ele deixou claro que as prioridades são hipóteses.
+- **Melhorar:** o relatório foi cortado no fim, na frase sobre a lacuna após 01/12. Também poderia ter pedido os dados antes, em vez de só registrar a falta depois. Entregou pouco de concreto além do aviso.
 
-### Analista de Dados — nota 6,5
-**Pontos bons:**
-- Avisou com clareza que não há métricas e separou fato de hipótese.
-- As ações são práticas, como conectar o GA4 e priorizar guias de seleção.
+### Analista de Dados — nota 8
+- **Bom:** separou fato de hipótese e avisou logo que o GA4 não está conectado. Não afirmou tendência nem queda sem dado. As contagens por editoria e fonte são úteis, e as ações são claras e priorizadas: conectar o GA4, guias, editais e carreira.
+- **Melhorar:** a amostra tem 27 de 132 páginas, e isso limita muito as conclusões. Faltou cobrar com mais ênfase o inventário completo e indicar quem deve resolver. O sinal de lacuna de datas é bom, mas a causa precisa ser verificada.
 
-**Melhorar:**
-- Afirmou que o site está quase três semanas sem novidades, com base numa lista cortada (26 de 132 páginas). Isso é contradito pelas páginas de 17 e 18/12 que o SEO tratou hoje. Essa conclusão não se sustenta.
-- O relatório cita 'cerca de' 15 de 26 páginas sem precisão.
-- Deveria pedir o inventário completo antes de recomendar mudanças de pauta.
+### Próximos passos
+1. Conectar o GA4 e enviar o inventário completo das 132 páginas.
+2. Enviar ao SEO os dados por página para que ele proponha títulos.
+3. Confirmar se a coleta parou depois de 01/12.

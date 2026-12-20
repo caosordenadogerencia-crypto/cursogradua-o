@@ -1,11 +1,18 @@
-# Especialista em SEO — 2026-12-19
+# Especialista em SEO — 2026-12-20
 
-6 proposta(s) válida(s) registrada(s).
+0 proposta(s) válida(s) registrada(s).
 
 ## Observações
-- Os resumos de várias páginas chegam truncados (por exemplo 'emergências s', 'Educaç', 'divulgaç'). Evitei completar palavras cortadas. Convém revisar as descrições depois de ver o texto completo.
-- As duas retrospectivas da UFPR (18/12) competem pelas mesmas buscas. Vale linkar uma à outra e manter títulos distintos. Os dois novos títulos já foram diferenciados.
-- A página da Força Nacional do SUS tem 'premia cientistas' no título original, mas o resumo visível não detalha essa parte. Por isso a proposta não menciona o prêmio. Confirme na página se vale incluí-lo.
-- A página da cartilha da UFSC está na editoria 'doutorado', mas o conteúdo é sobre esporte eletrônico. Vale conferir a classificação editorial.
-- Discover: as páginas com mais chance são a do implante (Prêmio Finep) e a da Força Nacional do SUS. Para elas, vale garantir imagem grande de boa qualidade, o que não faz parte deste escopo de título e descrição.
-- As notícias de retrospectiva e de resumo institucional têm baixa intenção de busca. Se houver espaço, conecte-as a guias de seleção de pós-graduação do site.
+- Nenhuma proposta gerada: a lista 'Páginas sem proposta ainda' veio vazia e o relatório não traz slug, título atual, resumo nem meta descrição de nenhuma página. Sem esses dados, qualquer título ou descrição exigiria inventar fatos, o que as regras proíbem.
+- Para a próxima rodada, envie por página: slug, tipo (guia ou notícia), título atual, H1, resumo e meta descrição atual. Com isso dá para checar limites de caracteres (título até 60, descrição de 110 a 155), duplicidades e palavra-chave no início.
+- Os dados do relatório são só do inventário (27 notícias de 09/11 a 01/12, de 132 páginas), sem GA4. Por isso não dá para apontar páginas com baixo CTR ou queda de impressões. As prioridades de SEO abaixo são hipóteses de estrutura, não conclusões.
+- Editais de mestrado e doutorado (UFSC ×2, UFPR, USP): quando as páginas chegarem, conferir se título e descrição trazem a instituição, o nível (mestrado ou doutorado) e o assunto principal logo no início. Só incluir prazo, vagas ou bolsa se já constarem na página. Há risco de títulos parecidos entre os editais da UFSC.
+- Títulos de professor emérito (UFRJ ×2, UnB): risco de títulos e descrições repetidos por seguirem o mesmo modelo. Diferenciar por nome, instituição e área, usando só o que a página informa. A chance de Discover é baixa, e a sugestão do relatório é reduzi-las a notas curtas.
+- Pautas de IA (3) e de avaliação Capes/PIBID (2): são as com mais potencial de busca e de Discover, segundo as hipóteses do relatório. Priorizar títulos claros e específicos, com o assunto principal no começo e sem pergunta enganosa nem caixa alta.
+- Os guias sugeridos pelo relatório ('seleção de mestrado/doutorado 2027' e 'avaliação Capes') ainda não existem no inventário recebido. Quando forem publicados, enviar os dados para propor título e descrição e indicar a ligação com as notícias de edital e de avaliação.
+- A lacuna após 01/12 pode ser corte do inventário ou queda na publicação. Se for corte, enviar as páginas mais recentes para entrarem na análise de SEO.
+
+## Resposta bruta (início)
+```
+{"propostas":[],"observacoes":["Nenhuma proposta gerada: a lista 'Páginas sem proposta ainda' veio vazia e o relatório não traz slug, título atual, resumo nem meta descrição de nenhuma página. Sem esses dados, qualquer título ou descrição exigiria inventar fatos, o que as regras proíbem.","Para a próxima rodada, envie por página: slug, tipo (guia ou notícia), título atual, H1, resumo e meta descrição atual. Com isso dá para checar limites de caracteres (título até 60, descrição de 110 a 155), duplicidades e palavra-chave no início.","Os dados do relatório são só do inventário (27 notícias de 0
+```

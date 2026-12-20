@@ -1,34 +1,33 @@
-# Analista de Dados — 2026-12-19
+# Analista de Dados — 2026-12-20
 
-# Análise Radar Pós, 19/12/2026
+# Radar Pós: análise de 20/12/2026
 
-**Aviso: não há métricas reais.** O GA4 não está conectado, então não tenho dados de cliques em afiliados, banners, tráfego ou quedas. Abaixo, só o que o inventário mostra (a lista recebida foi cortada; vi cerca de 26 das 132 páginas, de 09/11 a 01/12). Nenhum número de desempenho foi inventado.
+**Aviso:** o GA4 não está conectado. Não há dados de tráfego, cliques em afiliados, banners ou queda. Tudo abaixo vem só do inventário, e o que não é contagem é hipótese. O inventário informa 132 páginas, mas recebi apenas 27 notícias (09/11 a 01/12). As contagens valem para essa amostra.
 
 ## FATO (inventário)
-
-- **Editoria dominante:** `pesquisa-ciencia`, com cerca de 15 das 26 páginas visíveis.
-- **Editorias menores:** `editais-selecoes` (4), `doutorado` (4), `carreira` (2) e `politica-avaliacao` (2).
-- **Fontes mais frequentes:** UFSC (de longe a líder), Agência Bori, UFRJ, USP/Jornal da USP, UFG e UFPR.
+- **Distribuição por editoria:** pesquisa-ciencia 16, doutorado 4, editais-selecoes 3, carreira 2, politica-avaliacao 2.
+- **Fontes dominantes:** UFSC (7), Agência Bori (5), UFRJ (3), USP/Jornal da USP/Agência FAPESP (3), UFG (3).
 - **Temas recorrentes:**
-  - Títulos de professor emérito (UFRJ ×2, UnB).
-  - Prêmios e reconhecimentos (UFSC, USP iGEM, Mercosul).
-  - Inteligência artificial (direitos, aprendizagem, congresso).
-  - Cotas e racismo no ensino superior.
-  - Seleções de mestrado e doutorado (UFSC, UFPR, USP).
-  - Avaliação Capes (PIBID UFF, visita do presidente da Capes à USP).
-- **Lacuna de publicação:** o recorte visível termina em 01/12, sem conteúdo de 02 a 19/12. Se isso valer para o inventário completo, o site está há quase três semanas sem novidades.
+  - Títulos de professor emérito: 3 (UFRJ ×2, UnB).
+  - Editais de mestrado e doutorado: 4 (UFSC ×2, UFPR, USP).
+  - IA: 3 pautas.
+  - Premiações e reconhecimentos de pesquisa: 3 ou mais.
+  - Avaliação Capes/PIBID: 2.
+- **Lacuna de datas:** a última notícia da amostra é de 01/12, quase três semanas antes de hoje. Ou o inventário foi cortado, ou a publicação desacelerou.
+- **Aderência ao produto:** há muitas notícias institucionais e poucos conteúdos de utilidade direta, como bolsas, prazos e guias.
 
-## HIPÓTESES (a validar no GA4)
+## HIPÓTESES (não verificadas)
+- **Editais** tendem a ter maior intenção de clique em afiliados (cursos, preparatórios, bolsas), mas isso precisa de dado.
+- **Notícias de homenagem** (professor emérito) provavelmente geram pouco tráfego e quase nenhuma conversão.
+- **IA e pós-graduação** podem ser os temas com maior potencial de busca.
+- A concentração em pesquisa-ciencia pode indicar dependência de releases de assessorias, com pouca diferenciação editorial.
 
-- Páginas de `editais-selecoes` tendem a ter maior intenção de ação (inscrição, preparação), então são as candidatas mais fortes a gerar cliques em afiliados (cursos, livros, preparatórios) e banners.
-- Notícias de prêmio e título honorífico têm valor informativo, mas provavelmente baixa conversão.
-- Temas de IA e cotas podem atrair tráfego orgânico, mas a conversão é incerta.
-- A concentração em `pesquisa-ciencia` e em releases de universidades pode estar sacrificando o conteúdo de maior intenção comercial.
+## O que não dá para afirmar
+Quais assuntos estão em alta, quais páginas geram cliques e onde há queda. Isso exige o GA4 (páginas por sessão, eventos de clique em links de afiliado e banners, comparação semana a semana).
 
 ## Ações para a redação
-
-1. **Conectar o GA4** e configurar eventos de clique em afiliados e banners. Sem isso, qualquer priorização é palpite.
-2. **Retomar a publicação** imediatamente, com foco em editais abertos com prazo (mestrado e doutorado 2027).
-3. **Equilibrar as editorias:** testar mais `editais-selecoes`, `carreira` e `politica-avaliacao` (Capes, bolsas) e reduzir releases institucionais de baixo apelo, como homenagens e feiras.
-4. **Guias a escrever primeiro:** "Como se preparar para a seleção de mestrado e doutorado 2027" e "Como funciona a avaliação da Capes". Ambos partem de temas já cobertos e têm intenção prática.
-5. **Diversificar fontes**, hoje muito concentradas na UFSC, e incluir institutos federais e universidades privadas.
+1. **Conectar o GA4** e marcar eventos de clique em afiliados e banners antes de qualquer decisão de corte.
+2. **Priorizar editais-selecoes e carreira**, hoje sub-representados (5 de 27), com prazos, requisitos e bolsas.
+3. **Guias primeiro:** "Como se preparar para a seleção de mestrado/doutorado 2027" e "Como funciona a avaliação Capes", ligando-os às notícias de edital e de avaliação.
+4. **Reduzir notícias de homenagem** (professor emérito, feiras) a notas curtas até haver dado de desempenho.
+5. **Verificar a lacuna a partir de 01/12:** confirmar se o inventário está completo ou se a coleta parou, e retomar a cadência.
