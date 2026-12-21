@@ -1054,5 +1054,21 @@
   "motivo": "O título original estava truncado e semelhante ao da outra retrospectiva da UFPR. A nova redação separa os dois focos (ciência e vestibular/inclusão) e reduz o risco de canibalização.",
   "at": "2026-12-19",
   "decisao": "Título com cerca de 51 caracteres e descrição com cerca de 141. É distinto da outra retrospectiva. 'Divulgação' completa uma palavra truncada no resumo e deve ser conferida."
+ },
+ "estudo-internacional-inedito-quantifica-a-taxa-de-mortalidade-relacion-2a27d7": {
+  "title": "Mortalidade por mudanças climáticas: estudo internacional",
+  "description": "Estudo internacional inédito quantifica a taxa de mortalidade ligada às mudanças climáticas causadas por ações humanas, segundo a UFF.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 60 caracteres e seria cortado na busca. A nova versão põe o assunto principal no começo, o que ajuda no Discover. A descrição cita a fonte (UFF) e só usa informações do r",
+  "at": "2026-12-21",
+  "decisao": "Título com 57 caracteres e descrição com 134, dentro dos limites. Assunto no início, fonte (UFF) citada, sem promessa, clickbait ou dado inventado, e não repete outro título."
+ },
+ "ufsc-na-midia-pesquisas-para-cultivo-de-proteinas-em-laboratorio-sao-d-6121c2": {
+  "title": "Proteína cultivada em laboratório: pesquisa da UFSC",
+  "description": "Pesquisas da UFSC sobre cultivo de proteína animal em laboratório foram tema do programa Tech SC, exibido pela NSC TV em 19 de dezembro.",
+  "status": "aprovado",
+  "motivo": "O título original começa com \"UFSC na mídia\", que é pouco específico, e passa de 60 caracteres. A nova versão começa pelo tema e mantém a UFSC. A descrição traz o programa, a emissora e a data present",
+  "at": "2026-12-21",
+  "decisao": "Título com 51 caracteres e descrição com 136, dentro dos limites. Começa pelo tema, em vez do genérico \"UFSC na mídia\". Programa, emissora e data constam do resumo, e não há clickbait nem promessa."
  }
 }
