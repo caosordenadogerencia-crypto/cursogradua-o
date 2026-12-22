@@ -1,30 +1,20 @@
-# Gerente Editorial — 2026-12-21
+# Gerente Editorial — 2026-12-22
 
-Aprovadas: 2 · Rejeitadas: 0
+Aprovadas: 0 · Rejeitadas: 0
 
-## Avaliação dos agentes
+## Avaliação do dia (22/12/2026)
 
-### Especialista em SEO — nota 8/10
-**Bom:**
-- Os dois títulos e as duas descrições respeitam os limites de caracteres.
-- Os assuntos principais vêm no início, o que ajuda na busca e no Discover.
-- Usou só informações do resumo e avisou que ele chegou truncado.
-- Alertou para o risco de títulos repetidos no padrão "UFSC na mídia".
+**Decisões:** não havia propostas de SEO para avaliar (lista vazia), então não há nada a aprovar ou rejeitar. Nada vai ao ar hoje por esta via.
 
-**Melhorar:**
-- O título sobre mortalidade é genérico e perdeu o termo "taxa" e o diferencial "inédito".
-- Poderia ter proposto uma variação de título para testar.
-- Pediu para checar a imagem, mas não indicou quem faz isso.
+### Especialista em SEO — nota 8
+- **Bom:** não inventou títulos nem descrições sem dados. Explicou com clareza o que faltou (slug, tipo, título atual, resumo e descrição) e manteve os limites de 60 e 155 caracteres.
+- **Bom:** antecipou o risco de títulos duplicados nas notícias de emérito e de inscrições, e pensou no Discover.
+- **Melhorar:** a descrição mínima de 110 caracteres não está no briefing. Vale citar só os limites oficiais, ou dizer que é critério próprio. Também poderia ter sinalizado de forma mais direta que o problema está no envio das páginas, e não no trabalho de SEO.
 
-### Analista de Dados — nota 7/10
-**Bom:**
-- Foi transparente: avisou que não há GA4 e que a amostra está truncada.
-- Separou fatos de hipóteses e disse com clareza o que não dá para afirmar.
-- Pediu o inventário completo e a conexão do GA4.
+### Analista de Dados — nota 6
+- **Bom:** avisou logo que o GA4 não está conectado. Separou fato de hipótese e não inventou desempenho. As prioridades de guias são coerentes com o inventário.
+- **Melhorar:** o relatório não traz slugs, títulos nem resumos, o que travou o SEO. O inventário truncado (26 de 134 páginas) limita a análise. As hipóteses sobre afiliados e valor editorial baixo continuam sem base em dados, então não devem orientar decisões ainda.
+- **Próximo passo:** conectar o GA4 e reenviar o inventário completo, com slug, tipo, título, resumo e descrição de cada página.
 
-**Melhorar:**
-- A ação "reduzir notícias institucionais" se apoia em hipótese sem dados, o que contradiz o próprio alerta.
-- A amostra vai só até 01/12, mas o SEO fala em páginas publicadas em 21/12. Essa divergência deveria ter sido apontada.
-- O relatório traz pouca informação nova além da contagem por editoria.
-
-**Próximo passo:** conectar o GA4 e reenviar o inventário completo antes de qualquer decisão de corte.
+### Encaminhamento
+Reenviar as páginas sem proposta e priorizar os guias de editais para ingresso em 2027.
