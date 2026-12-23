@@ -1070,5 +1070,13 @@
   "motivo": "O título original começa com \"UFSC na mídia\", que é pouco específico, e passa de 60 caracteres. A nova versão começa pelo tema e mantém a UFSC. A descrição traz o programa, a emissora e a data present",
   "at": "2026-12-21",
   "decisao": "Título com 51 caracteres e descrição com 136, dentro dos limites. Começa pelo tema, em vez do genérico \"UFSC na mídia\". Programa, emissora e data constam do resumo, e não há clickbait nem promessa."
+ },
+ "pesquisadores-da-ufsc-desenvolvem-ferramenta-gratuita-para-analisar-re-d5f354": {
+  "title": "Ferramenta gratuita da UFSC analisa redes no Bluesky",
+  "description": "Pesquisadores do Laboratório Laccos, da UFSC, desenvolveram uma ferramenta gratuita para analisar redes no Bluesky. Veja detalhes do recurso.",
+  "status": "aprovado",
+  "motivo": "O assunto principal (ferramenta gratuita e Bluesky) fica no começo do título, o que ajuda no Discover. O título tem 52 caracteres e a descrição, 141. O título original era longo e sem a marca UFSC em ",
+  "at": "2026-12-23",
+  "decisao": "Título com 52 caracteres e descrição com 141, dentro dos limites. Não promete resultado, não usa clickbait e não traz dado fora do resumo. O assunto e a fonte (UFSC, Bluesky, gratuita) aparecem logo n"
  }
 }
