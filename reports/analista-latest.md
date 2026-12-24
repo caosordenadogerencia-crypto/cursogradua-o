@@ -1,28 +1,36 @@
-# Analista de Dados — 2026-12-23
+# Analista de Dados — 2026-12-24
 
-# Radar Pós: leitura do inventário (23/12/2026)
+# Radar Pós: análise de 24/12/2026
 
-**Aviso: não há métricas reais.** O GA4 não está conectado, então não tenho dados de cliques em afiliados, banners, tráfego ou quedas. Abaixo, só o que o inventário mostra. A amostra recebida vem cortada (cerca de 27 itens de 135 páginas, todas notícias de 09/11 a 01/12), então a leitura é parcial.
+**⚠️ Não há métricas reais.** O GA4 não está conectado, então não consigo dizer o que está em alta, quais páginas geram cliques em afiliados ou banners, nem onde há queda. Abaixo está só o que o inventário mostra. O texto recebido veio **cortado**: vi cerca de 27 das 138 páginas (9/11 a 1/12), então a leitura é parcial.
 
-## FATO (inventário)
-- **Editorias:** *pesquisa-ciencia* domina (cerca de 15 de 27). Depois vêm *editais-selecoes* (3), *doutorado* (4), *carreira* (2) e *politica-avaliacao* (2).
-- **Fontes:** UFSC é a mais frequente (cerca de 8), seguida de Agência Bori (5), UFRJ (3), USP/Jornal da USP/Agência FAPESP (4), UFG (3) e UFPR (3).
-- **Temas recorrentes:** títulos de professor emérito (UFRJ ×2, UnB), premiações de pesquisa (UFSC, USP/iGEM), IA (3 pautas), cotas e racismo no ensino superior (2 da Bori), e avaliação da Capes (PIBID, visita à USP).
-- **Editais:** UFSC (Engenharia de Alimentos, Recursos Genéticos Vegetais), UFPR (Zoologia) e USP (Nutrição em Saúde Pública), todos com inscrições abertas ou ingresso em 2027.
-- **Lacuna:** a amostra não tem nenhuma página de guia nem conteúdo de bolsas ou financiamento.
+## FATO (inventário visível)
 
-## HIPÓTESES (a validar com GA4)
-- Os **editais** tendem a ter maior intenção de conversão (cursos, preparatórios, afiliados), apesar do volume baixo no inventário.
-- Notícias de **prestígio institucional** (emérito, prêmios) provavelmente rendem pouco clique comercial.
-- Temas de **IA** e **cotas** podem render bom tráfego orgânico, mas isso não está comprovado.
-- Com o fim do ano, a busca por editais com ingresso em 2027 deve crescer. Isso é uma suposição sazonal, não um dado.
+- **Editorias:** pesquisa-ciencia 16, doutorado 4, editais-selecoes 3, carreira 2, politica-avaliacao 2.
+- **Fontes:** UFSC (7), Agência Bori (5) e UFRJ (3) lideram.
+- **Temas recorrentes:**
+  - Títulos de professor emérito (UFRJ ×2, UnB).
+  - Premiações e projetos de pesquisa de universidades federais.
+  - Inteligência artificial (3 pautas).
+  - Seleções de mestrado e doutorado com ingresso em 2027 (UFSC ×2, UFPR, USP).
+  - Cotas e permanência estudantil (2 pautas da Bori).
+- **Recência:** o último item visível é de 1/12, ou seja, 23 dias antes de hoje.
 
-## Onde há queda
-Não é possível dizer. Não há série temporal de acesso.
+## HIPÓTESES (sem dados para confirmar)
+
+- A **concentração em pesquisa-ciencia (~60%)** indica oferta, não demanda. Não sabemos se ela rende tráfego.
+- As páginas de **editais e seleções** tendem a ter maior intenção de conversão (afiliados de cursos, preparatórios, banners), mas isso precisa ser testado.
+- A **dependência de releases institucionais** (UFSC e Bori) pode deixar o conteúdo pouco diferenciado.
+- Se a ausência de itens após 1/12 for real, e não só corte do inventário, houve **parada de publicação**, o que por si só afetaria o tráfego.
+
+## O que não dá para dizer
+
+Ranking de páginas, cliques em afiliados, queda ou crescimento. Qualquer número sobre isso seria invenção.
 
 ## Ações para a redação
-1. **Conectar o GA4** e marcar eventos de clique em afiliados e banners antes de qualquer decisão de corte.
-2. **Ampliar editais e seleções 2027**, com prazos, vagas e links, pois é a editoria com maior potencial comercial e hoje está sub-representada.
-3. **Reduzir notícias cerimoniais** (títulos honoríficos, eventos internos), mantendo no máximo uma por semana até haver dados.
-4. **Priorizar guias de entrada:** como se preparar para seleção de mestrado/doutorado, como elaborar projeto de pesquisa e bolsas Capes/CNPq/FAPs, pois não há guias na amostra.
-5. **Diversificar fontes**, hoje concentradas em UFSC e Bori, com mais Capes, CNPq e FAPs para pautas de política e financiamento.
+
+1. **Conectar o GA4** e reenviar o relatório, com eventos de clique em afiliado e banner por página.
+2. **Enviar o inventário completo** (as 138 páginas) ou confirmar se houve publicação depois de 1/12.
+3. **Guias a priorizar (hipótese):** "como se inscrever em mestrado/doutorado 2027" e "como funciona a avaliação da Capes". Ambos têm notícias de apoio e intenção clara de busca.
+4. **Reduzir releases de premiação e homenagem isolados**, como os de professor emérito, e agrupá-los em uma pauta única ou cobrir menos até haver dado de desempenho.
+5. **Reforçar editais-selecoes e carreira**, hoje sub-representadas, como teste de 2 a 3 semanas, comparando cliques em afiliado e banner com pesquisa-ciencia.

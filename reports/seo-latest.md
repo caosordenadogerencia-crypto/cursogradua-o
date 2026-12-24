@@ -1,10 +1,11 @@
-# Especialista em SEO — 2026-12-23
+# Especialista em SEO — 2026-12-24
 
-1 proposta(s) válida(s) registrada(s).
+3 proposta(s) válida(s) registrada(s).
 
 ## Observações
-- O resumo da página está truncado em 'criado para ajudar quem'. A finalidade da ferramenta não foi usada na descrição. Quando o texto completo estiver disponível, vale citar o público-alvo.
-- Só uma página estava sem proposta neste lote, por isso só há uma proposta.
-- Não há dados de GA4 nem de Search Console, então a proposta se baseia apenas em título e resumo. Não dá para falar em queda de CTR ou duplicidade de títulos com esta amostra.
-- Notícias sobre ferramentas gratuitas e tecnologia têm potencial para o Discover, desde que o título seja claro e específico. Convém verificar se a página tem imagem grande (mínimo de 1.200 px de largura), requisito do Discover.
-- A amostra não traz guias nem conteúdo de bolsas. Não foi possível avaliar a estrutura dessas editorias.
+- Só recebi 3 páginas sem proposta, todas de 23/12/2026. Não avaliei títulos duplicados no restante do inventário (138 páginas).
+- Sem dados do GA4 ou do Search Console, as propostas se baseiam apenas em boas práticas de SEO. Não há como medir o efeito de cada mudança até que essas fontes sejam conectadas.
+- Os três títulos originais eram longos (dois passavam de 60 caracteres, um com mais de 150). Vale revisar a regra que gera o <title> a partir do H1, para evitar truncamento nas demais notícias.
+- Os três itens são notícias de pesquisa-ciencia com perfil de release institucional. O potencial de Discover é moderado e vem do nome da instituição e do assunto no começo do título, sem apelo sensacionalista.
+- O relatório indica poucas páginas de editais-selecoes e carreira. Quando houver páginas desse tipo sem proposta, convém priorizá-las, porque têm intenção de busca mais clara.
+- A notícia do encontro UFSM/UFRN pode ganhar um link interno para guias de pós-graduação ou de eventos acadêmicos. Isso não exige mudança de texto agora, só um ajuste editorial posterior.

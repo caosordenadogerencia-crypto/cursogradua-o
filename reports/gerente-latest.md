@@ -1,31 +1,31 @@
-# Gerente Editorial — 2026-12-23
+# Gerente Editorial — 2026-12-24
 
-Aprovadas: 1 · Rejeitadas: 0
+Aprovadas: 3 · Rejeitadas: 0
 
-## Avaliação do dia (23/12/2026)
+## Avaliação
 
-### Especialista em SEO — nota 8
+### Especialista em SEO: nota 8
 **Bom:**
-- A proposta é clara e específica, com o assunto principal no começo do título.
-- Respeita os limites de caracteres e não inventa dados.
-- Avisa que o resumo da página está truncado e que a finalidade da ferramenta ficou de fora.
-- Lembra o requisito de imagem grande para o Discover.
+- Os três títulos e as três descrições respeitam os limites (título até 60, descrição até 155).
+- Há instituição e assunto no início do título, sem clickbait e sem promessas.
+- Apontou que a regra que gera o `<title>` a partir do H1 causa truncamento e sugeriu revisá-la. É a observação mais útil do relatório.
+- Foi transparente sobre a falta de GA4 e Search Console.
 
 **Melhorar:**
-- A descrição termina com "Veja detalhes do recurso", que é genérico. Vale trocar por público-alvo ou finalidade quando o texto completo estiver disponível.
-- O campo "motivo" chegou cortado no meio da frase.
-- A observação "só uma página estava sem proposta" não explica o critério do lote.
+- Os campos de motivo chegaram cortados no meio da frase.
+- Não checou duplicidade de títulos no inventário inteiro. Pediu só o que faltava, mas poderia ter cobrado o acesso.
+- A promessa de potencial de Discover "moderado" não tem base em dados.
 
-### Analista de Dados — nota 7
+### Analista de Dados: nota 7
 **Bom:**
-- Deixa claro que não há GA4 e separa fato de hipótese.
-- Reconhece que a amostra é parcial.
-- Aponta lacunas úteis: não há guias nem conteúdo de bolsas.
-- Recomenda conectar o GA4 antes de cortar qualquer coisa.
+- Disse logo que não há métricas reais e separou fato de hipótese.
+- Não inventou números de desempenho.
+- Pediu ações concretas: conectar o GA4 e enviar o inventário completo.
+- Notou a possível parada de publicação após 1/12.
 
 **Melhorar:**
-- Algumas contagens são aproximadas e não fecham (as editorias somam 26 de 27 itens).
-- Várias ações, como reduzir notícias cerimoniais e priorizar editais, partem de hipóteses sem dados. A redação deve tratá-las como testes, não como decisões.
-- Faltou cruzar o inventário com a proposta de SEO do dia, por exemplo ver se a pauta da UFSC sobre o Bluesky se encaixa nas editorias dominantes.
+- A análise cobre só cerca de 27 das 138 páginas, então as conclusões são frágeis.
+- Algumas recomendações, como reduzir releases de homenagem, se apoiam apenas em hipóteses. Devem ser tratadas como teste, não como decisão.
+- Faltou checar se o corte do texto era mesmo um problema de entrega antes de levantar a hipótese de parada.
 
-**Próximo passo:** conectar o GA4 e o Search Console para que os dois agentes passem a trabalhar com métricas reais.
+**Pendência geral:** conectar o GA4 e o Search Console para que as próximas análises usem dados reais.

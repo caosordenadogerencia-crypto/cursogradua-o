@@ -1078,5 +1078,29 @@
   "motivo": "O assunto principal (ferramenta gratuita e Bluesky) fica no começo do título, o que ajuda no Discover. O título tem 52 caracteres e a descrição, 141. O título original era longo e sem a marca UFSC em ",
   "at": "2026-12-23",
   "decisao": "Título com 52 caracteres e descrição com 141, dentro dos limites. Não promete resultado, não usa clickbait e não traz dado fora do resumo. O assunto e a fonte (UFSC, Bluesky, gratuita) aparecem logo n"
+ },
+ "estudantes-da-ufsm-sao-premiados-no-vi-symposium-of-academic-exchange-1dad39": {
+  "title": "UFSM: alunos premiados no VI Symposium of Academic Exchange",
+  "description": "Estudantes da UFSM foram premiados no VI Symposium of Academic Exchange, que reconheceu trabalhos do Ensino Médio, da graduação e da pós-graduação.",
+  "status": "aprovado",
+  "motivo": "O título original passa de 60 caracteres e seria cortado na busca. A nova versão tem 59 caracteres e começa pela instituição e pelo assunto. A descrição usa só fatos do resumo, inclusive as três categ",
+  "at": "2026-12-24",
+  "decisao": "Título com 59 caracteres e descrição com cerca de 147, dentro dos limites. Usa só fatos do resumo, sem promessa nem clickbait."
+ },
+ "professor-e-pesquisador-do-departamento-de-engenharia-de-telecomunicac-2e4154": {
+  "title": "Hypolito Kalinowski, da UFF, recebe prêmio internacional",
+  "description": "O professor Hypolito José Kalinowski, da Engenharia de Telecomunicações da UFF, foi homenageado com o prêmio internacional Lifetime.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 150 caracteres e seria truncado. A versão proposta tem 55 caracteres e coloca o nome do pesquisador e a UFF no começo, o que ajuda na busca e no Discover. A descrição, co",
+  "at": "2026-12-24",
+  "decisao": "Título com 55 caracteres e descrição com cerca de 131, dentro dos limites. Tom informativo, com nome e instituição no começo. Sem promessa, dado inventado ou clickbait."
+ },
+ "ufsm-e-ufrn-promovem-encontro-internacional-sobre-educacao-sustentabil-d7b7d8": {
+  "title": "Encontro internacional da UFSM e UFRN em Natal, em 2027",
+  "description": "UFSM e UFRN promovem encontro internacional sobre educação, sustentabilidade e violências, em maio de 2027, em Natal, com programação híbrida.",
+  "status": "aprovado",
+  "motivo": "O título proposto tem 55 caracteres e destaca o evento, as instituições, o local e o ano, termos que as pessoas pesquisam. A descrição, com cerca de 140 caracteres, reúne tema, data (maio de 2027), ci",
+  "at": "2026-12-24",
+  "decisao": "Título com 55 caracteres e descrição com cerca de 142, dentro dos limites. Traz evento, instituições, local e data do resumo, sem exagero. Título distinto dos outros dois."
  }
 }
