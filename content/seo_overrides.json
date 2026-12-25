@@ -1102,5 +1102,13 @@
   "motivo": "O título proposto tem 55 caracteres e destaca o evento, as instituições, o local e o ano, termos que as pessoas pesquisam. A descrição, com cerca de 140 caracteres, reúne tema, data (maio de 2027), ci",
   "at": "2026-12-24",
   "decisao": "Título com 55 caracteres e descrição com cerca de 142, dentro dos limites. Traz evento, instituições, local e data do resumo, sem exagero. Título distinto dos outros dois."
+ },
+ "tese-premiada-pelo-cnj-analisa-responsabilizacao-criminal-por-violenci-005255": {
+  "title": "Violência doméstica em Irecê: tese premiada pelo CNJ",
+  "description": "Tese premiada pelo CNJ e divulgada pela UnB analisa a responsabilização criminal por violência doméstica no Território de Irecê. Veja a pesquisa.",
+  "status": "aprovado",
+  "motivo": "O título original tem mais de 60 caracteres e seria cortado na busca. A nova versão põe o assunto principal e o local no começo, o que ajuda na busca e no Discover. Mantém o selo do CNJ como diferenci",
+  "at": "2026-12-25",
+  "decisao": "Título com 52 caracteres e descrição com cerca de 142, dentro dos limites. Não promete resultado, não é clickbait e não repete outro título. O conteúdo (CNJ, UnB, Irecê, responsabilização criminal) é "
  }
 }

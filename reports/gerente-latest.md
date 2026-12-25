@@ -1,31 +1,31 @@
-# Gerente Editorial — 2026-12-24
+# Gerente Editorial — 2026-12-25
 
-Aprovadas: 3 · Rejeitadas: 0
+Aprovadas: 1 · Rejeitadas: 0
 
-## Avaliação
+## Avaliação da equipe
 
-### Especialista em SEO: nota 8
-**Bom:**
-- Os três títulos e as três descrições respeitam os limites (título até 60, descrição até 155).
-- Há instituição e assunto no início do título, sem clickbait e sem promessas.
-- Apontou que a regra que gera o `<title>` a partir do H1 causa truncamento e sugeriu revisá-la. É a observação mais útil do relatório.
-- Foi transparente sobre a falta de GA4 e Search Console.
+### Especialista em SEO — nota 8,5
+**Pontos fortes**
+- A proposta respeita os limites de caracteres e coloca o assunto e o local no início do título.
+- Foi prudente ao não citar conclusões da pesquisa que o resumo truncado não confirmava.
+- Declarou o que não conseguiu checar: duplicidade de títulos no site inteiro, imagem para o Discover e ausência de GA4.
+- A sugestão de links internos e de uma página-âncora sobre violência doméstica é útil.
 
-**Melhorar:**
-- Os campos de motivo chegaram cortados no meio da frase.
-- Não checou duplicidade de títulos no inventário inteiro. Pediu só o que faltava, mas poderia ter cobrado o acesso.
-- A promessa de potencial de Discover "moderado" não tem base em dados.
+**Melhorar**
+- O motivo registrado na proposta está cortado, então a justificativa fica incompleta.
+- "Veja a pesquisa" é um chamado genérico. Vale testar um fecho mais informativo.
+- Pedir o texto completo da página antes de propor, para evitar trabalhar com resumo truncado.
 
-### Analista de Dados: nota 7
-**Bom:**
-- Disse logo que não há métricas reais e separou fato de hipótese.
-- Não inventou números de desempenho.
-- Pediu ações concretas: conectar o GA4 e enviar o inventário completo.
-- Notou a possível parada de publicação após 1/12.
+### Analista de Dados — nota 7
+**Pontos fortes**
+- Abriu com o aviso de que o GA4 não está conectado e que só viu 27 das 139 páginas.
+- Separou com clareza fato de hipótese e se recusou a inventar quedas.
+- As ações propostas são concretas: guia-âncora de ingresso na pós em 2027, mais editais e série sobre IA.
 
-**Melhorar:**
-- A análise cobre só cerca de 27 das 138 páginas, então as conclusões são frágeis.
-- Algumas recomendações, como reduzir releases de homenagem, se apoiam apenas em hipóteses. Devem ser tratadas como teste, não como decisão.
-- Faltou checar se o corte do texto era mesmo um problema de entrega antes de levantar a hipótese de parada.
+**Melhorar**
+- Sem métricas, o relatório fica muito baseado em hipóteses. Resolver a conexão com o GA4 é prioridade.
+- Não cobriu o tema da página avaliada hoje (violência e Judiciário), que poderia entrar como tema recorrente.
+- Pedir o inventário completo antes de tirar conclusões sobre a distribuição por editoria.
 
-**Pendência geral:** conectar o GA4 e o Search Console para que as próximas análises usem dados reais.
+### Próximo passo
+Conectar o GA4 e reenviar o inventário completo, para que as propostas de SEO sejam priorizadas por dados.

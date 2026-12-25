@@ -1,36 +1,28 @@
-# Analista de Dados — 2026-12-24
+# Analista de Dados — 2026-12-25
 
-# Radar Pós: análise de 24/12/2026
+# Radar Pós: análise de dados (25/12/2026)
 
-**⚠️ Não há métricas reais.** O GA4 não está conectado, então não consigo dizer o que está em alta, quais páginas geram cliques em afiliados ou banners, nem onde há queda. Abaixo está só o que o inventário mostra. O texto recebido veio **cortado**: vi cerca de 27 das 138 páginas (9/11 a 1/12), então a leitura é parcial.
+## ⚠️ Aviso inicial
+**O GA4 não está conectado**, então não tenho cliques, sessões, cliques em afiliados ou banners, nem dados de queda. Abaixo está só o que o inventário mostra. O trecho recebido veio truncado: vejo **27 das 139 páginas** (9/nov a 1/dez), e o restante pode mudar o quadro.
 
-## FATO (inventário visível)
+## FATO: o que o inventário mostra (amostra de 27 páginas)
+- **Distribuição por editoria:** pesquisa-ciencia (16), doutorado (4), editais-selecoes (3), carreira (2), politica-avaliacao (2).
+- **Fontes mais frequentes:** UFSC (7), Agência Bori (5), UFRJ (3), UFG (3), USP/Jornal da USP/FAPESP (3).
+- **Editais com ingresso em 2027:** Engenharia de Alimentos (UFSC), Recursos Genéticos Vegetais (UFSC), Zoologia (UFPR) e Nutrição em Saúde Pública (USP).
+- **Temas recorrentes:** IA (3 itens), cotas e racismo no ensino superior (2), prêmios e honrarias (5), títulos de professor emérito (3).
 
-- **Editorias:** pesquisa-ciencia 16, doutorado 4, editais-selecoes 3, carreira 2, politica-avaliacao 2.
-- **Fontes:** UFSC (7), Agência Bori (5) e UFRJ (3) lideram.
-- **Temas recorrentes:**
-  - Títulos de professor emérito (UFRJ ×2, UnB).
-  - Premiações e projetos de pesquisa de universidades federais.
-  - Inteligência artificial (3 pautas).
-  - Seleções de mestrado e doutorado com ingresso em 2027 (UFSC ×2, UFPR, USP).
-  - Cotas e permanência estudantil (2 pautas da Bori).
-- **Recência:** o último item visível é de 1/12, ou seja, 23 dias antes de hoje.
+## HIPÓTESE (sem validação por dados)
+- Editais e seleções tendem a ter **maior intenção de conversão** (afiliados de cursos, preparatórios, banners), mas hoje são só ~11% da amostra.
+- Notícias de honraria (emérito, menção honrosa) provavelmente têm baixo potencial de cliques e de monetização.
+- IA na academia e políticas de acesso (cotas, permanência) parecem bons candidatos a **tráfego recorrente**, por serem temas de debate.
+- A concentração em pesquisa-ciencia (~60%) pode indicar dependência de releases institucionais, com pouco diferencial editorial.
 
-## HIPÓTESES (sem dados para confirmar)
-
-- A **concentração em pesquisa-ciencia (~60%)** indica oferta, não demanda. Não sabemos se ela rende tráfego.
-- As páginas de **editais e seleções** tendem a ter maior intenção de conversão (afiliados de cursos, preparatórios, banners), mas isso precisa ser testado.
-- A **dependência de releases institucionais** (UFSC e Bori) pode deixar o conteúdo pouco diferenciado.
-- Se a ausência de itens após 1/12 for real, e não só corte do inventário, houve **parada de publicação**, o que por si só afetaria o tráfego.
-
-## O que não dá para dizer
-
-Ranking de páginas, cliques em afiliados, queda ou crescimento. Qualquer número sobre isso seria invenção.
+## Onde há queda
+**Não é possível afirmar.** Sem série histórica, qualquer apontamento de queda seria invenção.
 
 ## Ações para a redação
-
-1. **Conectar o GA4** e reenviar o relatório, com eventos de clique em afiliado e banner por página.
-2. **Enviar o inventário completo** (as 138 páginas) ou confirmar se houve publicação depois de 1/12.
-3. **Guias a priorizar (hipótese):** "como se inscrever em mestrado/doutorado 2027" e "como funciona a avaliação da Capes". Ambos têm notícias de apoio e intenção clara de busca.
-4. **Reduzir releases de premiação e homenagem isolados**, como os de professor emérito, e agrupá-los em uma pauta única ou cobrir menos até haver dado de desempenho.
-5. **Reforçar editais-selecoes e carreira**, hoje sub-representadas, como teste de 2 a 3 semanas, comparando cliques em afiliado e banner com pesquisa-ciencia.
+1. **Conectar o GA4** e reenviar o relatório, com eventos de clique em afiliados e banners por página.
+2. **Aumentar a cobertura de editais e seleções** (mestrado e doutorado 2027), com prazos e links claros, e testar o posicionamento de banners nessas páginas.
+3. **Criar um guia-âncora** "Como ingressar na pós em 2027", ligando os editais publicados. É o primeiro guia a escrever, por ser evergreen e próximo da decisão do leitor.
+4. **Reduzir notícias puramente honoríficas** (emérito, menções) ou condensá-las em uma nota semanal.
+5. **Testar uma série sobre IA na pós-graduação** (uso na pesquisa, direitos, avaliação de aprendizagem) e comparar o desempenho assim que houver métricas.
