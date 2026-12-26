@@ -8,7 +8,14 @@
   "fetched": "2026-12-17T15:07:21.496814+00:00",
   "category": "doutorado",
   "summary": "As pesquisadoras Amanda Ambriola, de 38 anos (no doutorado), Manuela Antonell i, de 20 (no ensino superior) e Eloá da Silva , de 17 (no ensino médio) conquistaram o primeiro lugar, em suas categorias, na 32ª edição Prêmio Jovem Cientista. O reconhecimento foi…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-275984.jpg",
+    "credit": "PublicDomainPictures",
+    "credit_url": "https://pixabay.com/users/PublicDomainPictures-14/",
+    "page": "https://pixabay.com/photos/microscope-slide-research-close-up-275984/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "CC BY 3.0 BR (atribuição)",
   "body": [
     "Mulheres conquistaram o primeiro lugar nas três categorias da 32ª edição do Prêmio Jovem Cientista, segundo a Agência Brasil.",

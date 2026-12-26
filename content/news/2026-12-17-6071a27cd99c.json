@@ -8,7 +8,14 @@
   "fetched": "2026-12-18T05:27:25.587948+00:00",
   "category": "politica-avaliacao",
   "summary": "O Labtime/UFG desenvolveu quatro cursos gratuitos, ofertados a distância no ambiente virtual de aprendizagem da Capes. As inscrições estão abertas na plataforma de ensino a distância Avacapes, desenvolvido também pelo Labtime/UFG, disponível no endereço…",
-  "image": null,
+  "image": {
+    "url": "/photos/pixabay-10607770.jpg",
+    "credit": "lsorling",
+    "credit_url": "https://pixabay.com/users/lsorling-16868520/",
+    "page": "https://pixabay.com/photos/parliament-budapest-hungary-10607770/",
+    "provider": "Pixabay",
+    "alt": ""
+  },
   "license": "",
   "body": [
     "O Labtime/UFG desenvolveu quatro cursos gratuitos, ofertados a distância no ambiente virtual de aprendizagem da Capes, segundo a UFG.",
