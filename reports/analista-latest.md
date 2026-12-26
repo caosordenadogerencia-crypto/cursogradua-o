@@ -1,28 +1,30 @@
-# Analista de Dados — 2026-12-25
+# Analista de Dados — 2026-12-26
 
-# Radar Pós: análise de dados (25/12/2026)
+# Radar Pós: leitura do inventário (26/12/2026)
 
-## ⚠️ Aviso inicial
-**O GA4 não está conectado**, então não tenho cliques, sessões, cliques em afiliados ou banners, nem dados de queda. Abaixo está só o que o inventário mostra. O trecho recebido veio truncado: vejo **27 das 139 páginas** (9/nov a 1/dez), e o restante pode mudar o quadro.
+**⚠️ Sem métricas reais.** O GA4 não está conectado, então não há dados de tráfego, cliques em afiliados/banners nem quedas. Abaixo, só o que o inventário mostra. Ele também chegou truncado: vi apenas 27 das 139 páginas (de 09/11 a 01/12), todas do tipo notícia. Não há guias nessa amostra.
 
-## FATO: o que o inventário mostra (amostra de 27 páginas)
-- **Distribuição por editoria:** pesquisa-ciencia (16), doutorado (4), editais-selecoes (3), carreira (2), politica-avaliacao (2).
-- **Fontes mais frequentes:** UFSC (7), Agência Bori (5), UFRJ (3), UFG (3), USP/Jornal da USP/FAPESP (3).
-- **Editais com ingresso em 2027:** Engenharia de Alimentos (UFSC), Recursos Genéticos Vegetais (UFSC), Zoologia (UFPR) e Nutrição em Saúde Pública (USP).
-- **Temas recorrentes:** IA (3 itens), cotas e racismo no ensino superior (2), prêmios e honrarias (5), títulos de professor emérito (3).
+## FATO (inventário visível)
+- **Distribuição por editoria:** pesquisa-ciencia 16, doutorado 4, editais-selecoes 3, carreira 2, politica-avaliacao 2.
+- **Fontes:** UFSC lidera (7), seguida da Agência Bori (5), UFRJ (3), UFG (3) e USP/Jornal da USP/Agência FAPESP (3).
+- **Temas recorrentes:**
+  - IA (3 páginas: Bori, UFSC/AIMEDIA, protótipo HAC).
+  - Títulos de professor emérito (3 páginas: UFRJ ×2, UnB).
+  - Editais de mestrado/doutorado com ingresso em 2026/2027 (UFSC ×2, USP, UFPR).
+  - Equidade no ensino superior (2 páginas: racismo e cotistas, ambas Bori).
+- **Inconsistências de classificação:**
+  - O edital de Zoologia (UFPR) está em "doutorado", não em "editais-selecoes".
+  - Os títulos de emérito estão espalhados entre "pesquisa-ciencia" e "carreira".
 
-## HIPÓTESE (sem validação por dados)
-- Editais e seleções tendem a ter **maior intenção de conversão** (afiliados de cursos, preparatórios, banners), mas hoje são só ~11% da amostra.
-- Notícias de honraria (emérito, menção honrosa) provavelmente têm baixo potencial de cliques e de monetização.
-- IA na academia e políticas de acesso (cotas, permanência) parecem bons candidatos a **tráfego recorrente**, por serem temas de debate.
-- A concentração em pesquisa-ciencia (~60%) pode indicar dependência de releases institucionais, com pouco diferencial editorial.
-
-## Onde há queda
-**Não é possível afirmar.** Sem série histórica, qualquer apontamento de queda seria invenção.
+## HIPÓTESES (a validar no GA4)
+- Editais abertos tendem a ter mais intenção de ação (inscrição, preparação). Se confirmado, são os melhores candidatos a receber links de afiliado (cursos, revisão de projeto, idiomas) e banners.
+- Notícias institucionais de homenagem (emérito, prêmios) provavelmente rendem pouco tráfego e quase nenhum clique comercial.
+- Os temas de IA e de equidade/cotas podem ter mais alcance orgânico e compartilhamento, mas isso não está medido.
+- A concentração em "pesquisa-ciencia" (~60% da amostra) pode estar diluindo as editorias com mais potencial de conversão.
 
 ## Ações para a redação
-1. **Conectar o GA4** e reenviar o relatório, com eventos de clique em afiliados e banners por página.
-2. **Aumentar a cobertura de editais e seleções** (mestrado e doutorado 2027), com prazos e links claros, e testar o posicionamento de banners nessas páginas.
-3. **Criar um guia-âncora** "Como ingressar na pós em 2027", ligando os editais publicados. É o primeiro guia a escrever, por ser evergreen e próximo da decisão do leitor.
-4. **Reduzir notícias puramente honoríficas** (emérito, menções) ou condensá-las em uma nota semanal.
-5. **Testar uma série sobre IA na pós-graduação** (uso na pesquisa, direitos, avaliação de aprendizagem) e comparar o desempenho assim que houver métricas.
+1. **Conectar o GA4** e reenviar o inventário completo, com eventos de clique em afiliados e banners, para análise real.
+2. **Priorizar editais:** cobrir mais seleções com prazo e ingresso em 2027, em formato de lista ou calendário, com CTA claro.
+3. **Reduzir notícias de homenagem** (emérito, premiações) a notas curtas ou agrupá-las em um resumo semanal.
+4. **Guias a escrever primeiro:** "Como montar o pré-projeto de mestrado/doutorado" e "Como se preparar para seleções 2027". Respondem à demanda provável dos editais e são bons pontos de inserção de afiliados.
+5. **Padronizar editorias:** mover editais para "editais-selecoes" e definir um critério único para títulos honoríficos.
