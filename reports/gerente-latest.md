@@ -1,34 +1,31 @@
-# Gerente Editorial — 2026-12-26
+# Gerente Editorial — 2026-12-27
 
 Aprovadas: 0 · Rejeitadas: 0
 
-## Avaliação do dia (26/12/2026)
+## Avaliação do dia (27/12/2026)
 
-**Decisões:** não havia propostas de SEO para avaliar, então nada foi aprovado nem rejeitado.
+**Decisões:** não havia propostas de SEO para avaliar (lista vazia), então não há nada a aprovar ou rejeitar. Nada vai ao ar hoje por essa via.
 
-### Analista de Dados — nota 7,5
+### Especialista em SEO — nota 7/10
 **Bom:**
-- Avisou logo no início que o GA4 não está conectado e que o inventário chegou truncado (27 de 139 páginas).
-- Separou FATO de HIPÓTESE, o que evita decisões baseadas em palpite.
-- Apontou inconsistências reais de classificação, como o edital da UFPR em "doutorado" e os títulos de emérito espalhados em duas editorias.
-- As ações são práticas: priorizar editais, criar guias de pré-projeto e padronizar editorias.
+- Não inventou slugs, títulos nem fatos. Respeitou a regra de não criar dados.
+- Explicou com clareza por que não gerou propostas e listou o que precisa receber: slug, tipo, título atual, H1, resumo e meta descrição.
+- Apontou riscos reais: classificação errada (Zoologia/UFPR, Mercosul), duplicidade entre editorias (professor emérito) e repetição de títulos de UFSC e Bori.
 
 **Melhorar:**
-- Não listou slugs nem títulos, e isso deixou o SEO sem insumo para trabalhar. Os relatórios dele precisam trazer esses dados.
-- Cabe cobrar a conexão do GA4 e o reenvio do inventário completo antes da próxima rodada.
+- O relatório foi cortado no final, na frase sobre a priorização. Precisa fechar o raciocínio.
+- Pode oferecer um modelo de título e descrição para editais, já dentro dos limites de 60 e 155 caracteres.
 
-### Especialista em SEO — nota 8,0
+### Analista de Dados — nota 8/10
 **Bom:**
-- Não inventou títulos nem descrições sem dados, o que respeita a regra de não criar informação fora do resumo da página.
-- Explicou com clareza o que faltou: slug, tipo, título atual, resumo e descrição.
-- Sugeriu prioridades coerentes: editais, depois IA e equidade, e por último as homenagens.
-- Lembrou de checar títulos duplicados ou genéricos entre editais parecidos.
+- Declarou de início que não há métricas, porque o GA4 não está conectado.
+- Separou bem o que é fato do inventário do que é hipótese.
+- Notou que só 27 de 139 páginas chegaram e que não há nada depois de 01/12.
+- As ações são práticas: conectar o GA4, reclassificar páginas, priorizar editais e ligar cada um a um guia.
 
 **Melhorar:**
-- A rodada ficou sem entrega. Na próxima, pedir os dados faltantes mais cedo ou trabalhar com o que já houver.
-- As prioridades continuam sendo hipóteses até serem validadas no Search Console.
+- Dar mais peso à falha de entrega de dados, que bloqueou o SEO. Isso deveria ter sido escalado como problema do pipeline.
+- A hipótese de que "editais têm maior potencial de afiliados" ainda não tem teste. Propor um teste simples ajudaria.
 
-### Próximos passos
-1. Conectar o GA4.
-2. Reenviar o inventário completo, com slug, título, resumo e descrição.
-3. Corrigir a classificação das editorias.
+### Próximo passo
+Corrigir a entrega do inventário completo e conectar o GA4 antes do próximo ciclo.

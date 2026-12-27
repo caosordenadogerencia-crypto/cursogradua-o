@@ -1,18 +1,18 @@
-# Especialista em SEO — 2026-12-26
+# Especialista em SEO — 2026-12-27
 
 0 proposta(s) válida(s) registrada(s).
 
 ## Observações
-- Nenhuma proposta foi gerada. A lista 'Páginas sem proposta ainda' veio vazia e o relatório do analista não traz slugs, títulos atuais, resumos nem meta descrições. Sem esses dados, qualquer título ou descrição seria invenção, o que as regras proíbem.
-- O inventário do analista está truncado: só 27 das 139 páginas, todas notícias, de 09/11 a 01/12. Não há guias na amostra.
-- Para gerar propostas, reenviar a lista de páginas com slug, tipo (guia ou notícia), título atual, resumo e descrição atual, se houver.
-- Prioridade sugerida para a próxima rodada: editais abertos de mestrado e doutorado com ingresso em 2026/2027 (UFSC, USP, UFPR), que têm mais intenção de busca. Em seguida, as notícias de IA e de equidade/cotas, com potencial para o Google Discover.
-- Notícias de homenagem, como as de professor emérito (UFRJ e UnB), têm potencial de busca baixo. Vale revisar título e descrição só depois das páginas prioritárias, mantendo o assunto principal no começo do título.
-- Problema de estrutura apontado pelo analista: o edital de Zoologia (UFPR) está classificado em 'doutorado' em vez de 'editais-selecoes', e os títulos de emérito estão divididos entre 'pesquisa-ciencia' e 'carreira'. Isso não altera o <title>, mas pode afetar a consistência de breadcrumbs e a canibalização entre páginas semelhantes.
-- Para editais com estrutura parecida (UFSC ×2, USP, UFPR), checar se os títulos estão duplicados ou muito genéricos. Cada título deve identificar a instituição, o nível (mestrado ou doutorado) e o ano de ingresso, usando apenas o que já consta na página.
-- Sem GA4 conectado, não há dados de cliques ou impressões. As escolhas de prioridade são hipóteses e devem ser validadas no Search Console e no GA4.
+- Não há propostas porque o relatório não traz slug, título atual, resumo nem meta descrição de nenhuma página, e a lista 'Páginas sem proposta ainda' veio vazia. Sem esses dados eu teria de inventar slugs e fatos, o que as regras proíbem.
+- Para gerar propostas, envie por página: slug, tipo (guia ou notícia), título atual, H1, resumo e meta descrição atual. Comece pelos editais de mestrado e doutorado, que têm intenção de ação.
+- Estrutura: o edital de Zoologia da UFPR está em 'doutorado' em vez de 'editais-selecoes', e o prêmio Mercosul também está em 'doutorado'. A classificação errada pode afetar breadcrumbs, canonicalização e os links internos que reforçam o tema.
+- Estrutura: os títulos de professor emérito estão divididos entre 'pesquisa-ciencia' (UFRJ) e 'carreira' (UnB). Isso pode gerar conteúdo duplicado entre editorias e diluir a relevância. Padronize a editoria e diferencie os títulos pelo nome da instituição.
+- Palavra-chave: nas notícias de edital, deixe o assunto principal no início do título (instituição, nível e área, por exemplo 'Mestrado em X na UFSC: inscrições abertas'), usando só dados presentes na página. Para Discover, use título claro e específico, sem caixa alta nem pergunta enganosa.
+- Risco de duplicidade: UFSC (7 itens) e Agência Bori (5) são as fontes mais frequentes, e IA, prêmios e professor emérito são temas recorrentes. Há risco de títulos e descrições muito parecidos, então verifique repetições quando os dados chegarem.
+- Amostra: só 27 páginas de notícias (09/11 a 01/12) chegaram, de um total de 139, e não há nada depois de 01/12. Pode ser truncamento. Envie o inventário completo, incluindo os guias, para uma auditoria de títulos duplicados e descrições curtas.
+- Sem GA4 não dá para priorizar por tráfego ou por queda de cliques. A ordem dos ajustes de título e descrição deve seguir a intenção de busca (editais abertos primeiro), e isso é só hipótese.
 
 ## Resposta bruta (início)
 ```
-{"propostas":[],"observacoes":["Nenhuma proposta foi gerada. A lista 'Páginas sem proposta ainda' veio vazia e o relatório do analista não traz slugs, títulos atuais, resumos nem meta descrições. Sem esses dados, qualquer título ou descrição seria invenção, o que as regras proíbem.","O inventário do analista está truncado: só 27 das 139 páginas, todas notícias, de 09/11 a 01/12. Não há guias na amostra.","Para gerar propostas, reenviar a lista de páginas com slug, tipo (guia ou notícia), título atual, resumo e descrição atual, se houver.","Prioridade sugerida para a próxima rodada: editais abe
+{"propostas":[],"observacoes":["Não há propostas porque o relatório não traz slug, título atual, resumo nem meta descrição de nenhuma página, e a lista 'Páginas sem proposta ainda' veio vazia. Sem esses dados eu teria de inventar slugs e fatos, o que as regras proíbem.","Para gerar propostas, envie por página: slug, tipo (guia ou notícia), título atual, H1, resumo e meta descrição atual. Comece pelos editais de mestrado e doutorado, que têm intenção de ação.","Estrutura: o edital de Zoologia da UFPR está em 'doutorado' em vez de 'editais-selecoes', e o prêmio Mercosul também está em 'doutorado
 ```
