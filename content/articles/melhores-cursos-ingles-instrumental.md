@@ -1,7 +1,7 @@
 ---
 title: "Melhores cursos de inglês instrumental para a pós: comparativo de formatos"
-seo_title: "Cursos de inglês instrumental para a pós: comparativo"
-description: "Compare os formatos de preparação para a proficiência (curso da universidade, curso online, aulas particulares, autoestudo) e veja qual combina com o seu prazo e orçamento."
+seo_title: "Cursos de inglês para mestrado: como comparar e escolher"
+description: "Inglês para mestrado: compare curso da universidade, curso online, aulas particulares e autoestudo por prazo, custo e foco na prova de proficiência."
 date: 2026-11-27
 status: published
 cluster: cursos

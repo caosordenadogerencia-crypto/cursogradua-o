@@ -1,6 +1,7 @@
 ---
 title: "Prova de proficiência em inglês para mestrado e doutorado: guia completo"
-description: "Como funciona a prova de proficiência em inglês na pós-graduação, o que costuma ser cobrado, como se preparar e o que conferir no edital do seu programa."
+seo_title: "Prova de proficiência em inglês: mestrado e doutorado"
+description: "Como é a prova de proficiência em inglês do mestrado e doutorado: formatos, o que cai, dicionário, prazos e como se preparar antes de fazer a sua."
 date: 2026-11-27
 status: published
 cluster: guia
