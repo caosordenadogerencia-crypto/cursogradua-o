@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Curso de proficiência em inglês">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0f2a6b"/></linearGradient></defs>
+<rect width="600" height="400" fill="url(#g)"/>
+<g opacity=".12" fill="#fff"><circle cx="520" cy="60" r="150"/><circle cx="60" cy="380" r="120"/></g>
+<g transform="translate(300 215)">
+<path d="M-170 70 L0 110 L170 70 L170 -60 L0 -20 L-170 -60Z" fill="#fff" opacity=".95"/>
+<path d="M0 -20 L0 110" stroke="#0f2a6b" stroke-width="4"/>
+<path d="M-140 -50 L0 -10 L140 -50" fill="none" stroke="#1d4ed8" stroke-width="3" opacity=".35"/>
+<g stroke="#1d4ed8" stroke-width="4" opacity=".4"><path d="M-130 -5 L-30 15"/><path d="M-130 20 L-30 40"/><path d="M130 -5 L30 15"/><path d="M130 20 L30 40"/></g>
+</g>
+<g transform="translate(300 100)"><path d="M-95 20 L0 -25 L95 20 L0 65Z" fill="#101828"/><path d="M-55 40 V80 Q0 105 55 80 V40 L0 65Z" fill="#1d2b45"/>
+<path d="M95 20 V70" stroke="#ffd166" stroke-width="5"/><circle cx="95" cy="76" r="8" fill="#ffd166"/></g>
+<rect x="24" y="24" width="118" height="54" rx="12" fill="#ffd166"/>
+<text x="83" y="62" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="30" fill="#111">EN</text>
+</svg>
